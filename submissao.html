@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Submissão de Artigos & Originais — .Voice Editora</title>
+<!-- Google Fonts: EB Garamond, Newsreader, Hanken Grotesk -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Hanken+Grotesk:ital,wght@0,300..800;1,300..800&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap" rel="stylesheet">
+<!-- Material Symbols Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+<!-- Tailwind CSS CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        nanquim: '#111113',
+        ouro: '#C59B27',
+        'ouro-claro': '#E5C058',
+        vinho: '#681D2C',
+        papel: '#FBF9F5',
+        'papel-escuro': '#F2ECE1',
+        borda: '#E5DDCF'
+      },
+      fontFamily: {
+        garamond: ['"EB Garamond"', 'serif'],
+        newsreader: ['Newsreader', 'serif'],
+        grotesk: ['"Hanken Grotesk"', 'sans-serif']
+      }
+    }
+  }
+}
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  .editorial-shadow {
+    box-shadow: 0 4px 20px -2px rgba(17, 17, 19, 0.08), 0 16px 40px -4px rgba(60, 48, 30, 0.12);
+  }
+  /* Fluent Form Integration Styling */
+  .fluentform .ff-el-input--content input,
+  .fluentform .ff-el-input--content textarea,
+  .fluentform .ff-el-input--content select {
+    border: 1px solid #E5DDCF !important;
+    background-color: #FFFFFF !important;
+    border-radius: 2px !important;
+    padding: 12px 16px !important;
+    font-family: "Hanken Grotesk", sans-serif !important;
+    font-size: 15px !important;
+    color: #111113 !important;
+    transition: all 0.2s ease !important;
+  }
+  .fluentform .ff-el-input--content input:focus,
+  .fluentform .ff-el-input--content textarea:focus {
+    border-color: #C59B27 !important;
+    outline: none !important;
+    box-shadow: 0 0 0 3px rgba(197, 155, 39, 0.15) !important;
+  }
+  .fluentform .ff-btn-submit {
+    background-color: #C59B27 !important;
+    color: #111113 !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.15em !important;
+    font-size: 13px !important;
+    padding: 14px 32px !important;
+    border-radius: 0px !important;
+    border: none !important;
+    transition: all 0.2s ease !important;
+  }
+  .fluentform .ff-btn-submit:hover {
+    background-color: #E5C058 !important;
+    transform: translateY(-2px) !important;
+  }
+</style>
+</head>
+<body class="bg-[#FBF9F5] text-[#1B1B1D] font-grotesk antialiased selection:bg-ouro selection:text-nanquim">
+
+<!-- ========================================== -->
+<!-- 1. TOP NAVBAR EDITORIAL                    -->
+<!-- ========================================== -->
+<header class="fixed top-0 left-0 w-full z-50 transition-all duration-300 bg-nanquim/95 backdrop-blur-md border-b border-white/10 text-papel">
+  <div class="max-w-7xl mx-auto px-6 md:px-12 h-20 flex items-center justify-between">
+    <!-- Brand / Monogram -->
+    <a href="/" class="flex items-center gap-3 group">
+      <img src="https://editoravoice.com.br/wp-content/uploads/2024/12/Voice-.svg" alt="Voice Editora" class="h-9 w-auto brightness-0 invert opacity-95 group-hover:opacity-100 transition-opacity">
+    </a>
+
+    <!-- Nav Links -->
+    <nav class="hidden lg:flex items-center space-x-8 text-xs font-semibold tracking-[0.16em] uppercase">
+      <a href="/#trabalho" class="text-white/80 hover:text-ouro transition-colors">O Trabalho da Voice</a>
+      <a href="/#catalogo" class="text-white/80 hover:text-ouro transition-colors">Catálogo de Livros</a>
+      <a href="/revista/" class="text-ouro hover:text-ouro-claro transition-colors flex items-center gap-1">
+        Revista Voice & Science
+        <span class="w-1.5 h-1.5 rounded-full bg-ouro"></span>
+      </a>
+      <a href="/sobre-a-editora/" class="text-white/80 hover:text-ouro transition-colors">Sobre Nós</a>
+      <a href="/formulario-de-submissao-de-artigo/" class="text-ouro transition-colors">Submissões</a>
+    </nav>
+
+    <!-- CTA Button -->
+    <div class="flex items-center gap-4">
+      <a href="#formulario" class="inline-flex items-center gap-2 px-5 py-2.5 border border-ouro text-ouro hover:bg-ouro hover:text-nanquim text-xs font-semibold tracking-[0.14em] uppercase transition-all duration-200">
+        <span>Ir para o Formulário</span>
+        <span class="material-symbols-outlined text-[16px]">arrow_downward</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- ========================================== -->
+<!-- 2. HERO DA PÁGINA DE SUBMISSÃO             -->
+<!-- ========================================== -->
+<section class="pt-36 pb-20 bg-nanquim text-papel relative overflow-hidden">
+  <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#C59B27_1px,transparent_1px)] [background-size:24px_24px]"></div>
+  <div class="max-w-5xl mx-auto px-6 text-center relative z-10">
+    <div class="inline-flex items-center gap-3 px-4 py-1.5 border border-ouro/40 text-ouro-claro text-xs font-semibold tracking-[0.2em] uppercase mb-8">
+      <span>Chamada Permanente & Originais Literários</span>
+      <span class="w-1.5 h-1.5 rounded-full bg-ouro"></span>
+      <span>Fluxo Contínuo</span>
+    </div>
+    <h1 class="font-garamond text-4xl sm:text-6xl lg:text-7xl font-normal leading-[1.08] tracking-tight mb-8">
+      Submeta seu manuscrito ou <span class="italic text-ouro">artigo científico.</span>
+    </h1>
+    <p class="font-newsreader text-xl sm:text-2xl text-white/80 max-w-3xl mx-auto leading-relaxed italic font-light">
+      Avaliação por pares paritária (duplo-cego) para a Revista Voice & Science e análise de originais autorais para publicação editorial.
+    </p>
+  </div>
+</section>
+
+<!-- ========================================== -->
+<!-- 3. DIRETRIZES PARA AUTORES & TEMPLATE      -->
+<!-- ========================================== -->
+<section class="py-20 max-w-6xl mx-auto px-6 lg:px-8">
+  <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+    <!-- Diretrizes -->
+    <div class="lg:col-span-7 space-y-8">
+      <div>
+        <span class="text-xs font-bold tracking-[0.2em] text-ouro uppercase">Normas de Publicação</span>
+        <h2 class="font-garamond text-3xl sm:text-4xl text-nanquim font-normal mt-2">
+          Diretrizes para Submissão
+        </h2>
+      </div>
+
+      <div class="space-y-6">
+        <div class="flex items-start gap-4 p-5 bg-white border border-borda editorial-shadow">
+          <div class="w-10 h-10 rounded-full bg-ouro/10 text-ouro flex items-center justify-center shrink-0 mt-0.5">
+            <span class="material-symbols-outlined text-xl">description</span>
+          </div>
+          <div>
+            <h4 class="font-garamond text-xl font-semibold text-nanquim">1. Formato e Extensão</h4>
+            <p class="text-sm text-[#4A4A4D] mt-1 leading-relaxed">
+              Os textos devem ser submetidos em formato <code>.docx</code> ou <code>.pdf</code>. Artigos científicos devem conter entre 10 e 25 laudas, incluindo referências ABNT e resumo em português e inglês (abstract).
+            </p>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-4 p-5 bg-white border border-borda editorial-shadow">
+          <div class="w-10 h-10 rounded-full bg-vinho/10 text-vinho flex items-center justify-center shrink-0 mt-0.5">
+            <span class="material-symbols-outlined text-xl">visibility_off</span>
+          </div>
+          <div>
+            <h4 class="font-garamond text-xl font-semibold text-nanquim">2. Avaliação Duplo-Cego (Blind Peer Review)</h4>
+            <p class="text-sm text-[#4A4A4D] mt-1 leading-relaxed">
+              Para artigos destinados à <strong>Revista Voice & Science</strong>, remova nomes de autores e filiações institucionais do arquivo do manuscrito para preservar o sigilo dos pareceristas.
+            </p>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-4 p-5 bg-white border border-borda editorial-shadow">
+          <div class="w-10 h-10 rounded-full bg-nanquim/10 text-nanquim flex items-center justify-center shrink-0 mt-0.5">
+            <span class="material-symbols-outlined text-xl">copyright</span>
+          </div>
+          <div>
+            <h4 class="font-garamond text-xl font-semibold text-nanquim">3. Originalidade & Ineditismo</h4>
+            <p class="text-sm text-[#4A4A4D] mt-1 leading-relaxed">
+              O autor atesta que o trabalho é original, inédito e não se encontra sob avaliação simultânea em outro veículo de publicação.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card de Download do Template -->
+    <div class="lg:col-span-5 space-y-6">
+      <div class="p-8 bg-papel-escuro border-2 border-ouro/40 editorial-shadow space-y-6 relative">
+        <span class="inline-block px-3 py-1 bg-ouro text-nanquim text-[11px] font-bold tracking-widest uppercase">
+          Documento Oficial
+        </span>
+        <h3 class="font-garamond text-2xl text-nanquim font-semibold">
+          Modelo de Artigos (Template Word)
+        </h3>
+        <p class="text-sm text-[#4A4A4D] leading-relaxed">
+          Baixe o modelo com cabeçalho, tipografia e formatação pré-configurados conforme o padrão editorial da Revista Voice & Science.
+        </p>
+        <a href="https://editoravoice.com.br/wp-content/uploads/2024/12/Modelo-Artigos-Revista-Voice-e-Science.docx" target="_blank" class="inline-flex items-center justify-center gap-3 w-full py-3.5 bg-nanquim text-papel hover:bg-ouro hover:text-nanquim font-semibold text-xs tracking-[0.16em] uppercase transition-all duration-200">
+          <span class="material-symbols-outlined text-lg">download</span>
+          <span>Baixar Modelo (.DOCX)</span>
+        </a>
+      </div>
+
+      <div class="p-6 bg-white border border-borda text-xs text-[#6A6A6D] space-y-3">
+        <p class="font-semibold text-nanquim uppercase tracking-wider">Prazos e Resposta:</p>
+        <p>• Parecer inicial de conformidade: até 5 dias úteis.</p>
+        <p>• Ciclo de avaliação por pares: 20 a 35 dias.</p>
+        <p>• Notificação enviada diretamente por e-mail.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================== -->
+<!-- 4. FORMULÁRIO DE ENVIO                    -->
+<!-- ========================================== -->
+<section id="formulario" class="py-24 bg-papel-escuro border-t border-borda">
+  <div class="max-w-4xl mx-auto px-6">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <span class="text-xs font-bold tracking-[0.2em] text-ouro uppercase">Formulário Oficial</span>
+      <h2 class="font-garamond text-3xl sm:text-5xl text-nanquim font-normal mt-2">
+        Envio de Manuscrito
+      </h2>
+      <p class="text-sm sm:text-base text-[#4A4A4D] mt-4 font-newsreader italic">
+        Preencha os campos abaixo com os dados do autor principal e anexe seu documento.
+      </p>
+    </div>
+
+    <!-- Fluent Form Container -->
+    <div class="bg-white p-8 md:p-12 border border-borda editorial-shadow">
+      <!-- WP Shortcode Render -->
+      [fluentform id="4"]
+    </div>
+  </div>
+</section>
+
+<!-- ========================================== -->
+<!-- 5. FOOTER EDITORIAL                        -->
+<!-- ========================================== -->
+<footer class="bg-nanquim text-papel border-t border-white/10 pt-16 pb-12">
+  <div class="max-w-7xl mx-auto px-6 md:px-12">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+      <div class="md:col-span-2 space-y-4">
+        <img src="https://editoravoice.com.br/wp-content/uploads/2024/12/Voice-.svg" alt="Voice Editora" class="h-8 w-auto brightness-0 invert opacity-90">
+        <p class="text-sm text-white/70 max-w-sm leading-relaxed">
+          Casa publicadora dedicada ao florescimento da alta literatura, das artes e do rigor científico multidisciplinar.
+        </p>
+        <p class="text-xs text-ouro">ISSN: 2965-0127 • CNPJ Ativo</p>
+      </div>
+
+      <div>
+        <h4 class="text-xs font-semibold uppercase tracking-[0.2em] text-ouro mb-4">Navegação</h4>
+        <ul class="space-y-2 text-sm text-white/70">
+          <li><a href="/" class="hover:text-ouro transition-colors">Início</a></li>
+          <li><a href="/#trabalho" class="hover:text-ouro transition-colors">O Trabalho da Voice</a></li>
+          <li><a href="/#catalogo" class="hover:text-ouro transition-colors">Catálogo de Livros</a></li>
+          <li><a href="/revista/" class="hover:text-ouro transition-colors">Revista Voice & Science</a></li>
+          <li><a href="/sobre-a-editora/" class="hover:text-ouro transition-colors">Sobre Nós</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-xs font-semibold uppercase tracking-[0.2em] text-ouro mb-4">Contato Editorial</h4>
+        <p class="text-sm text-white/70 mb-2">contato@editoravoice.com.br</p>
+        <p class="text-sm text-white/70 mb-4">São Paulo — SP, Brasil</p>
+        <a href="/formulario-de-submissao-de-artigo/" class="text-xs text-ouro hover:underline uppercase tracking-wider font-semibold">Submeter Manuscrito →</a>
+      </div>
+    </div>
+
+    <div class="pt-8 flex flex-col md:flex-row items-center justify-between text-xs text-white/50">
+      <p>© 2026 .Voice Editora. Todos os direitos reservados.</p>
+      <p class="mt-2 md:mt-0 font-newsreader italic">"Se você pode sonhar, podemos realizar."</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

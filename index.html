@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Editora VOICE — Alta Literatura &amp; Curadoria Editorial</title>
+<!-- Fonts: EB Garamond, Newsreader, Hanken Grotesk -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Hanken+Grotesk:ital,wght@0,300..800;1,300..800&amp;family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS v3 -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "error": "#ba1a1a",
+            "primary": "#000000",
+            "on-tertiary-container": "#c66774",
+            "surface-bright": "#fbf9f5",
+            "error-container": "#ffdad6",
+            "inverse-on-surface": "#f2f0ed",
+            "surface-tint": "#5f5e60",
+            "surface-variant": "#e4e2de",
+            "surface-container-low": "#f5f3ef",
+            "primary-fixed-dim": "#c8c6c8",
+            "on-background": "#1b1c1a",
+            "surface": "#fbf9f5",
+            "on-tertiary-fixed": "#400011",
+            "on-primary-fixed-variant": "#474649",
+            "surface-container": "#efeeea",
+            "inverse-primary": "#c8c6c8",
+            "surface-container-high": "#eae8e4",
+            "on-primary": "#ffffff",
+            "primary-container": "#1b1b1d",
+            "tertiary-fixed-dim": "#ffb2ba",
+            "on-secondary-fixed": "#251a00",
+            "secondary-fixed": "#ffdf98",
+            "secondary": "#775a00",
+            "on-primary-container": "#858386",
+            "on-tertiary-fixed-variant": "#7b2b3a",
+            "secondary-fixed-dim": "#eec14b",
+            "surface-dim": "#dbdad6",
+            "outline": "#77767b",
+            "secondary-container": "#fece57",
+            "outline-variant": "#c8c6ca",
+            "on-primary-fixed": "#1b1b1d",
+            "on-tertiary": "#ffffff",
+            "inverse-surface": "#30312e",
+            "on-error": "#ffffff",
+            "primary-fixed": "#e5e1e4",
+            "tertiary": "#000000",
+            "on-error-container": "#93000a",
+            "tertiary-fixed": "#ffd9dc",
+            "on-surface-variant": "#47464a",
+            "surface-container-highest": "#e4e2de",
+            "on-secondary-container": "#735700",
+            "on-secondary-fixed-variant": "#5a4300",
+            "surface-container-lowest": "#ffffff",
+            "background": "#fbf9f5",
+            "tertiary-container": "#400011",
+            "on-secondary": "#ffffff",
+            "on-surface": "#1b1c1a"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-lg": "1.75rem",
+            "space-sm": "0.5rem",
+            "space-xl": "3rem",
+            "gutter-mobile": "1rem",
+            "margin": "4rem",
+            "gutter": "2rem",
+            "margin-mobile": "1.25rem",
+            "space-xs": "0.25rem",
+            "space-md": "1rem"
+          },
+          "fontFamily": {
+            "display-hero-mobile": ["EB Garamond"],
+            "body-md": ["Hanken Grotesk"],
+            "headline-md": ["EB Garamond"],
+            "body-sm": ["Hanken Grotesk"],
+            "headline-lg-mobile": ["EB Garamond"],
+            "body-lg": ["Newsreader"],
+            "label-nav": ["Hanken Grotesk"],
+            "body-xl": ["Newsreader"],
+            "label-caps": ["Hanken Grotesk"],
+            "headline-xl-mobile": ["EB Garamond"],
+            "display-hero": ["EB Garamond"],
+            "headline-sm": ["EB Garamond"],
+            "headline-lg": ["EB Garamond"],
+            "colophon": ["Newsreader"],
+            "headline-xl": ["EB Garamond"]
+          },
+          "fontSize": {
+            "display-hero-mobile": ["3rem", { "lineHeight": "3.25rem", "letterSpacing": "-0.015em", "fontWeight": "400" }],
+            "body-md": ["1rem", { "lineHeight": "1.625rem", "letterSpacing": "0em", "fontWeight": "400" }],
+            "headline-md": ["1.75rem", { "lineHeight": "2.125rem", "letterSpacing": "0em", "fontWeight": "500" }],
+            "body-sm": ["0.875rem", { "lineHeight": "1.375rem", "letterSpacing": "0.01em", "fontWeight": "400" }],
+            "headline-lg-mobile": ["1.875rem", { "lineHeight": "2.25rem", "letterSpacing": "-0.005em", "fontWeight": "500" }],
+            "body-lg": ["1.125rem", { "lineHeight": "1.875rem", "letterSpacing": "0.005em", "fontWeight": "400" }],
+            "label-nav": ["0.8125rem", { "lineHeight": "1.25rem", "letterSpacing": "0.04em", "fontWeight": "500" }],
+            "body-xl": ["1.375rem", { "lineHeight": "2.25rem", "letterSpacing": "0.005em", "fontWeight": "400" }],
+            "label-caps": ["0.6875rem", { "lineHeight": "1rem", "letterSpacing": "0.14em", "fontWeight": "600" }],
+            "headline-xl-mobile": ["2.25rem", { "lineHeight": "2.625rem", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "display-hero": ["5rem", { "lineHeight": "5.25rem", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+            "headline-sm": ["1.375rem", { "lineHeight": "1.75rem", "letterSpacing": "0.01em", "fontWeight": "600" }],
+            "headline-lg": ["2.5rem", { "lineHeight": "2.875rem", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "colophon": ["0.75rem", { "lineHeight": "1.125rem", "letterSpacing": "0.02em", "fontWeight": "400" }],
+            "headline-xl": ["3.5rem", { "lineHeight": "3.875rem", "letterSpacing": "-0.015em", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .book-shadow {
+      box-shadow: 0 4px 16px -2px rgba(17, 17, 19, 0.08), 0 16px 36px -4px rgba(60, 48, 30, 0.12);
+      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .book-shadow:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 24px -2px rgba(17, 17, 19, 0.12), 0 24px 44px -4px rgba(60, 48, 30, 0.18);
+    }
+    .paper-deckle {
+      background-image: radial-gradient(#d6cfc2 0.75px, transparent 0.75px);
+      background-size: 16px 16px;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface antialiased selection:bg-secondary-fixed selection:text-on-secondary-fixed min-h-screen flex flex-col">
+<!-- ========================================================================= -->
+<!-- 1. TopNavBar (Shared Component JSON Source of Truth)                      -->
+<!-- ========================================================================= -->
+<header class="w-full bg-surface dark:bg-primary-container border-b border-surface-container-highest dark:border-on-surface-variant sticky top-0 z-50">
+<div class="w-full px-8 md:px-16 max-w-7xl mx-auto flex items-center justify-between py-6">
+<!-- Brand Logo Anchor -->
+<a class="font-headline-md text-headline-md tracking-[0.15em] font-medium text-primary dark:text-inverse-primary hover:opacity-85 transition-opacity" href="#">
+        VOICE
+      </a>
+<!-- Desktop Navigation Links -->
+<nav class="hidden md:flex items-center space-x-8">
+<a class="border-b border-secondary dark:border-secondary-fixed text-primary dark:text-on-primary pb-1 font-label-nav text-label-nav" href="#catalogo">
+          Catálogo
+        </a>
+<a class="text-on-surface-variant dark:text-outline-variant font-label-nav text-label-nav tracking-[0.04em] hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#colecoes">
+          Coleções Nobres
+        </a>
+<a class="text-on-surface-variant dark:text-outline-variant font-label-nav text-label-nav tracking-[0.04em] hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#autores">
+          Autores
+        </a>
+<a class="text-on-surface-variant dark:text-outline-variant font-label-nav text-label-nav tracking-[0.04em] hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#vozes">
+          Vozes Contemporâneas
+        </a>
+<a class="text-on-surface-variant dark:text-outline-variant font-label-nav text-label-nav tracking-[0.04em] hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#clube">
+          Clube do Livro
+        </a>
+<a class="text-on-surface-variant dark:text-outline-variant font-label-nav text-label-nav tracking-[0.04em] hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#revista">
+          Revista
+        </a>
+</nav>
+<!-- Trailing Action Icons & Utilities -->
+<div class="flex items-center space-x-6 text-primary dark:text-inverse-primary">
+<button aria-label="Buscar" class="flex items-center gap-1.5 hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200 font-label-nav text-label-nav" type="button">
+<span class="material-symbols-outlined text-[20px]" data-icon="search">search</span>
+<span class="hidden lg:inline text-on-surface-variant font-body-sm">Buscar</span>
+</button>
+<button aria-label="Sacola (0)" class="flex items-center gap-1.5 hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200 font-label-nav text-label-nav" type="button">
+<span class="material-symbols-outlined text-[20px]" data-icon="shopping_bag">shopping_bag</span>
+<span class="font-body-sm">Sacola (0)</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<!-- ========================================================================= -->
+<!-- 2. Hero Section: Editorial Masterpiece (A Arquitetura da Memória)        -->
+<!-- ========================================================================= -->
+<section class="relative bg-surface overflow-hidden border-b border-surface-container-highest">
+<!-- Subtle watermark registration mark -->
+<div class="absolute top-12 right-12 select-none opacity-5 font-headline-xl text-[14rem] leading-none pointer-events-none text-primary">
+        V
+      </div>
+<div class="max-w-7xl mx-auto px-8 md:px-16 pt-16 pb-24 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+<!-- Book Curatorial Column (Left) -->
+<div class="lg:col-span-7 space-y-8">
+<div class="inline-flex items-center gap-3">
+<span class="px-2.5 py-1 bg-surface-container text-secondary font-label-caps text-label-caps tracking-[0.14em] uppercase border border-surface-container-highest">
+              Obra Magna da Estação
+            </span>
+<span class="text-outline text-body-sm font-body-sm">•</span>
+<span class="text-on-surface-variant font-body-sm text-body-sm">
+              Tiragem Especial de Colecionador N° 048/500
+            </span>
+</div>
+<div class="space-y-4">
+<h1 class="font-display-hero text-display-hero text-primary tracking-tight">
+              A Arquitetura da Memória
+            </h1>
+<p class="font-body-xl text-body-xl italic text-on-surface-variant">
+              Por Helena Valença, laureada com o Prêmio Camões &amp; Finalista do Booker Internacional
+            </p>
+</div>
+<!-- Major Critical Acclaim -->
+<blockquote class="p-6 bg-surface-container-low border-l-2 border-secondary space-y-2">
+<p class="font-body-xl text-body-xl italic text-primary leading-relaxed">
+              “Uma obra-prima incontestável do século XXI. Um tratado luminoso sobre o esquecimento, as cidades perdidas e a reconstrução lírica do afeto.”
+            </p>
+<cite class="block font-label-caps text-label-caps uppercase text-secondary tracking-widest not-italic">
+              — The Literary Review, Londres
+            </cite>
+</blockquote>
+<!-- Exclusive Physical Colophon Attributes -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2 border-t border-surface-container-highest text-on-surface-variant">
+<div>
+<span class="block font-label-caps text-label-caps text-secondary uppercase">Acabamento</span>
+<span class="font-body-sm text-body-sm text-primary font-medium">Capa dura em linho escuro &amp; gravação a ouro</span>
+</div>
+<div>
+<span class="block font-label-caps text-label-caps text-secondary uppercase">Papel</span>
+<span class="font-body-sm text-body-sm text-primary font-medium">Pólen Soft 90g/m² com corte rústico</span>
+</div>
+<div>
+<span class="block font-label-caps text-label-caps text-secondary uppercase">Acompanhamento</span>
+<span class="font-body-sm text-body-sm text-primary font-medium">Pôster numerado &amp; Ensaio crítico inédito</span>
+</div>
+</div>
+<!-- CTAs -->
+<div class="flex flex-wrap items-center gap-5 pt-4">
+<button class="bg-primary text-surface px-8 py-3.5 font-label-caps text-label-caps uppercase tracking-[0.14em] hover:bg-neutral-800 transition-colors duration-150 flex items-center gap-3">
+<span>Garantir Edição Limitada — R$ 148</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<button class="border border-primary text-primary px-7 py-3.5 font-label-caps text-label-caps uppercase tracking-[0.14em] hover:bg-primary hover:text-surface transition-all duration-150 flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]" data-icon="menu_book">menu_book</span>
+<span>Folhear Primeiras Páginas (PDF)</span>
+</button>
+</div>
+</div>
+<!-- Book Object & Art Canvas (Right) -->
+<div class="lg:col-span-5 flex justify-center lg:justify-end">
+<div class="relative w-full max-w-[380px]">
+<!-- Decorative Bookcloth Mat Backdrop -->
+<div class="absolute -inset-4 bg-surface-container-high rotate-1 border border-surface-container-highest"></div>
+<div class="relative book-shadow bg-surface-container-low border border-surface-container-highest overflow-hidden aspect-[1/1.48]">
+<!-- Realistic Book Cover Visual Rendering -->
+<img class="w-full h-full object-cover" data-alt="A luxurious physical book cover titled A Arquitetura da Memória in pristine condition resting on soft parchment linen. The hardbound dark charcoal book cloth features subtle metallic gold foil embossed serif typography, deckled edges, and an exquisite minimalist architectural linework drawing of classical arches under soft diffused natural window illumination in an intellectual editorial style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCi6T0gIkFHH9_BtTcE5Fr_iprztjvmz0YxCOE4yCs_JoMAauV4Nc00QxU4Pigng5Lv8ZWp2JYzPCYAcRWbsTkbpWMvIhEjgqNvZTneMt4atBHY82gEuQBQaTldvoBBXUUAZLTb1m-VbVIgxMnw1mFOoGaJ4zp_BBSWBSckTXKYE_fFH2eyNsOrHO6xI14nQjq3XMu8u2HPFsuLlSFzs2hIXttgJBRs8c6iMQ8Jtx-0k88cB1nDtZ7_h0VdpR7VwtbRb4Jz7ghjPQ"/>
+<!-- Subtle Bookmark Ribbon Overlay -->
+<div class="absolute top-0 right-8 w-5 h-16 bg-secondary-container border-b-4 border-secondary shadow-md transform -translate-y-1"></div>
+<!-- Collector seal -->
+<div class="absolute bottom-5 left-5 bg-primary/95 text-surface px-3 py-1.5 font-label-caps text-[10px] tracking-widest uppercase border border-secondary">
+                1ª Edição de Luxo
+              </div>
+</div>
+<!-- Mini Caption -->
+<p class="text-center font-colophon text-colophon text-on-surface-variant mt-4 italic">
+              Encadernação artesanal em ateliê próprio • Porto, 2025
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================================================= -->
+<!-- 3. Manifesto & Números de Prestígio                                       -->
+<!-- ========================================================================= -->
+<section class="bg-surface-container-low border-b border-surface-container-highest py-12">
+<div class="max-w-7xl mx-auto px-8 md:px-16 space-y-10">
+<div class="max-w-3xl mx-auto text-center space-y-3">
+<p class="font-label-caps text-label-caps uppercase text-secondary tracking-[0.2em]">
+            Tradição &amp; Vanguarda Editorial
+          </p>
+<h2 class="font-headline-md text-headline-md text-primary font-normal leading-snug">
+            “Desde 1984 publicando vozes seminais, ficção extraordinária e o melhor do pensamento mundial.”
+          </h2>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8 pt-6 border-t border-surface-container-highest divide-y md:divide-y-0 md:divide-x divide-surface-container-highest">
+<div class="text-center pt-4 md:pt-0">
+<span class="block font-headline-lg text-headline-lg text-primary">42</span>
+<span class="block font-body-sm text-body-sm text-on-surface-variant mt-1">Prêmios Internacionais</span>
+</div>
+<div class="text-center pt-4 md:pt-0">
+<span class="block font-headline-lg text-headline-lg text-primary">180+</span>
+<span class="block font-body-sm text-body-sm text-on-surface-variant mt-1">Títulos Nobres em Catálogo</span>
+</div>
+<div class="text-center pt-4 md:pt-0">
+<span class="block font-headline-lg text-headline-lg text-primary">14</span>
+<span class="block font-body-sm text-body-sm text-on-surface-variant mt-1">Idiomas Traduzidos</span>
+</div>
+<div class="text-center pt-4 md:pt-0">
+<span class="block font-headline-lg text-headline-lg text-primary">100%</span>
+<span class="block font-body-sm text-body-sm text-on-surface-variant mt-1">Papel Certificado FSC® Pólen</span>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================================================= -->
+<!-- 4. Coleções de Destaque & Catálogo Curado (Bento Editorial Grid)          -->
+<!-- ========================================================================= -->
+<section class="py-20 bg-surface border-b border-surface-container-highest" id="catalogo">
+<div class="max-w-7xl mx-auto px-8 md:px-16 space-y-12">
+<!-- Header & Category Filters -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-surface-container-highest pb-6">
+<div>
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-[0.14em]">Acervo Singular</span>
+<h2 class="font-headline-lg text-headline-lg text-primary mt-1">Catálogo Curado</h2>
+</div>
+<!-- Editorial Category Filter Tabs -->
+<div class="flex flex-wrap gap-2 text-label-caps">
+<button class="px-4 py-2 bg-primary text-surface font-label-caps text-label-caps tracking-wider uppercase">
+              Lançamentos
+            </button>
+<button class="px-4 py-2 bg-surface-container-low text-on-surface-variant hover:text-primary border border-surface-container-highest font-label-caps text-label-caps tracking-wider uppercase transition-colors">
+              Clássicos Essenciais
+            </button>
+<button class="px-4 py-2 bg-surface-container-low text-on-surface-variant hover:text-primary border border-surface-container-highest font-label-caps text-label-caps tracking-wider uppercase transition-colors">
+              Poesia Contemporânea
+            </button>
+<button class="px-4 py-2 bg-surface-container-low text-on-surface-variant hover:text-primary border border-surface-container-highest font-label-caps text-label-caps tracking-wider uppercase transition-colors">
+              Filosofia &amp; Ensaios
+            </button>
+</div>
+</div>
+<!-- Curated Book Grid (4 Items Showcase) -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Card 1 -->
+<article class="group bg-surface-container-low border border-surface-container-highest p-5 flex flex-col justify-between transition-all duration-200">
+<div>
+<div class="relative aspect-[1/1.48] overflow-hidden bg-surface-container mb-5 book-shadow">
+<img class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300" data-alt="An artistic high-end book jacket of As Sombras de Lisboa by Manuel Antunes. Deep midnight navy background with intricate blind debossed gold foil geometric tramways and cobblestone typography, standing in vertical portrait perspective under soft museum-grade lighting in a sophisticated editorial palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLYQim-R0YQu5uWdPmvOefORDCS0COZJ7seFH0hifB8bJLYSNCq9DAgnvwZtbc5YltZnm0Ceolg0zyVLh_Mg2UpYpYe7A0FAywiOj8ypOM0vQlIyJIEjWwQTP-ojEV6GoRfxmR2jDKlsuag2p-oi1GfcJkA_LrJgqRSWgUiI-iLMTT3G0E7yAWwTuIwvbtFYpWgsOEyu-1yaukjb4Wa5vHMZ4wtF7agM8ZTm3zv3LXziJIuhnHw3DcW9OUAuPYOVUKWZEJerBK9w"/>
+<span class="absolute top-3 left-3 bg-surface px-2 py-0.5 font-label-caps text-[10px] text-primary border border-surface-container-highest">
+                  Ficção Ibérica
+                </span>
+</div>
+<p class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">Romance Contemporâneo</p>
+<h3 class="font-headline-sm text-headline-sm text-primary mt-1 group-hover:text-secondary transition-colors">
+                As Sombras de Lisboa
+              </h3>
+<p class="font-body-lg text-body-lg italic text-on-surface-variant mt-0.5">
+                Manuel Antunes
+              </p>
+</div>
+<div class="mt-6 pt-4 border-t border-surface-container-highest flex items-center justify-between">
+<div>
+<span class="block font-body-sm text-body-sm text-outline">Capa Dura • 412 p.</span>
+<span class="font-headline-sm text-headline-sm text-primary">R$ 118</span>
+</div>
+<button class="p-2.5 bg-primary text-surface hover:bg-neutral-800 transition-colors" title="Adicionar à Sacola">
+<span class="material-symbols-outlined text-[18px]" data-icon="add_shopping_cart">add_shopping_cart</span>
+</button>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="group bg-surface-container-low border border-surface-container-highest p-5 flex flex-col justify-between transition-all duration-200">
+<div>
+<div class="relative aspect-[1/1.48] overflow-hidden bg-surface-container mb-5 book-shadow">
+<img class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300" data-alt="An austere minimalist book cover titled Teoria da Solidão by Clarice V. Mendes. Cream off-white cover with single brush stroke in rich umber and crisp black serif typography, displaying elegant archival paper texture under crisp gentle shadow in an intellectual European modern art style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9g_eF8__unFTDfSvA9ayCkVmAEEAgyoXsiW2TjwQQtG-3fts4CNgbMNSlSSKnA1MTmMQ_mIHRaf8nyiSGfD7CyjnXvJE7RZr0jLj_Ips7WmitFcsl3yHqacJ5D0T5lS3jMdkLSERABjnPGSON-YPme0PTn8GUSPb9sh3L29rynsZMrdS8R2SzZrYMrYYXP7TL0pFolMkI-4JHMtlhaUMkDgT7_Naqyaizhe5Q6cSOev2eIOB_ItwUaI2NwRJBK4D3rgY97NahHQ"/>
+<span class="absolute top-3 left-3 bg-surface px-2 py-0.5 font-label-caps text-[10px] text-primary border border-surface-container-highest">
+                  Filosofia
+                </span>
+</div>
+<p class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">Ensaio &amp; Crítica</p>
+<h3 class="font-headline-sm text-headline-sm text-primary mt-1 group-hover:text-secondary transition-colors">
+                Teoria da Solidão
+              </h3>
+<p class="font-body-lg text-body-lg italic text-on-surface-variant mt-0.5">
+                Clarice V. Mendes
+              </p>
+</div>
+<div class="mt-6 pt-4 border-t border-surface-container-highest flex items-center justify-between">
+<div>
+<span class="block font-body-sm text-body-sm text-outline">Brochura Nobre • 288 p.</span>
+<span class="font-headline-sm text-headline-sm text-primary">R$ 89</span>
+</div>
+<button class="p-2.5 bg-primary text-surface hover:bg-neutral-800 transition-colors" title="Adicionar à Sacola">
+<span class="material-symbols-outlined text-[18px]" data-icon="add_shopping_cart">add_shopping_cart</span>
+</button>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="group bg-surface-container-low border border-surface-container-highest p-5 flex flex-col justify-between transition-all duration-200">
+<div>
+<div class="relative aspect-[1/1.48] overflow-hidden bg-surface-container mb-5 book-shadow">
+<img class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300" data-alt="A collector edition hardcover poetry book titled Cânticos do Mar Egeu by Nikos Asteriou. Deep sea-foam celadon fabric cover with stamped antique bronze typographic Greek motifs and gilded top edge, shot on tactile parchment desk with soft morning shadows in a classical literary mood." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2ZD1h_eF0q35vnDorfSDu3sYOALVJ-22RYtV7sbCcF8n-5-NO0NtEUMkaYZz_74ruLVKpGPvssLFq3-Y9J3uIE7Cezet2AchGHOFv3GIlcq9bfvPmFh8dNOmMOqyVdkK6Lr-Ncrlqq480OFaRxzbE8PAV-SLh0ehWdc-Hk_0lRiIbw0KjUFgTRbh3aFKlu__pj7jzFB_ekk7hSdbah4lrJgE4v-t54AiDw3Ar5qX8Sf4YcIEW-YO_iitaZEL48XVJmnrA0jziBA"/>
+<span class="absolute top-3 left-3 bg-surface px-2 py-0.5 font-label-caps text-[10px] text-primary border border-surface-container-highest">
+                  Edição Bilíngue
+                </span>
+</div>
+<p class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">Poesia Traduzida</p>
+<h3 class="font-headline-sm text-headline-sm text-primary mt-1 group-hover:text-secondary transition-colors">
+                Cânticos do Mar Egeu
+              </h3>
+<p class="font-body-lg text-body-lg italic text-on-surface-variant mt-0.5">
+                Nikos Asteriou (Trad. Sofia Braga)
+              </p>
+</div>
+<div class="mt-6 pt-4 border-t border-surface-container-highest flex items-center justify-between">
+<div>
+<span class="block font-body-sm text-body-sm text-outline">Capa Dura • 240 p.</span>
+<span class="font-headline-sm text-headline-sm text-primary">R$ 104</span>
+</div>
+<button class="p-2.5 bg-primary text-surface hover:bg-neutral-800 transition-colors" title="Adicionar à Sacola">
+<span class="material-symbols-outlined text-[18px]" data-icon="add_shopping_cart">add_shopping_cart</span>
+</button>
+</div>
+</article>
+<!-- Card 4 -->
+<article class="group bg-surface-container-low border border-surface-container-highest p-5 flex flex-col justify-between transition-all duration-200">
+<div>
+<div class="relative aspect-[1/1.48] overflow-hidden bg-surface-container mb-5 book-shadow">
+<img class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300" data-alt="A majestic book jacket titled O Peso do Tempo by Arthur von Bahr. Deep burgundy leather texture with crisp gold foil stamped serif fonts and a blind relief hourglass motif, set against an unbleached paper background with crisp directional studio lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlCE8Go4IJg1DvA7GvRN2dMGZQCjJKkW0hutr7ktHIRv5dzaCUzJkWHO7UQbOi1Gxo1fTT2nEb-4uqWbHOGPwdCQe2QNldMKMshVpo1ZNcmYrgSfL2C115jQ6GjQtpGFeIsV0xrIFe2Uf6NEs4_vwT6jOYwzlPVzU6PQBWPD3VKIsMsxNQjQPZPxGTPb4hdX5JuXcTrfRFQ_pOWuV1oE73EwFZZkAWFkUosu6dqSPkERIBJmnvijphYxXrfRBtqp-A5Eas9I9yzg"/>
+<span class="absolute top-3 left-3 bg-surface px-2 py-0.5 font-label-caps text-[10px] text-primary border border-surface-container-highest">
+                  Prêmio da Crítica
+                </span>
+</div>
+<p class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">Ficção Histórica</p>
+<h3 class="font-headline-sm text-headline-sm text-primary mt-1 group-hover:text-secondary transition-colors">
+                O Peso do Tempo
+              </h3>
+<p class="font-body-lg text-body-lg italic text-on-surface-variant mt-0.5">
+                Arthur von Bahr
+              </p>
+</div>
+<div class="mt-6 pt-4 border-t border-surface-container-highest flex items-center justify-between">
+<div>
+<span class="block font-body-sm text-body-sm text-outline">Capa Dura • 528 p.</span>
+<span class="font-headline-sm text-headline-sm text-primary">R$ 132</span>
+</div>
+<button class="p-2.5 bg-primary text-surface hover:bg-neutral-800 transition-colors" title="Adicionar à Sacola">
+<span class="material-symbols-outlined text-[18px]" data-icon="add_shopping_cart">add_shopping_cart</span>
+</button>
+</div>
+</article>
+</div>
+<!-- View Full Catalog Action -->
+<div class="text-center pt-4">
+<a class="inline-flex items-center gap-2 text-primary font-label-caps text-label-caps uppercase tracking-[0.14em] pb-1 border-b border-secondary hover:text-secondary transition-colors" href="#">
+<span>Explorar Todas as 180 Obras no Catálogo Completo</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="north_east">north_east</span>
+</a>
+</div>
+</div>
+</section>
+<!-- ========================================================================= -->
+<!-- 5. Seção de Autores Seminais ("Vozes Que Definem Nosso Tempo")             -->
+<!-- ========================================================================= -->
+<section class="py-20 bg-surface-container-low border-b border-surface-container-highest" id="autores">
+<div class="max-w-7xl mx-auto px-8 md:px-16 space-y-12">
+<div class="max-w-2xl space-y-2">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-[0.14em]">Corpo de Autores</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">Vozes Que Definem Nosso Tempo</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant italic">
+            Ensaios, prosas e dramaturgias concebidos por pensadores cujas palavras transcendem efemeridades.
+          </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Author 1 -->
+<div class="bg-surface border border-surface-container-highest p-6 space-y-5">
+<div class="aspect-[4/5] bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover filter grayscale contrast-110" data-alt="Monochrome medium-format portrait of Helena Valença, an intellectual woman in her late fifties wearing a dark cashmere turtleneck, captured with delicate analog film grain and expressive natural side-lighting against an unadorned library wall." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7U3nRuzN-CxrWOG9nwi4LoxWC7ir1eHEFs5v2ecgw7_fKCkOZvEibF136M6EPC5YTj-gmXxr2cT8IeS7wJ30oOKRqkxWtownEpNjh0N6JkHB7Pd2CCaj3h1a86CUGZodR9VXBG2Xb7Oo2pJsW9SGu6APoTNu_tjsBNxUDcDOTtxiOiiNolKbwP0EEZ0wfLb4lrPi2BWteSsTTRFebSHv1YSLsGA1Gqg3CJxW-2EArJ4eqZEdEzUode3kupzDwnl_K4GGZnsqH_w"/>
+</div>
+<div class="space-y-2">
+<h3 class="font-headline-md text-headline-md text-primary">Helena Valença</h3>
+<p class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">Romancista &amp; Ensaísta • Lisboa</p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Ganhadora de múltiplos prêmios ibero-americanos. Seus romances exploram as fissuras da memória individual face aos desmoronamentos coletivos.
+              </p>
+</div>
+<div class="pt-3 border-t border-surface-container-highest text-body-sm font-body-sm text-outline">
+<span class="text-primary font-medium">Obras pela Voice:</span> A Arquitetura da Memória (2025), Mar Interior (2021).
+            </div>
+</div>
+<!-- Author 2 -->
+<div class="bg-surface border border-surface-container-highest p-6 space-y-5">
+<div class="aspect-[4/5] bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover filter grayscale contrast-110" data-alt="Intense high-contrast black-and-white analog photograph portrait of Arthur von Bahr, a distinguished writer with thoughtful gaze wearing a wool jacket in a sunlit Scandinavian writer studio with book-stacked desks in soft focus background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjC1BqaTGw1sm0xOvJ99CQR9OhAP5oT3RV2dn_f2BYQhxqXsQsNWjsCWL61GjLApwF29Tch_6gvYuX1wl4k-HHU4HWHW5YIqJGNtVlZcA1Ghm3oLB5VInoaNwhYA06B4A0B-Rvl1Sdl7kVN2dLIvQtw6O582xUGe_1xCi6O2Cco0OAxileTlpudfnf964pB01u2r9ANZI8iuKltdAsp6i-5D8ynkirNxE4CMdnqYRiltlHYTXAONq_wzAE_Luuk0uR8p59Knsgog"/>
+</div>
+<div class="space-y-2">
+<h3 class="font-headline-md text-headline-md text-primary">Arthur von Bahr</h3>
+<p class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">Filósofo &amp; Ficcionista • Estocolmo</p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Reconhecido pela prosa densa e arquitetural. Traduzido em mais de doze países, aborda o impacto da tecnologia e da temporalidade na psique humana.
+              </p>
+</div>
+<div class="pt-3 border-t border-surface-container-highest text-body-sm font-body-sm text-outline">
+<span class="text-primary font-medium">Obras pela Voice:</span> O Peso do Tempo (2024), Fragmentos da Cidade Alta (2019).
+            </div>
+</div>
+<!-- Author 3 -->
+<div class="bg-surface border border-surface-container-highest p-6 space-y-5">
+<div class="aspect-[4/5] bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover filter grayscale contrast-110" data-alt="Analog film portrait of Clarice V. Mendes in crisp black and white, holding an antique fountain pen, contemplative posture beside tall studio windows with dramatic natural chiaroscuro shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDp6CDsCR8xDlz7Qe69lsTTOUiE5Q0uTySix-yrUiWF0y7zb79iZah1b8uH5ZOxDS0kiMxNGiWW3PBmQcPzVMGJbTbj4LKSZ5HmfXU-kAM7rsz1zfz9i5dbgqAJB29vI7Jbb1jA50nVrTBHIWNAUIu8O3_Poa-RZORPJhAJH4VeagjOZOQfohzGEn5PJAhQCjSZb3upIxWVuADCGcX5aZ6n7ZJXkSJc9B_VHiGFTvdGfxResyTp6gYSr1ZoXyRaBoxCQJdaWawb4Q"/>
+</div>
+<div class="space-y-2">
+<h3 class="font-headline-md text-headline-md text-primary">Clarice V. Mendes</h3>
+<p class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">Poeta &amp; Crítica Literária • São Paulo</p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Doutora em Letras Clássicas e colunista cultural. Sua voz lírica articula o silêncio urbano e as genealogias afetivas com rara precisão formal.
+              </p>
+</div>
+<div class="pt-3 border-t border-surface-container-highest text-body-sm font-body-sm text-outline">
+<span class="text-primary font-medium">Obras pela Voice:</span> Teoria da Solidão (2024), Cartografia do Silêncio (2022).
+            </div>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================================================= -->
+<!-- 6. O Clube Voice (Assinatura Literária de Luxo)                            -->
+<!-- ========================================================================= -->
+<section class="py-24 bg-primary text-surface relative overflow-hidden" id="clube">
+<div class="max-w-7xl mx-auto px-8 md:px-16 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<!-- Left: Subscription Value & Features -->
+<div class="lg:col-span-6 space-y-6">
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-neutral-900 border border-secondary text-secondary-fixed font-label-caps text-label-caps uppercase tracking-widest">
+            Experiência de Colecionador
+          </div>
+<h2 class="font-headline-xl text-headline-xl text-surface font-normal">
+            O Clube Voice
+          </h2>
+<p class="font-body-xl text-body-xl text-surface-variant italic">
+            Receba mensalmente em sua biblioteca uma obra inédita em tiragem exclusiva de luxo, muito antes de sua chegada às livrarias convencionais.
+          </p>
+<ul class="space-y-4 pt-2 text-surface-variant">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-[22px] mt-0.5" data-icon="auto_stories">auto_stories</span>
+<span class="font-body-md text-body-md">Livro inédito com capa dura em tecido nobre, fitilho em gorgurão e gravação a quente.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-[22px] mt-0.5" data-icon="bookmark">bookmark</span>
+<span class="font-body-md text-body-md">Marcador de páginas comemorativo em latão maciço gravado à mão.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-[22px] mt-0.5" data-icon="article">article</span>
+<span class="font-body-md text-body-md">Libreto exclusivo com ensaio crítico do tradutor e contextualização histórica.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-[22px] mt-0.5" data-icon="inventory_2">inventory_2</span>
+<span class="font-body-md text-body-md">Caixa-luva protetora serigrafada para salvaguarda permanente do exemplar.</span>
+</li>
+</ul>
+<div class="pt-6 flex flex-wrap items-baseline gap-4 border-t border-neutral-800">
+<div>
+<span class="text-surface-variant font-label-caps text-label-caps uppercase">Plano Anual Colecionador</span>
+<div class="text-surface font-headline-lg text-headline-lg">
+                R$ 129 <span class="font-body-md text-body-md text-surface-variant">/ mês</span>
+</div>
+</div>
+<button class="bg-secondary hover:bg-yellow-600 text-surface font-label-caps text-label-caps uppercase tracking-widest px-8 py-3.5 transition-colors duration-150">
+              Assinar o Clube Literário
+            </button>
+</div>
+</div>
+<!-- Right: Box Mockup Visual Asset -->
+<div class="lg:col-span-6 flex justify-center">
+<div class="relative w-full max-w-[460px] aspect-square bg-neutral-900 border border-neutral-800 p-6 flex flex-col justify-center items-center">
+<img class="w-full h-full object-cover shadow-2xl" data-alt="A curated high-luxury unboxing composition of a monthly literary subscription box on dark slate table. Features a hardbound linen-cloth foil-stamped book with matching slipcase, an engraved antique brass ribbon bookmark, a minimalist chapbook printed on raw vellum paper, and a personalized wax-sealed wax card in warm dramatic atmospheric studio lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBr176ibfIO7hAnnOybgZywJdJir0tofcUKijBiJw8H8zAfH-45aRMUyXTAGDXn8zW95IAV_KmANwQNkGhkCYWfV6TsGZv7anRpkyKQjbvNTGtAXqOZvkZXjdUPQkwlTPjDq8wkbcgC_9wW04IEkFTFr6X3OEmuO6PFi2XG9ixQ3ZnXgYK55nUWefhQm26vIUW8C2nETJZCXPIRYyIgzFZ58lYQCOffr6iDwr-DSc051Yfwd-vYWkDF63D5HwC0Ofwpxe5R7_xrkg"/>
+<div class="absolute -bottom-4 right-4 bg-surface text-primary px-4 py-2 border border-secondary font-label-caps text-label-caps tracking-widest uppercase">
+              Caixa do Mês: Nº 114
+            </div>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================================================= -->
+<!-- 7. Revista Literária / Ensaios & Crítica (Gazeta Elegante)                -->
+<!-- ========================================================================= -->
+<section class="py-20 bg-surface border-b border-surface-container-highest" id="revista">
+<div class="max-w-7xl mx-auto px-8 md:px-16 space-y-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-surface-container-highest pb-6">
+<div>
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-[0.14em]">Pensamento Crítico</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">Revista Voice • Ensaios</h2>
+</div>
+<a class="font-label-caps text-label-caps text-primary hover:text-secondary uppercase tracking-widest flex items-center gap-1.5 pb-1 border-b border-secondary" href="#">
+<span>Ver Arquivo de Ensaios</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Article 1 -->
+<article class="space-y-4">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">Ensaio de Capa • Edição 82</span>
+<h3 class="font-headline-md text-headline-md text-primary hover:text-secondary cursor-pointer transition-colors leading-snug">
+              A permanência do papel num tempo de memórias voláteis
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Por Dr. Leonardo Fialho. Uma investigação ontológica sobre o peso dos objetos físicos e a retenção neurológica da atenção concentrada na leitura de romances volumosos.
+            </p>
+<div class="font-colophon text-colophon text-outline italic">
+              12 min de leitura • Publicado em 14 de Janeiro, 2025
+            </div>
+</article>
+<!-- Article 2 -->
+<article class="space-y-4">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">Tradução &amp; Ofício</span>
+<h3 class="font-headline-md text-headline-md text-primary hover:text-secondary cursor-pointer transition-colors leading-snug">
+              Traduzir o mar: o rigor poético nos Cânticos de Nikos Asteriou
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Por Sofia Braga. Reflexões da tradutora sobre as cadências do grego moderno e a busca pelo compasso métrico adequado em língua portuguesa.
+            </p>
+<div class="font-colophon text-colophon text-outline italic">
+              8 min de leitura • Publicado em 08 de Janeiro, 2025
+            </div>
+</article>
+<!-- Article 3 -->
+<article class="space-y-4">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">História Tipográfica</span>
+<h3 class="font-headline-md text-headline-md text-primary hover:text-secondary cursor-pointer transition-colors leading-snug">
+              O renascimento de Garamond: a elegância que sobrevive a cinco séculos
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Por Camila Rossi. Como os tipos franceses renascentistas continuam ditando a legibilidade e o deleite visual nas melhores edições mundiais.
+            </p>
+<div class="font-colophon text-colophon text-outline italic">
+              15 min de leitura • Publicado em 28 de Dezembro, 2024
+            </div>
+</article>
+</div>
+</div>
+</section>
+<!-- ========================================================================= -->
+<!-- 8. Newsletter Cultural Exclusiva ("O Colofão")                            -->
+<!-- ========================================================================= -->
+<section class="py-16 bg-surface-container-low border-b border-surface-container-highest">
+<div class="max-w-4xl mx-auto px-8 text-center space-y-6">
+<span class="material-symbols-outlined text-secondary text-[36px]" data-icon="mark_email_read">mark_email_read</span>
+<div class="space-y-2">
+<h2 class="font-headline-md text-headline-md text-primary">Receba “O Colofão”</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant italic max-w-xl mx-auto">
+            A missiva semanal de nosso editor-chefe com reflexões sobre o mundo dos livros, originais garimpados e lançamentos exclusivos.
+          </p>
+</div>
+<form class="flex flex-col sm:flex-row items-center justify-center gap-3 max-w-md mx-auto pt-2" onsubmit="event.preventDefault();">
+<input class="w-full bg-surface border border-outline-variant px-4 py-3 text-body-sm font-body-sm text-primary placeholder-outline focus:outline-none focus:border-primary" placeholder="Seu endereço de e-mail literário..." required="" type="email"/>
+<button class="w-full sm:w-auto bg-primary text-surface px-6 py-3 font-label-caps text-label-caps uppercase tracking-widest hover:bg-neutral-800 transition-colors whitespace-nowrap" type="submit">
+            Subscrever
+          </button>
+</form>
+<p class="font-colophon text-colophon text-outline">
+          Respeitamos seu tempo e seu silêncio. Sem publicidade desnecessária. Descadastre-se a qualquer momento.
+        </p>
+</div>
+</section>
+</main>
+<!-- ========================================================================= -->
+<!-- 9. Footer (Shared Component JSON Source of Truth)                         -->
+<!-- ========================================================================= -->
+<footer class="w-full bg-surface-container-low dark:bg-primary-container border-t border-surface-container-highest dark:border-on-surface-variant text-primary dark:text-inverse-primary">
+<div class="w-full px-8 md:px-16 max-w-7xl mx-auto py-16 flex flex-col gap-12">
+<!-- Top Grid: Brand Identity & Links Clusters -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-10">
+<!-- Brand & Mission Column -->
+<div class="md:col-span-4 space-y-4">
+<span class="font-headline-lg text-headline-lg tracking-[0.12em] font-normal text-primary dark:text-inverse-primary block">
+            VOICE
+          </span>
+<p class="font-body-sm text-body-sm text-on-surface-variant dark:text-outline-variant max-w-sm">
+            Casa editorial devotada à preservação da estética livresca, ao rigor da tradução e ao fomento de autores que redefinem os caminhos da literatura global.
+          </p>
+<div class="pt-2 font-colophon text-colophon text-outline">
+            Sede: Rua das Janelas Verdes, 48 • Chiado, Lisboa • Escritório Brasil: Alameda Lorena, 1200, São Paulo
+          </div>
+</div>
+<!-- Links Clusters Column (Strict JSON mapping) -->
+<div class="md:col-span-8 grid grid-cols-2 sm:grid-cols-3 gap-8">
+<div class="space-y-3">
+<h4 class="font-label-caps text-label-caps uppercase text-secondary tracking-widest">Curadoria</h4>
+<ul class="space-y-2">
+<li>
+<a class="text-on-surface-variant dark:text-outline-variant font-body-sm text-body-sm hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">
+                  Manifesto Literário
+                </a>
+</li>
+<li>
+<a class="text-on-surface-variant dark:text-outline-variant font-body-sm text-body-sm hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">
+                  Catálogo Completo
+                </a>
+</li>
+<li>
+<a class="text-on-surface-variant dark:text-outline-variant font-body-sm text-body-sm hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">
+                  Colofão Digital
+                </a>
+</li>
+</ul>
+</div>
+<div class="space-y-3">
+<h4 class="font-label-caps text-label-caps uppercase text-secondary tracking-widest">Institucional</h4>
+<ul class="space-y-2">
+<li>
+<a class="text-on-surface-variant dark:text-outline-variant font-body-sm text-body-sm hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">
+                  Submissão de Originais
+                </a>
+</li>
+<li>
+<a class="text-on-surface-variant dark:text-outline-variant font-body-sm text-body-sm hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">
+                  Imprensa &amp; Comunicação
+                </a>
+</li>
+<li>
+<a class="text-on-surface-variant dark:text-outline-variant font-body-sm text-body-sm hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">
+                  Direitos &amp; Tradução
+                </a>
+</li>
+</ul>
+</div>
+<div class="space-y-3">
+<h4 class="font-label-caps text-label-caps uppercase text-secondary tracking-widest">Salvaguarda</h4>
+<ul class="space-y-2">
+<li>
+<a class="text-on-surface-variant dark:text-outline-variant font-body-sm text-body-sm hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">
+                  Política de Privacidade
+                </a>
+</li>
+<li class="pt-2">
+<span class="inline-flex items-center gap-1.5 px-2 py-1 bg-surface border border-surface-container-highest font-colophon text-colophon text-outline">
+<span class="material-symbols-outlined text-[16px] text-secondary" data-icon="eco">eco</span>
+                  Papel Pólen 100% Acid-Free
+                </span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Bottom Colophon & Legal Line -->
+<div class="pt-8 border-t border-surface-container-highest dark:border-on-surface-variant flex flex-col sm:flex-row items-center justify-between gap-4">
+<p class="font-colophon text-colophon text-on-surface-variant dark:text-outline-variant">
+          © 2025 Editora Voice S.A. Todos os direitos reservados. Impresso em papel pólen soft de alta gramatura.
+        </p>
+<div class="flex items-center gap-6 font-colophon text-colophon text-outline">
+<span>Tipografias: EB Garamond &amp; Newsreader</span>
+<span>•</span>
+<span>Encadernação Manual Certificada</span>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

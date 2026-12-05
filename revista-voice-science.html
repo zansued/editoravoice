@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Revista Voice &amp; Science — Periódico Intelectual e Científico</title>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts: EB Garamond, Newsreader, Hanken Grotesk -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Hanken+Grotesk:ital,wght@0,300..900;1,300..900&amp;family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS CDN -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config Verbatim -->
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "inverse-primary": "#c8c6c8",
+            "surface-dim": "#dbdad6",
+            "surface-container-highest": "#e4e2de",
+            "on-error-container": "#93000a",
+            "tertiary-container": "#400011",
+            "on-tertiary-container": "#c66774",
+            "on-tertiary": "#ffffff",
+            "on-primary-fixed-variant": "#474649",
+            "secondary": "#775a00",
+            "tertiary-fixed": "#ffd9dc",
+            "tertiary": "#000000",
+            "surface-container-lowest": "#ffffff",
+            "on-primary-container": "#858386",
+            "inverse-surface": "#30312e",
+            "surface-tint": "#5f5e60",
+            "surface-bright": "#fbf9f5",
+            "on-surface": "#1b1c1a",
+            "background": "#fbf9f5",
+            "outline-variant": "#c8c6ca",
+            "on-error": "#ffffff",
+            "primary-fixed-dim": "#c8c6c8",
+            "primary-fixed": "#e5e1e4",
+            "on-primary-fixed": "#1b1b1d",
+            "on-tertiary-fixed-variant": "#7b2b3a",
+            "inverse-on-surface": "#f2f0ed",
+            "on-background": "#1b1c1a",
+            "surface-container-high": "#eae8e4",
+            "secondary-container": "#fece57",
+            "on-secondary-fixed": "#251a00",
+            "on-secondary-container": "#735700",
+            "on-tertiary-fixed": "#400011",
+            "on-secondary": "#ffffff",
+            "tertiary-fixed-dim": "#ffb2ba",
+            "surface-container-low": "#f5f3ef",
+            "on-secondary-fixed-variant": "#5a4300",
+            "primary": "#000000",
+            "surface-container": "#efeeea",
+            "surface": "#fbf9f5",
+            "primary-container": "#1b1b1d",
+            "error-container": "#ffdad6",
+            "surface-variant": "#e4e2de",
+            "secondary-fixed": "#ffdf98",
+            "on-primary": "#ffffff",
+            "error": "#ba1a1a",
+            "secondary-fixed-dim": "#eec14b",
+            "outline": "#77767b",
+            "on-surface-variant": "#47464a"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "gutter": "2rem",
+            "gutter-mobile": "1rem",
+            "space-lg": "1.75rem",
+            "space-xl": "3rem",
+            "margin": "4rem",
+            "space-xs": "0.25rem",
+            "space-sm": "0.5rem",
+            "space-md": "1rem",
+            "margin-mobile": "1.25rem"
+          },
+          "fontFamily": {
+            "colophon": ["Newsreader"],
+            "headline-lg-mobile": ["EB Garamond"],
+            "label-caps": ["Hanken Grotesk"],
+            "headline-md": ["EB Garamond"],
+            "display-hero": ["EB Garamond"],
+            "headline-lg": ["EB Garamond"],
+            "headline-xl": ["EB Garamond"],
+            "body-md": ["Hanken Grotesk"],
+            "label-nav": ["Hanken Grotesk"],
+            "body-lg": ["Newsreader"],
+            "body-xl": ["Newsreader"],
+            "headline-sm": ["EB Garamond"],
+            "display-hero-mobile": ["EB Garamond"],
+            "body-sm": ["Hanken Grotesk"],
+            "headline-xl-mobile": ["EB Garamond"]
+          },
+          "fontSize": {
+            "colophon": [
+              "0.75rem",
+              {
+                "lineHeight": "1.125rem",
+                "letterSpacing": "0.02em",
+                "fontWeight": "400"
+              }
+            ],
+            "headline-lg-mobile": [
+              "1.875rem",
+              {
+                "lineHeight": "2.25rem",
+                "letterSpacing": "-0.005em",
+                "fontWeight": "500"
+              }
+            ],
+            "label-caps": [
+              "0.6875rem",
+              {
+                "lineHeight": "1rem",
+                "letterSpacing": "0.14em",
+                "fontWeight": "600"
+              }
+            ],
+            "headline-md": [
+              "1.75rem",
+              {
+                "lineHeight": "2.125rem",
+                "letterSpacing": "0em",
+                "fontWeight": "500"
+              }
+            ],
+            "display-hero": [
+              "5rem",
+              {
+                "lineHeight": "5.25rem",
+                "letterSpacing": "-0.02em",
+                "fontWeight": "400"
+              }
+            ],
+            "headline-lg": [
+              "2.5rem",
+              {
+                "lineHeight": "2.875rem",
+                "letterSpacing": "-0.01em",
+                "fontWeight": "500"
+              }
+            ],
+            "headline-xl": [
+              "3.5rem",
+              {
+                "lineHeight": "3.875rem",
+                "letterSpacing": "-0.015em",
+                "fontWeight": "400"
+              }
+            ],
+            "body-md": [
+              "1rem",
+              {
+                "lineHeight": "1.625rem",
+                "letterSpacing": "0em",
+                "fontWeight": "400"
+              }
+            ],
+            "label-nav": [
+              "0.8125rem",
+              {
+                "lineHeight": "1.25rem",
+                "letterSpacing": "0.04em",
+                "fontWeight": "500"
+              }
+            ],
+            "body-lg": [
+              "1.125rem",
+              {
+                "lineHeight": "1.875rem",
+                "letterSpacing": "0.005em",
+                "fontWeight": "400"
+              }
+            ],
+            "body-xl": [
+              "1.375rem",
+              {
+                "lineHeight": "2.25rem",
+                "letterSpacing": "0.005em",
+                "fontWeight": "400"
+              }
+            ],
+            "headline-sm": [
+              "1.375rem",
+              {
+                "lineHeight": "1.75rem",
+                "letterSpacing": "0.01em",
+                "fontWeight": "600"
+              }
+            ],
+            "display-hero-mobile": [
+              "3rem",
+              {
+                "lineHeight": "3.25rem",
+                "letterSpacing": "-0.015em",
+                "fontWeight": "400"
+              }
+            ],
+            "body-sm": [
+              "0.875rem",
+              {
+                "lineHeight": "1.375rem",
+                "letterSpacing": "0.01em",
+                "fontWeight": "400"
+              }
+            ],
+            "headline-xl-mobile": [
+              "2.25rem",
+              {
+                "lineHeight": "2.625rem",
+                "letterSpacing": "-0.01em",
+                "fontWeight": "400"
+              }
+            ]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+    .drop-cap::first-letter {
+      float: left;
+      font-family: 'EB Garamond', serif;
+      font-size: 3.8rem;
+      line-height: 0.82;
+      padding-top: 4px;
+      padding-right: 12px;
+      padding-bottom: 2px;
+      color: #000000;
+      font-weight: 500;
+    }
+    .book-shadow {
+      box-shadow: 0 4px 16px -2px rgba(17, 17, 19, 0.08), 0 16px 36px -4px rgba(60, 48, 30, 0.14);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .book-shadow:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 24px -2px rgba(17, 17, 19, 0.12), 0 22px 42px -4px rgba(60, 48, 30, 0.18);
+    }
+    .rule-double {
+      border-top: 3px double #C59B27;
+    }
+    .rule-gold {
+      border-top: 1px solid #C59B27;
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface antialiased selection:bg-secondary-fixed selection:text-on-secondary-fixed font-body-md">
+<!-- TOP SHELL: Global Publishing House Banner (Shared Anchor TopNavBar) -->
+<header class="bg-surface dark:bg-primary-container border-b border-surface-container-highest dark:border-on-surface-variant sticky top-0 z-50">
+<div class="w-full px-8 md:px-16 max-w-7xl mx-auto flex items-center justify-between py-4 md:py-6">
+<div class="flex items-center gap-6">
+<a class="font-headline-md text-headline-md tracking-[0.15em] font-medium text-primary dark:text-inverse-primary hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">
+          VOICE
+        </a>
+<span class="hidden md:inline-block w-px h-5 bg-surface-container-highest"></span>
+<span class="hidden md:inline-block font-label-caps text-label-caps tracking-[0.14em] text-on-surface-variant uppercase">
+          Divisão Acadêmica &amp; Periódicos
+        </span>
+</div>
+<!-- Desktop Nav -->
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant dark:text-outline-variant font-label-nav text-label-nav tracking-[0.04em] uppercase hover:text-secondary transition-colors duration-150" href="#">Catálogo</a>
+<a class="text-on-surface-variant dark:text-outline-variant font-label-nav text-label-nav tracking-[0.04em] uppercase hover:text-secondary transition-colors duration-150" href="#">Coleções Nobres</a>
+<a class="text-on-surface-variant dark:text-outline-variant font-label-nav text-label-nav tracking-[0.04em] uppercase hover:text-secondary transition-colors duration-150" href="#">Autores</a>
+<a class="text-on-surface-variant dark:text-outline-variant font-label-nav text-label-nav tracking-[0.04em] uppercase hover:text-secondary transition-colors duration-150" href="#">Vozes Contemporâneas</a>
+<a class="text-on-surface-variant dark:text-outline-variant font-label-nav text-label-nav tracking-[0.04em] uppercase hover:text-secondary transition-colors duration-150" href="#">Clube do Livro</a>
+<a class="border-b border-secondary dark:border-secondary-fixed text-primary dark:text-on-primary pb-1 font-label-nav text-label-nav uppercase tracking-[0.04em]" href="#">Revista</a>
+</nav>
+<!-- Trailing Actions -->
+<div class="flex items-center gap-5">
+<button aria-label="Buscar" class="flex items-center gap-2 text-on-surface-variant hover:text-secondary transition-colors duration-150 font-label-nav text-label-nav">
+<span class="material-symbols-outlined text-[1.125rem]">search</span>
+<span class="hidden lg:inline text-label-caps uppercase tracking-wider">Buscar</span>
+</button>
+<button aria-label="Sacola" class="flex items-center gap-2 text-on-surface-variant hover:text-secondary transition-colors duration-150 font-label-nav text-label-nav">
+<span class="material-symbols-outlined text-[1.125rem]">shopping_bag</span>
+<span class="hidden lg:inline text-label-caps uppercase tracking-wider">Sacola (0)</span>
+</button>
+</div>
+</div>
+</header>
+<!-- MASTHEAD ACADÊMICO & GAZETTE BANNER -->
+<section class="bg-surface-container-low border-b border-surface-container-highest">
+<div class="max-w-7xl mx-auto px-8 md:px-16 pt-6 pb-8">
+<!-- Linha Institucional: Metadados de Indexação e Classificação -->
+<div class="flex flex-wrap items-center justify-between gap-4 py-2 border-b border-surface-container text-on-surface-variant text-colophon font-colophon">
+<div class="flex flex-wrap items-center gap-4 md:gap-8">
+<span class="tracking-wide"><strong>ISSN:</strong> 2984-182X (Online) | 2984-1811 (Print)</span>
+<span class="hidden sm:inline text-surface-container-highest">•</span>
+<span class="inline-flex items-center gap-1.5 px-2 py-0.5 bg-surface border border-surface-container-highest text-secondary font-label-caps text-label-caps font-semibold">
+            QUALIS CAPES A1
+          </span>
+<span class="hidden sm:inline text-surface-container-highest">•</span>
+<span class="tracking-wide">INDEXADO: Scopus · DOAJ · Latindex Catálogo 2.0 · Crossref</span>
+</div>
+<div class="flex items-center gap-4 text-label-caps font-label-caps uppercase tracking-widest text-secondary font-medium">
+<span class="inline-block w-2 h-2 rounded-full bg-secondary"></span>
+<span>Acesso Aberto Diamante</span>
+</div>
+</div>
+<!-- Mastro Tipográfico de Elite da Revista -->
+<div class="py-8 md:py-12 text-center flex flex-col items-center">
+<p class="font-label-caps text-label-caps tracking-[0.25em] text-secondary uppercase mb-3 font-semibold">
+          Órgão Literário e Científico de Fronteira da Editora Voice
+        </p>
+<h1 class="font-display-hero text-display-hero-mobile md:text-display-hero text-primary tracking-tight font-normal leading-none max-w-5xl">
+          Revista Voice &amp; Science
+        </h1>
+<p class="mt-4 font-colophon text-body-lg md:text-body-xl italic text-on-surface-variant max-w-3xl">
+          Periódico Internacional de Epistemologia, Humanidades e Ciências de Fronteira
+        </p>
+<div class="mt-4 flex items-center justify-center gap-4 text-label-caps font-label-caps tracking-[0.16em] uppercase text-on-surface-variant text-xs">
+<span>Volume XIV</span>
+<span class="text-secondary">•</span>
+<span>Edição Nº 28</span>
+<span class="text-secondary">•</span>
+<span>Inverno / Primavera 2025</span>
+<span class="text-secondary">•</span>
+<span>Publicação Semestral</span>
+</div>
+</div>
+<!-- Barra de Navegação Específica da Gazeta / Revista -->
+<nav class="border-t border-b border-primary/20 py-3 flex flex-wrap items-center justify-between gap-y-3">
+<ul class="flex flex-wrap items-center gap-6 md:gap-8 font-label-nav text-label-nav tracking-[0.05em] uppercase">
+<li>
+<a class="text-primary font-bold border-b-2 border-secondary pb-1 flex items-center gap-1.5" href="#destaque">
+<span>Edição Atual</span>
+</a>
+</li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#sumario">Sumário &amp; Ensaios</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#chamada">Chamada de Trabalhos</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#diretrizes">Diretrizes</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#conselho">Conselho Editorial</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#metricas">Índices &amp; Métricas</a></li>
+</ul>
+<div>
+<a class="inline-flex items-center gap-2 bg-primary text-surface px-4 py-2 font-label-caps text-label-caps tracking-[0.12em] uppercase hover:bg-on-surface-variant transition-colors" href="#chamada">
+<span class="material-symbols-outlined text-[1rem]">send</span>
+<span>Submeter Artigo</span>
+</a>
+</div>
+</nav>
+</div>
+</section>
+<!-- SEÇÃO 2: DESTAQUE DA EDIÇÃO ATUAL (CAPA & ENSAIO PRINCIPAL) -->
+<main class="max-w-7xl mx-auto px-8 md:px-16 py-12 md:py-20" id="destaque">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+<!-- Coluna Esquerda: Mockup da Capa Física & Ações de Leitura (5 Colunas) -->
+<div class="lg:col-span-5 flex flex-col items-center lg:items-start">
+<div class="relative w-full max-w-[390px] bg-surface-container-low p-5 border border-surface-container-highest">
+<!-- Carimbo de Registro & Selo Nobre -->
+<div class="flex items-center justify-between pb-3 border-b border-surface-container text-colophon font-colophon text-on-surface-variant text-[0.7rem]">
+<span>REG. ARQUIVO N° 1428/V</span>
+<span class="font-semibold text-secondary uppercase">EDIÇÃO IMPRESSA &amp; DIGITAL</span>
+</div>
+<!-- Capa Ilustrada -->
+<div class="mt-4 relative bg-[#0D0E10] text-[#FBF9F5] p-7 book-shadow border border-primary/20 aspect-[1/1.48] flex flex-col justify-between overflow-hidden">
+<!-- Background Image representando a estética erudita abstrata -->
+<div class="absolute inset-0 bg-cover bg-center opacity-30 mix-blend-luminosity" data-alt="A striking minimalist modern art piece in deep nanquin ink, charcoal, and warm parchment tones, featuring intricate geometric and quantum field line engravings reminiscent of a vintage European scientific folio and Paris Review journal cover, illuminated under calm, warm library lighting." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCzOu-k7CzBNrcEAFHhvjllRbfm9uhqy7qetgEpCSc0QOnQUQHp4H05Dnj-3w4j4BoeoewgiDWU5Pk-PU3ieJ0iPPckqFoncvF-csLBsfLJenIQa5ujPHbjJEEfigcfA2_El3YFNP2HgPvdkjuVNZtCX3NQxjTeQCuIRuVSuJm5HHHP-e0X0ef5daEh8Y5OkmkpZhHT4Di8xEwz87H1T6Xey9cybBpALIQZV1JDvVTF1DWA1cj4CB2CgItlp8IT453yPJ8KuboGLw')"></div>
+<div class="relative z-10">
+<div class="flex items-center justify-between border-b border-surface-container-highest/20 pb-3">
+<span class="font-label-caps text-[0.625rem] tracking-[0.2em] uppercase text-secondary-fixed">VOICE &amp; SCIENCE</span>
+<span class="font-label-caps text-[0.625rem] tracking-[0.1em] text-[#C8C6CA]">VOL. XIV — Nº 28</span>
+</div>
+<div class="mt-8">
+<span class="inline-block px-2 py-0.5 border border-secondary-fixed/50 text-secondary-fixed font-label-caps text-[0.5625rem] tracking-[0.14em] uppercase mb-3">
+                  ENSAIO DE CAPA
+                </span>
+<h3 class="font-headline-md text-headline-md leading-tight text-white font-normal">
+                  A Cartografia do Indizível
+                </h3>
+<p class="font-colophon text-colophon italic text-[#C8C6CA] mt-2">
+                  Linguagem, Mecânica Quântica e as Fissuras da Razão Moderna
+                </p>
+</div>
+</div>
+<div class="relative z-10 pt-6 border-t border-surface-container-highest/20 flex items-end justify-between">
+<div>
+<p class="font-label-caps text-[0.625rem] tracking-[0.12em] uppercase text-white font-medium">Elisabete Morais</p>
+<p class="font-colophon text-[0.65rem] italic text-[#858386]">Sorbonne / Univ. de São Paulo</p>
+</div>
+<div class="w-10 h-10 border border-secondary-fixed/60 flex items-center justify-center text-secondary-fixed text-[0.65rem] font-serif">
+                A1
+              </div>
+</div>
+</div>
+<!-- Badges de Certificação e Especificação Física -->
+<div class="mt-4 pt-3 border-t border-surface-container flex items-center justify-between text-colophon font-colophon text-on-surface-variant">
+<span>Formato 18 × 26 cm • 288 págs.</span>
+<span>Papel Pólen Soft 80g/m²</span>
+</div>
+</div>
+<!-- Botões de Ação Direta -->
+<div class="w-full max-w-[390px] mt-6 flex flex-col gap-3">
+<a class="w-full inline-flex items-center justify-center gap-3 bg-primary text-surface px-6 py-3.5 font-label-caps text-label-caps tracking-[0.14em] uppercase hover:bg-on-surface-variant hover:text-white transition-colors duration-150" href="#">
+<span class="material-symbols-outlined text-[1.125rem]">auto_stories</span>
+<span>Folhear Edição Completa (Leitor 3D)</span>
+</a>
+<a class="w-full inline-flex items-center justify-center gap-3 bg-surface border border-primary text-primary px-6 py-3 font-label-caps text-label-caps tracking-[0.14em] uppercase hover:bg-surface-container transition-colors duration-150" href="#">
+<span class="material-symbols-outlined text-[1.125rem]">download</span>
+<span>Baixar PDF com DOI (10.5842/voice.v14i28)</span>
+</a>
+</div>
+<!-- Metadados de Indexação Rápida -->
+<div class="w-full max-w-[390px] mt-6 p-4 bg-surface-container-lowest border border-surface-container-highest text-on-surface-variant text-colophon font-colophon">
+<p class="font-label-caps text-label-caps uppercase tracking-wider text-secondary font-semibold mb-2">Preservação &amp; Licenciamento</p>
+<div class="space-y-1.5 text-xs">
+<p><strong>Licença:</strong> Creative Commons CC-BY 4.0 Internacional</p>
+<p><strong>Identificador:</strong> <a class="text-secondary underline" href="#">doi.org/10.5842/voice.v14i28.capa</a></p>
+<p><strong>Custódia:</strong> Arquivado em LOCKSS, CLOCKSS e Rede Cariniana</p>
+</div>
+</div>
+</div>
+<!-- Coluna Direita: Artigo de Abertura / Destaque Crítico (7 Colunas) -->
+<article class="lg:col-span-7 flex flex-col">
+<!-- Faixa de Categoria & DOI -->
+<div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-surface-container">
+<div class="flex items-center gap-2.5">
+<span class="px-2.5 py-1 bg-surface-container border border-surface-container-highest text-primary font-label-caps text-label-caps tracking-[0.12em] uppercase font-semibold">
+              Ensaio Epistemológico de Capa
+            </span>
+<span class="text-colophon font-colophon italic text-on-surface-variant">Peer Reviewed</span>
+</div>
+<span class="text-xs font-mono text-on-surface-variant">doi: 10.5842/voice.v14i28.01</span>
+</div>
+<!-- Título de Impacto e Subtítulo -->
+<div class="mt-6">
+<h2 class="font-headline-xl text-headline-xl-mobile md:text-headline-xl text-primary font-normal leading-[1.08] tracking-tight">
+            A Cartografia do Indizível: Linguagem, Mecânica Quântica e as Fissuras da Razão Moderna
+          </h2>
+<p class="mt-4 font-colophon text-body-xl italic text-on-surface-variant leading-relaxed">
+            Uma investigação sobre como a indeterminação ontológica desestabiliza a sintaxe representacional desde a física de Copenhague até a semiótica pós-estruturalista.
+          </p>
+</div>
+<!-- Atribuição Autoral e Afiliação Institucional -->
+<div class="mt-6 py-4 border-y border-surface-container flex flex-wrap items-center justify-between gap-4">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-surface-container-high border border-surface-container-highest flex items-center justify-center font-headline-md text-primary font-serif">
+              EM
+            </div>
+<div>
+<p class="font-headline-sm text-headline-sm text-primary font-medium">Profa. Dra. Elisabete Morais</p>
+<p class="font-colophon text-colophon italic text-on-surface-variant">
+                Cátedra de Epistemologia Contemporânea • Université Paris 1 Panthéon-Sorbonne / USP
+              </p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<a class="px-2.5 py-1 text-xs border border-surface-container-highest font-mono text-on-surface-variant hover:text-primary hover:border-primary flex items-center gap-1.5" href="#" title="ORCID ID">
+<span class="text-[#A6CE39] font-bold">iD</span>
+<span>0000-0002-8911-4091</span>
+</a>
+</div>
+</div>
+<!-- Resumo Acadêmico (Abstract) condensado com Capitular -->
+<div class="mt-6 bg-surface-container-low p-6 border-l-2 border-secondary">
+<span class="font-label-caps text-label-caps uppercase tracking-[0.16em] text-secondary font-semibold block mb-2">
+            Resumo do Artigo (Abstract)
+          </span>
+<p class="font-body-lg text-body-lg text-on-surface leading-relaxed drop-cap">
+            O presente ensaio examina as correspondências entre o princípio de incerteza e os limites intrínsecos da denotação linguística. Ao cotejar os diálogos entre Niels Bohr e Werner Heisenberg com as formulações semióticas tardias de Ludwig Wittgenstein e Maurice Blanchot, argumenta-se que a crise da mecânica clássica não constituiu apenas uma revisão do instrumental físico, mas impôs uma fratura epistêmica indelével à presunção ontológica do texto. Demonstra-se que o rigor formal e a abertura poética convergem na delimitação do silêncio científico produtivo.
+          </p>
+<div class="mt-4 pt-4 border-t border-surface-container flex flex-wrap gap-2 items-center text-xs font-body-sm text-on-surface-variant">
+<span class="font-label-caps text-label-caps uppercase font-semibold text-primary">Palavras-chave:</span>
+<span class="px-2 py-0.5 bg-surface border border-surface-container-highest">Epistemologia Quântica</span>
+<span class="px-2 py-0.5 bg-surface border border-surface-container-highest">Semiótica da Indeterminação</span>
+<span class="px-2 py-0.5 bg-surface border border-surface-container-highest">Filosofia da Linguagem</span>
+<span class="px-2 py-0.5 bg-surface border border-surface-container-highest">Bohr-Heisenberg</span>
+</div>
+</div>
+<!-- Citação Crítica / Parecer do Comitê Científico -->
+<div class="mt-6 p-5 bg-surface-container-lowest border border-surface-container-highest">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-2xl select-none">format_quote</span>
+<div>
+<p class="font-colophon text-colophon italic text-on-surface leading-relaxed">
+                "Um marco decisivo no debate epistemológico lusófono e europeu. A professora Morais desfaz falsas dicotomias entre a exatidão quantitativa e o rigor especulativo, restituindo à filosofia seu papel primordial de crítica dos fundamentos da certeza técnica."
+              </p>
+<p class="mt-2 font-label-caps text-label-caps uppercase tracking-wider text-secondary font-semibold">
+                — Parecer do Comitê Editorial &amp; Pareceristas Ad Hoc
+              </p>
+</div>
+</div>
+</div>
+<!-- Métricas do Artigo & Links Auxiliares -->
+<div class="mt-6 pt-4 border-t border-surface-container flex flex-wrap items-center justify-between gap-4">
+<div class="flex items-center gap-6 text-xs text-on-surface-variant font-body-sm">
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-secondary">visibility</span>
+<strong>1.842</strong> visualizações
+            </span>
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-secondary">download</span>
+<strong>620</strong> downloads de PDF
+            </span>
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-secondary">share</span>
+              Altmetric <strong>94</strong>
+</span>
+</div>
+<div class="flex items-center gap-3">
+<button class="text-xs uppercase font-label-caps tracking-wider text-primary hover:text-secondary underline decoration-secondary underline-offset-4 flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">format_quote</span>
+<span>Citar (BibTeX / RIS)</span>
+</button>
+<span class="text-surface-container-highest">|</span>
+<a class="text-xs uppercase font-label-caps tracking-wider text-primary hover:text-secondary underline decoration-secondary underline-offset-4 flex items-center gap-1" href="#">
+<span class="material-symbols-outlined text-sm">menu_book</span>
+<span>Ler Online</span>
+</a>
+</div>
+</div>
+</article>
+</div>
+</main>
+<!-- SEÇÃO 3: ÍNDICE & ENSAIOS EM DESTAQUE (SUMÁRIO DA EDIÇÃO) -->
+<section class="bg-surface-container-low border-t border-b border-surface-container-highest py-16 md:py-24" id="sumario">
+<div class="max-w-7xl mx-auto px-8 md:px-16">
+<!-- Cabeçalho do Sumário com Estilo Clássico de Gazeta -->
+<div class="flex flex-col md:flex-row md:items-end justify-between pb-8 border-b border-primary/20 gap-4">
+<div>
+<span class="font-label-caps text-label-caps uppercase tracking-[0.2em] text-secondary font-semibold">
+            Tábua de Matérias &amp; Corpo Textual
+          </span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary font-normal mt-1">
+            Sumário da Edição Atual (Vol. XIV, N° 28)
+          </h2>
+</div>
+<p class="font-colophon text-colophon italic text-on-surface-variant max-w-md">
+          Todos os artigos passam pelo escrutínio duplo-cego por pares (double-blind peer review) e dispõem de acesso integral e sem embargo.
+        </p>
+</div>
+<!-- Tabela Tipográfica de Artigos -->
+<div class="divide-y divide-surface-container-highest mt-6">
+<!-- Artigo 1 -->
+<article class="py-8 grid grid-cols-1 lg:grid-cols-12 gap-6 items-baseline group hover:bg-surface/50 transition-colors px-4 -mx-4">
+<div class="lg:col-span-1 font-mono text-secondary text-sm font-semibold">
+            01 / ART
+          </div>
+<div class="lg:col-span-8">
+<div class="flex flex-wrap items-center gap-3 text-xs mb-2">
+<span class="px-2 py-0.5 bg-surface border border-surface-container-highest text-secondary font-label-caps text-label-caps uppercase font-semibold">
+                Bioética &amp; Tecnologia
+              </span>
+<span class="font-mono text-on-surface-variant text-[0.75rem]">doi: 10.5842/voice.v14i28.02</span>
+<span class="text-on-surface-variant">•</span>
+<span class="font-colophon text-colophon italic text-on-surface-variant">Tempo de leitura: 28 min</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary font-normal group-hover:text-secondary transition-colors">
+              Bioética da Finitude e Inteligência Conectada: Da autonomia do sujeito à vigilância somática
+            </h3>
+<p class="mt-2 font-colophon text-colophon italic text-on-surface-variant">
+              Por <strong class="not-italic text-on-surface font-medium">Dr. Hector Ramos-Vega</strong> (Instituto Max Planck de História da Ciência / Universidade de Heidelberg)
+            </p>
+<p class="mt-3 font-body-md text-body-md text-on-surface-variant leading-relaxed line-clamp-2">
+              Uma análise crítica acerca da apropriação algorítmica dos sinais biométricos e da redefinição dos parâmetros clínicos da morte encefálica no contexto de sistemas ubíquos de monitoramento neural.
+            </p>
+</div>
+<div class="lg:col-span-3 flex lg:flex-col items-center lg:items-end justify-between lg:justify-start gap-3">
+<a class="inline-flex items-center gap-1.5 text-xs font-label-caps uppercase tracking-wider text-primary border border-primary px-3 py-1.5 hover:bg-primary hover:text-surface transition-colors" href="#">
+<span class="material-symbols-outlined text-[1rem]">picture_as_pdf</span>
+<span>PDF (482 KB)</span>
+</a>
+<button class="text-[0.6875rem] font-label-caps uppercase tracking-wider text-on-surface-variant hover:text-secondary underline decoration-secondary">
+              BibTeX / RIS
+            </button>
+</div>
+</article>
+<!-- Artigo 2 -->
+<article class="py-8 grid grid-cols-1 lg:grid-cols-12 gap-6 items-baseline group hover:bg-surface/50 transition-colors px-4 -mx-4">
+<div class="lg:col-span-1 font-mono text-secondary text-sm font-semibold">
+            02 / ART
+          </div>
+<div class="lg:col-span-8">
+<div class="flex flex-wrap items-center gap-3 text-xs mb-2">
+<span class="px-2 py-0.5 bg-surface border border-surface-container-highest text-secondary font-label-caps text-label-caps uppercase font-semibold">
+                Teoria Literária &amp; Filosofia
+              </span>
+<span class="font-mono text-on-surface-variant text-[0.75rem]">doi: 10.5842/voice.v14i28.03</span>
+<span class="text-on-surface-variant">•</span>
+<span class="font-colophon text-colophon italic text-on-surface-variant">Tempo de leitura: 35 min</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary font-normal group-hover:text-secondary transition-colors">
+              O Tempo como Arquitetura Poética em Paul Celan e Jorge Luis Borges
+            </h3>
+<p class="mt-2 font-colophon text-colophon italic text-on-surface-variant">
+              Por <strong class="not-italic text-on-surface font-medium">Dra. Clara Silveira</strong> (Departamento de Letras Clássicas e Vernáculas — USP)
+            </p>
+<p class="mt-3 font-body-md text-body-md text-on-surface-variant leading-relaxed line-clamp-2">
+              Este estudo investiga como as noções não lineares de tempo estruturam os labirintos borgeanos e as elipses líricas celanianas no pós-Segunda Guerra, estabelecendo um contraponto com as teses temporais de Henri Bergson.
+            </p>
+</div>
+<div class="lg:col-span-3 flex lg:flex-col items-center lg:items-end justify-between lg:justify-start gap-3">
+<a class="inline-flex items-center gap-1.5 text-xs font-label-caps uppercase tracking-wider text-primary border border-primary px-3 py-1.5 hover:bg-primary hover:text-surface transition-colors" href="#">
+<span class="material-symbols-outlined text-[1rem]">picture_as_pdf</span>
+<span>PDF (615 KB)</span>
+</a>
+<button class="text-[0.6875rem] font-label-caps uppercase tracking-wider text-on-surface-variant hover:text-secondary underline decoration-secondary">
+              BibTeX / RIS
+            </button>
+</div>
+</article>
+<!-- Artigo 3 -->
+<article class="py-8 grid grid-cols-1 lg:grid-cols-12 gap-6 items-baseline group hover:bg-surface/50 transition-colors px-4 -mx-4">
+<div class="lg:col-span-1 font-mono text-secondary text-sm font-semibold">
+            03 / ART
+          </div>
+<div class="lg:col-span-8">
+<div class="flex flex-wrap items-center gap-3 text-xs mb-2">
+<span class="px-2 py-0.5 bg-surface border border-surface-container-highest text-secondary font-label-caps text-label-caps uppercase font-semibold">
+                Paleoclimatologia &amp; Terra
+              </span>
+<span class="font-mono text-on-surface-variant text-[0.75rem]">doi: 10.5842/voice.v14i28.04</span>
+<span class="text-on-surface-variant">•</span>
+<span class="font-colophon text-colophon italic text-on-surface-variant">Tempo de leitura: 42 min</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary font-normal group-hover:text-secondary transition-colors">
+              Paleoclimatologia e o Paradoxo Antropocênico: Evidências sedimentares no Atlântico Sul
+            </h3>
+<p class="mt-2 font-colophon text-colophon italic text-on-surface-variant">
+              Por <strong class="not-italic text-on-surface font-medium">Dr. Nicholas Asteriou</strong> &amp; <strong class="not-italic text-on-surface font-medium">Dra. Mariana Valença</strong> (Centro de Geociências Marinhas — UFRJ / Woods Hole Oceanographic)
+            </p>
+<p class="mt-3 font-body-md text-body-md text-on-surface-variant leading-relaxed line-clamp-2">
+              Análise de testemunhos geológicos de profundidade profunda colhidos na Bacia de Santos que revelam anomalias na taxa de deposição carbônica sem precedentes no registro dos últimos 125 mil anos.
+            </p>
+</div>
+<div class="lg:col-span-3 flex lg:flex-col items-center lg:items-end justify-between lg:justify-start gap-3">
+<a class="inline-flex items-center gap-1.5 text-xs font-label-caps uppercase tracking-wider text-primary border border-primary px-3 py-1.5 hover:bg-primary hover:text-surface transition-colors" href="#">
+<span class="material-symbols-outlined text-[1rem]">picture_as_pdf</span>
+<span>PDF (1.2 MB)</span>
+</a>
+<button class="text-[0.6875rem] font-label-caps uppercase tracking-wider text-on-surface-variant hover:text-secondary underline decoration-secondary">
+              BibTeX / RIS
+            </button>
+</div>
+</article>
+<!-- Artigo 4 -->
+<article class="py-8 grid grid-cols-1 lg:grid-cols-12 gap-6 items-baseline group hover:bg-surface/50 transition-colors px-4 -mx-4">
+<div class="lg:col-span-1 font-mono text-secondary text-sm font-semibold">
+            04 / ART
+          </div>
+<div class="lg:col-span-8">
+<div class="flex flex-wrap items-center gap-3 text-xs mb-2">
+<span class="px-2 py-0.5 bg-surface border border-surface-container-highest text-secondary font-label-caps text-label-caps uppercase font-semibold">
+                Direito Internacional &amp; Teoria Crítica
+              </span>
+<span class="font-mono text-on-surface-variant text-[0.75rem]">doi: 10.5842/voice.v14i28.05</span>
+<span class="text-on-surface-variant">•</span>
+<span class="font-colophon text-colophon italic text-on-surface-variant">Tempo de leitura: 31 min</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary font-normal group-hover:text-secondary transition-colors">
+              Epistemologias do Sul e a Reconstrução do Espaço Jurídico Internacional
+            </h3>
+<p class="mt-2 font-colophon text-colophon italic text-on-surface-variant">
+              Por <strong class="not-italic text-on-surface font-medium">Dra. Fátima Al-Mansoor</strong> (Faculdade de Direito da Universidade de Lisboa / Birzeit University)
+            </p>
+<p class="mt-3 font-body-md text-body-md text-on-surface-variant leading-relaxed line-clamp-2">
+              Revisão genealógica dos princípios fundacionais de Haia à luz de jurisdições cosmopolitas descoloniais, propondo uma nova heurística para litígios climáticos e migratórios transfronteiriços.
+            </p>
+</div>
+<div class="lg:col-span-3 flex lg:flex-col items-center lg:items-end justify-between lg:justify-start gap-3">
+<a class="inline-flex items-center gap-1.5 text-xs font-label-caps uppercase tracking-wider text-primary border border-primary px-3 py-1.5 hover:bg-primary hover:text-surface transition-colors" href="#">
+<span class="material-symbols-outlined text-[1rem]">picture_as_pdf</span>
+<span>PDF (530 KB)</span>
+</a>
+<button class="text-[0.6875rem] font-label-caps uppercase tracking-wider text-on-surface-variant hover:text-secondary underline decoration-secondary">
+              BibTeX / RIS
+            </button>
+</div>
+</article>
+</div>
+<!-- Rodapé do Sumário com Ação de Arquivo -->
+<div class="mt-12 pt-6 border-t border-surface-container flex flex-wrap items-center justify-between gap-4">
+<span class="text-sm font-colophon text-on-surface-variant italic">
+          Consultando a Edição Completa Vol. XIV (Fascículos 27 e 28 disponíveis em acervo perene)
+        </span>
+<a class="text-xs uppercase font-label-caps tracking-widest text-primary hover:text-secondary flex items-center gap-1.5 font-semibold" href="#">
+<span>Acessar Arquivo Histórico de Todas as Edições (2012–2025)</span>
+<span class="material-symbols-outlined text-[1rem]">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- SEÇÃO 4: CHAMADA DE TRABALHOS (CALL FOR PAPERS — DOSSIÊ TEMÁTICO) -->
+<section class="max-w-7xl mx-auto px-8 md:px-16 py-16 md:py-24" id="chamada">
+<div class="p-8 md:p-14 bg-surface-container-low border-2 border-primary/20 relative">
+<!-- Moldura Ornamental nos Cantos -->
+<div class="absolute top-2 left-2 w-3 h-3 border-t border-l border-secondary"></div>
+<div class="absolute top-2 right-2 w-3 h-3 border-t border-r border-secondary"></div>
+<div class="absolute bottom-2 left-2 w-3 h-2 border-b border-l border-secondary"></div>
+<div class="absolute bottom-2 right-2 w-3 h-2 border-b border-r border-secondary"></div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+<div class="lg:col-span-8">
+<div class="flex items-center gap-3">
+<span class="px-2.5 py-1 bg-surface border border-secondary text-secondary font-label-caps text-label-caps uppercase tracking-[0.14em] font-semibold">
+              Chamada de Trabalhos Aberta
+            </span>
+<span class="font-colophon text-colophon italic text-on-surface-variant">Edição Comemorativa N° 29</span>
+</div>
+<h3 class="mt-4 font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary font-normal leading-tight">
+            Dossiê Temático: "Memória, Algoritmos e o Futuro das Humanidades"
+          </h3>
+<p class="mt-4 font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+            A Revista Voice &amp; Science convida pesquisadores, epistemólogos e teóricos da cultura a submeterem manuscritos inéditos dedicados ao exame do colapso da memória arquivística analógica, aos regimes generativos de autoria e às novas cartografias do pensamento especulativo.
+          </p>
+<!-- Badges de Áreas Temáticas -->
+<div class="mt-6 flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-surface-container border border-surface-container-highest text-primary font-label-caps text-label-caps uppercase">Ciências Humanas</span>
+<span class="px-3 py-1 bg-surface-container border border-surface-container-highest text-primary font-label-caps text-label-caps uppercase">Sociais Aplicadas</span>
+<span class="px-3 py-1 bg-surface-container border border-surface-container-highest text-primary font-label-caps text-label-caps uppercase">Literatura Comparada</span>
+<span class="px-3 py-1 bg-surface-container border border-surface-container-highest text-primary font-label-caps text-label-caps uppercase">Bioética &amp; IA</span>
+<span class="px-3 py-1 bg-surface-container border border-surface-container-highest text-primary font-label-caps text-label-caps uppercase">Pensamento Contemporâneo</span>
+</div>
+<!-- Cronograma Rigoroso -->
+<div class="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-4 border-t border-b border-surface-container py-4 text-xs">
+<div>
+<p class="font-label-caps text-label-caps uppercase tracking-wider text-secondary font-semibold">Submissão Final</p>
+<p class="font-headline-sm text-primary font-medium mt-1">15 de Maio de 2025</p>
+<p class="text-on-surface-variant font-colophon italic">Às 23h59 (Horário de Brasília)</p>
+</div>
+<div>
+<p class="font-label-caps text-label-caps uppercase tracking-wider text-secondary font-semibold">Parecer dos Avaliadores</p>
+<p class="font-headline-sm text-primary font-medium mt-1">30 de Junho de 2025</p>
+<p class="text-on-surface-variant font-colophon italic">Duplo-cego por pares</p>
+</div>
+<div>
+<p class="font-label-caps text-label-caps uppercase tracking-wider text-secondary font-semibold">Publicação Oficial</p>
+<p class="font-headline-sm text-primary font-medium mt-1">Agosto de 2025</p>
+<p class="text-on-surface-variant font-colophon italic">Volume XV, Fascículo 29</p>
+</div>
+</div>
+</div>
+<div class="lg:col-span-4 flex flex-col items-center lg:items-end justify-center">
+<div class="w-full bg-surface p-6 border border-surface-container-highest text-center flex flex-col items-center">
+<span class="material-symbols-outlined text-secondary text-4xl mb-2">upload_file</span>
+<h4 class="font-headline-sm text-headline-sm text-primary font-normal">Plataforma OJS / PKP</h4>
+<p class="font-colophon text-colophon italic text-on-surface-variant mt-1 mb-6">
+              Envio exclusivamente online com metadados estruturados ORCID e declaração de ineditismo.
+            </p>
+<a class="w-full inline-flex items-center justify-center gap-2 bg-primary text-surface px-6 py-3 font-label-caps text-label-caps tracking-[0.14em] uppercase hover:bg-on-surface-variant transition-colors" href="#">
+<span>Submeter Manuscrito via Sistema OJS</span>
+<span class="material-symbols-outlined text-[1rem]">arrow_forward</span>
+</a>
+<a class="mt-3 text-xs uppercase font-label-caps tracking-wider text-on-surface-variant hover:text-primary underline" href="#diretrizes">
+              Consultar Template LaTeX &amp; Word
+            </a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SEÇÃO 5: DIRETRIZES PARA AUTORES & POLÍTICAS ÉTICAS -->
+<section class="bg-surface-container-low border-t border-surface-container-highest py-16 md:py-24" id="diretrizes">
+<div class="max-w-7xl mx-auto px-8 md:px-16">
+<div class="text-center max-w-3xl mx-auto mb-16">
+<span class="font-label-caps text-label-caps uppercase tracking-[0.2em] text-secondary font-semibold">
+          Rigor Científico &amp; Ética Acadêmica
+        </span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary font-normal mt-2">
+          Diretrizes Editoriais e Políticas de Integridade
+        </h2>
+<p class="font-colophon text-colophon italic text-on-surface-variant mt-2">
+          A Revista Voice &amp; Science segue rigorosamente os padrões internacionais do Committee on Publication Ethics (COPE).
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Bloco 1 -->
+<div class="bg-surface p-7 border border-surface-container-highest flex flex-col justify-between">
+<div>
+<div class="w-10 h-10 bg-surface-container flex items-center justify-center text-primary mb-5">
+<span class="material-symbols-outlined">visibility_off</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-medium">Avaliação por Pares Duplo-Cega</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-3 leading-relaxed">
+              Todos os manuscritos são anonimizados antes do envio a dois pareceristas externos de renome internacional. Divergências recebem parecer de desempate ad hoc.
+            </p>
+</div>
+<div class="mt-6 pt-4 border-t border-surface-container text-xs text-secondary font-label-caps uppercase tracking-wider font-semibold">
+            Protocolo COPE Standard
+          </div>
+</div>
+<!-- Bloco 2 -->
+<div class="bg-surface p-7 border border-surface-container-highest flex flex-col justify-between">
+<div>
+<div class="w-10 h-10 bg-surface-container flex items-center justify-center text-primary mb-5">
+<span class="material-symbols-outlined">description</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-medium">Normas e Formatação</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-3 leading-relaxed">
+              Aceitam-se originais formatados no Manual de Estilo Voice/Chicago (notas e bibliografia) ou normas ABNT. Extensão máxima de 12.000 palavras incluindo notas de rodapé.
+            </p>
+</div>
+<div class="mt-6 pt-4 border-t border-surface-container">
+<a class="text-xs text-primary underline font-label-caps uppercase tracking-wider hover:text-secondary" href="#">Baixar Templates (.zip)</a>
+</div>
+</div>
+<!-- Bloco 3 -->
+<div class="bg-surface p-7 border border-surface-container-highest flex flex-col justify-between">
+<div>
+<div class="w-10 h-10 bg-surface-container flex items-center justify-center text-primary mb-5">
+<span class="material-symbols-outlined">lock_open</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-medium">Acesso Aberto Diamante</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-3 leading-relaxed">
+              Não cobramos taxas de submissão nem de processamento de artigos (zero APCs). O autor retém os direitos autorais sob licença Creative Commons CC-BY 4.0.
+            </p>
+</div>
+<div class="mt-6 pt-4 border-t border-surface-container text-xs text-secondary font-label-caps uppercase tracking-wider font-semibold">
+            Sem Taxas (Zero APC)
+          </div>
+</div>
+<!-- Bloco 4 -->
+<div class="bg-surface p-7 border border-surface-container-highest flex flex-col justify-between">
+<div>
+<div class="w-10 h-10 bg-surface-container flex items-center justify-center text-primary mb-5">
+<span class="material-symbols-outlined">dataset</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-medium">Dados Abertos &amp; Conflitos</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-3 leading-relaxed">
+              Exigência de depósito de conjuntos de dados (datasets) brutos em repositórios abertos (Zenodo, Figshare ou SciELO Data) e declaração expressa de conflito de interesses.
+            </p>
+</div>
+<div class="mt-6 pt-4 border-t border-surface-container text-xs text-secondary font-label-caps uppercase tracking-wider font-semibold">
+            Ciência Aberta (Open Data)
+          </div>
+</div>
+</div>
+</div>
+</section>
+<!-- SEÇÃO 6: CONSELHO EDITORIAL & CORPO DE PARECERISTAS -->
+<section class="max-w-7xl mx-auto px-8 md:px-16 py-16 md:py-24" id="conselho">
+<div class="flex flex-col md:flex-row md:items-end justify-between pb-8 border-b border-primary/20 gap-4 mb-12">
+<div>
+<span class="font-label-caps text-label-caps uppercase tracking-[0.2em] text-secondary font-semibold">
+          Chancela Intelectual &amp; Governança
+        </span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary font-normal mt-1">
+          Conselho Editorial Internacional
+        </h2>
+</div>
+<p class="font-colophon text-colophon italic text-on-surface-variant max-w-md">
+        Comitê executivo e curadoria de pares vinculados aos mais expressivos centros de pesquisa globais.
+      </p>
+</div>
+<!-- Editores Principais -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
+<!-- Editora Chefe -->
+<div class="p-6 bg-surface-container-low border-t-2 border-secondary">
+<span class="font-label-caps text-[0.625rem] tracking-[0.16em] uppercase text-secondary font-semibold">
+          Editora-Chefe
+        </span>
+<h3 class="font-headline-md text-headline-md text-primary font-medium mt-2">Dra. Helena Valença</h3>
+<p class="font-colophon text-colophon italic text-on-surface-variant mt-1">
+          Universidade de Coimbra &amp; Editora Voice S.A.
+        </p>
+<p class="font-body-sm text-xs text-on-surface-variant mt-3 leading-relaxed">
+          Especialista em Filosofia da Ciência Moderna, Epistemologia Histórica e Estudos Arquivísticos.
+        </p>
+</div>
+<!-- Editor Associado 1 -->
+<div class="p-6 bg-surface border border-surface-container-highest border-t-2 border-primary">
+<span class="font-label-caps text-[0.625rem] tracking-[0.16em] uppercase text-on-surface-variant font-semibold">
+          Editor Associado (Humanidades)
+        </span>
+<h3 class="font-headline-md text-headline-md text-primary font-medium mt-2">Dr. Arthur von Bahr</h3>
+<p class="font-colophon text-colophon italic text-on-surface-variant mt-1">
+          Uppsala Universitet (Suécia)
+        </p>
+<p class="font-body-sm text-xs text-on-surface-variant mt-3 leading-relaxed">
+          História das Ideias Políticas, Hermenêutica Filosófica e Teoria Crítica Continental.
+        </p>
+</div>
+<!-- Editora Associada 2 -->
+<div class="p-6 bg-surface border border-surface-container-highest border-t-2 border-primary">
+<span class="font-label-caps text-[0.625rem] tracking-[0.16em] uppercase text-on-surface-variant font-semibold">
+          Editora Associada (Ciências Exatas)
+        </span>
+<h3 class="font-headline-md text-headline-md text-primary font-medium mt-2">Dra. Clarice V. Mendes</h3>
+<p class="font-colophon text-colophon italic text-on-surface-variant mt-1">
+          Universidade de São Paulo (USP)
+        </p>
+<p class="font-body-sm text-xs text-on-surface-variant mt-3 leading-relaxed">
+          Física Teórica, Dinâmica Não-Linear e Epistemologia da Computação Quântica.
+        </p>
+</div>
+<!-- Editor Associado 3 -->
+<div class="p-6 bg-surface border border-surface-container-highest border-t-2 border-primary">
+<span class="font-label-caps text-[0.625rem] tracking-[0.16em] uppercase text-on-surface-variant font-semibold">
+          Editor Associado (Filosofia Francesa)
+        </span>
+<h3 class="font-headline-md text-headline-md text-primary font-medium mt-2">Dr. Jean-Luc Vaneau</h3>
+<p class="font-colophon text-colophon italic text-on-surface-variant mt-1">
+          Collège de France (Paris)
+        </p>
+<p class="font-body-sm text-xs text-on-surface-variant mt-3 leading-relaxed">
+          Estética, Semiótica Literária e Fenomenologia da Percepção Contemporânea.
+        </p>
+</div>
+</div>
+<!-- Lista Seleta de Membros do Conselho Consultivo -->
+<div class="p-8 bg-surface-container-lowest border border-surface-container-highest">
+<h4 class="font-label-caps text-label-caps uppercase tracking-[0.16em] text-secondary font-semibold mb-6">
+        Corpo Consultivo e Pareceristas Internacionais (Amostra Seleta)
+      </h4>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-y-4 gap-x-8 text-xs font-body-sm text-on-surface-variant">
+<div>
+<strong class="text-primary font-medium">Prof. Dr. Albrecht M. Kühn</strong> — Ludwig-Maximilians-Universität München
+        </div>
+<div>
+<strong class="text-primary font-medium">Profa. Dra. Beatriz Lins e Silva</strong> — Universidade Federal do Rio de Janeiro
+        </div>
+<div>
+<strong class="text-primary font-medium">Prof. Dr. David Sterling</strong> — University of Cambridge
+        </div>
+<div>
+<strong class="text-primary font-medium">Profa. Dra. Elena Rostova</strong> — Università di Bologna
+        </div>
+<div>
+<strong class="text-primary font-medium">Prof. Dr. Joaquim Norberto</strong> — Universidade Nova de Lisboa
+        </div>
+<div>
+<strong class="text-primary font-medium">Profa. Dra. Maya Lin-Chen</strong> — National University of Singapore
+        </div>
+</div>
+<div class="mt-6 pt-4 border-t border-surface-container flex items-center justify-between text-xs text-on-surface-variant">
+<span>Total de 148 pareceristas ad hoc ativos no biênio 2024–2025.</span>
+<a class="text-secondary font-label-caps uppercase tracking-wider underline" href="#">Ver Corpo Completo no OJS</a>
+</div>
+</div>
+</section>
+<!-- SEÇÃO 7: MÉTRICAS & INDEXADORES DE PRESTÍGIO -->
+<section class="bg-surface-container-low border-t border-b border-surface-container-highest py-14" id="metricas">
+<div class="max-w-7xl mx-auto px-8 md:px-16 text-center">
+<p class="font-label-caps text-label-caps tracking-[0.2em] text-secondary uppercase font-semibold mb-6">
+        Indexação Global, Métricas de Impacto e Preservação Perene
+      </p>
+<!-- Selos Tipográficos Estilizados de Indexadores -->
+<div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-6 items-center justify-center">
+<div class="p-4 bg-surface border border-surface-container-highest hover:border-primary transition-colors flex flex-col items-center justify-center min-h-[90px]">
+<span class="font-headline-sm text-headline-sm font-bold text-primary tracking-tight">Scopus</span>
+<span class="font-colophon text-[0.6875rem] text-on-surface-variant italic">CiteScore 4.2</span>
+</div>
+<div class="p-4 bg-surface border border-surface-container-highest hover:border-primary transition-colors flex flex-col items-center justify-center min-h-[90px]">
+<span class="font-headline-sm text-headline-sm font-bold text-primary tracking-tight">Web of Science</span>
+<span class="font-colophon text-[0.6875rem] text-on-surface-variant italic">SciELO Citation Index</span>
+</div>
+<div class="p-4 bg-surface border border-surface-container-highest hover:border-primary transition-colors flex flex-col items-center justify-center min-h-[90px]">
+<span class="font-headline-sm text-headline-sm font-bold text-primary tracking-tight">DOAJ</span>
+<span class="font-colophon text-[0.6875rem] text-on-surface-variant italic">Directory Open Access</span>
+</div>
+<div class="p-4 bg-surface border border-surface-container-highest hover:border-primary transition-colors flex flex-col items-center justify-center min-h-[90px]">
+<span class="font-headline-sm text-headline-sm font-bold text-primary tracking-tight">Latindex</span>
+<span class="font-colophon text-[0.6875rem] text-on-surface-variant italic">Catálogo 2.0 Cumprido</span>
+</div>
+<div class="p-4 bg-surface border border-surface-container-highest hover:border-primary transition-colors flex flex-col items-center justify-center min-h-[90px]">
+<span class="font-headline-sm text-headline-sm font-bold text-primary tracking-tight">Crossref</span>
+<span class="font-colophon text-[0.6875rem] text-on-surface-variant italic">Atribuição de DOI Ativa</span>
+</div>
+<div class="p-4 bg-surface border border-surface-container-highest hover:border-primary transition-colors flex flex-col items-center justify-center min-h-[90px]">
+<span class="font-headline-sm text-headline-sm font-bold text-primary tracking-tight">WorldCat</span>
+<span class="font-colophon text-[0.6875rem] text-on-surface-variant italic">Preservação OCLC</span>
+</div>
+</div>
+<div class="mt-8 flex flex-wrap items-center justify-center gap-6 text-xs text-on-surface-variant font-colophon">
+<span>Fator de Impacto Editorial: <strong>2.84</strong> (JCR Equivalente)</span>
+<span>•</span>
+<span>Índice h5 (Google Acadêmico): <strong>29</strong></span>
+<span>•</span>
+<span>Tempo médio de primeira decisão: <strong>42 dias</strong></span>
+</div>
+</div>
+</section>
+<!-- RODAPÉ ACADÊMICO INSTITUCIONAL (Shared Anchor Footer) -->
+<footer class="bg-surface-container-low dark:bg-primary-container border-t border-surface-container-highest dark:border-on-surface-variant">
+<div class="w-full px-8 md:px-16 max-w-7xl mx-auto py-16 flex flex-col gap-12">
+<!-- Top Row do Rodapé: Marca, Manifesto e Identidade do Colofão -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+<div class="md:col-span-4 flex flex-col gap-3">
+<a class="font-headline-lg text-headline-lg tracking-[0.12em] font-normal text-primary dark:text-inverse-primary hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">
+            VOICE
+          </a>
+<p class="font-label-caps text-label-caps uppercase tracking-[0.14em] text-secondary font-semibold">
+            Revista Voice &amp; Science
+          </p>
+<p class="font-colophon text-colophon italic text-on-surface-variant leading-relaxed">
+            Publicação científica de excelência mantida pela Editora Voice S.A. Dedicada à divulgação de ensaios epistemológicos rigorosos, investigações em humanidades e ciência de fronteira em regime de acesso aberto diamante.
+          </p>
+</div>
+<div class="md:col-span-5 grid grid-cols-2 gap-6 text-xs">
+<div>
+<h4 class="font-label-caps text-label-caps uppercase tracking-[0.12em] text-primary mb-3 font-semibold">Navegação da Revista</h4>
+<ul class="space-y-2 font-body-sm text-body-sm text-on-surface-variant dark:text-outline-variant">
+<li><a class="hover:text-secondary transition-colors" href="#destaque">Edição Atual (Vol. XIV)</a></li>
+<li><a class="hover:text-secondary transition-colors" href="#sumario">Sumário &amp; Ensaios</a></li>
+<li><a class="hover:text-secondary transition-colors" href="#chamada">Dossiê Temático Aberto</a></li>
+<li><a class="hover:text-secondary transition-colors" href="#diretrizes">Diretrizes &amp; Submissões</a></li>
+<li><a class="hover:text-secondary transition-colors" href="#conselho">Conselho Editorial</a></li>
+<li><a class="hover:text-secondary transition-colors" href="#metricas">Métricas &amp; Indexação</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-caps text-label-caps uppercase tracking-[0.12em] text-primary mb-3 font-semibold">Links Institucionais</h4>
+<ul class="space-y-2 font-body-sm text-body-sm text-on-surface-variant dark:text-outline-variant">
+<li><a class="hover:text-secondary transition-colors" href="#">Manifesto Literário</a></li>
+<li><a class="hover:text-secondary transition-colors" href="#">Submissão de Originais</a></li>
+<li><a class="hover:text-secondary transition-colors" href="#">Catálogo Completo</a></li>
+<li><a class="hover:text-secondary transition-colors" href="#">Imprensa &amp; Comunicação</a></li>
+<li><a class="hover:text-secondary transition-colors" href="#">Direitos &amp; Tradução</a></li>
+<li><a class="hover:text-secondary transition-colors" href="#">Política de Privacidade</a></li>
+<li><a class="hover:text-secondary transition-colors" href="#">Colofão Digital</a></li>
+</ul>
+</div>
+</div>
+<!-- Colofão & Detalhes de Arquivamento Digital -->
+<div class="md:col-span-3 p-4 bg-surface border border-surface-container-highest text-colophon font-colophon text-on-surface-variant">
+<p class="font-label-caps text-label-caps uppercase tracking-wider text-secondary font-semibold mb-2">Colofão Digital &amp; Preservação</p>
+<p class="leading-relaxed text-xs">
+            Esta edição digital utiliza a família tipográfica <em>EB Garamond</em> para mastro e cabeçalhos acadêmicos e <em>Newsreader</em> para textos corridos. Tipos e dados gerados sob protocolo aberto OAI-PMH.
+          </p>
+<div class="mt-3 pt-3 border-t border-surface-container text-[0.6875rem] space-y-1">
+<p><strong>Custódia:</strong> Rede Cariniana / IBICT</p>
+<p><strong>Arquivamento:</strong> LOCKSS &amp; CLOCKSS</p>
+</div>
+</div>
+</div>
+<!-- Bottom Line: Copyright Exato e Menção ao Papel Pólen Soft -->
+<div class="pt-8 border-t border-surface-container-highest dark:border-on-surface-variant flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
+<p class="font-colophon text-colophon text-on-surface-variant dark:text-outline-variant">
+          © 2025 Editora Voice S.A. Todos os direitos reservados. Impresso em papel pólen soft de alta gramatura.
+        </p>
+<div class="flex items-center gap-4 text-xs font-label-caps text-label-caps uppercase tracking-wider text-secondary">
+<span>ISSN 2984-182X (Online)</span>
+<span>•</span>
+<span>ISSN 2984-1811 (Impresso)</span>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
