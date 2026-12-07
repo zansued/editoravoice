@@ -3,7 +3,7 @@ Theme Name: Voice Editorial
 Theme URI: https://editoravoice.com.br/
 Author: Editora Voice
 Description: Tema próprio da Editora Voice. Catálogo real, revista em formação e blog. Fonte: github.com/zansued/editoravoice.
-Version: 0.1.0
+Version: 0.1.1
 Requires at least: 6.4
 Requires PHP: 8.0
 License: GPL-2.0-or-later
@@ -320,3 +320,6 @@ mark.todo { background: #fff2b3; color: #5a4300; font: 600 .72rem/1 var(--sans);
 .post-nav a { color: var(--folha); }
 .notfound { padding-block: clamp(64px, 10vw, 140px); }
 .notfound h1 { font: 300 clamp(2.4rem, 5vw, 4rem)/1.05 var(--serif); margin-bottom: 16px; }
+/* Conteúdo legado do Elementor: herda a tipografia do tema */
+.prose *:not(code):not(pre):not(kbd) { font-family: inherit !important; }
+.prose .elementor-widget-container > *:first-child { margin-top: 0; }

@@ -3,7 +3,7 @@ defined( 'ABSPATH' ) || exit;
 
 require_once __DIR__ . '/inc/catalog.php';
 
-const VOICE_VERSION = '0.1.0';
+const VOICE_VERSION = '0.1.1';
 
 add_action( 'after_setup_theme', function () {
 	add_theme_support( 'title-tag' );
@@ -144,3 +144,17 @@ add_filter( 'rest_prepare_page', function ( $response, $post ) {
 	}
 	return $response;
 }, 10, 2 );
+
+/**
+ * O conteúdo antigo (políticas, posts) foi montado no Elementor. O tema renderiza
+ * esse HTML com a própria tipografia; os estilos visuais do Elementor e do
+ * Dynamic Content saem para não sobrescrever fontes e espaçamentos.
+ */
+add_action( 'wp_enqueue_scripts', function () {
+	global $wp_styles;
+	foreach ( (array) $wp_styles->queue as $handle ) {
+		if ( preg_match( '/^(elementor-(frontend|post-\d+|gf-local-.+|icons.*)|e-animation.*|base-(desktop|mobile)|dce-.+|font-awesome-.+)$/', $handle ) ) {
+			wp_dequeue_style( $handle );
+		}
+	}
+}, 9999 );

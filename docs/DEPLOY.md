@@ -1,6 +1,25 @@
 # Plano de instalação do tema Voice Editorial
 
-**Situação:** o tema foi testado só localmente. Nada foi alterado em produção.
+**Situação:** o tema **voice-editorial 0.1.1 está ativo em produção desde 2026-12-07**, instalado com a autorização do Guilherme.
+
+## O que foi feito em 2026-12-07
+- **Arquivos:** os 22 arquivos do tema foram enviados por TUS para `public_html/wp-content/themes/voice-editorial/` e conferidos por hash. A única diferença é o logo PNG, que a CDN da Hostinger recomprime.
+- **Ativação:** pela API da Hostinger. O tema anterior era `hello-elementor` 3.5.2.
+- **Banco de dados:** **não foi alterado.** O tema resolve três coisas em código:
+  - força os seus templates nas páginas Início e Revista, que usam o Elementor Canvas;
+  - redireciona com 301 `sobre-a-revista`, `anteriores`, `sobre-a-editora` e `formulario-de-submissao-de-artigo`;
+  - esvazia, na API pública, o conteúdo antigo dessas páginas;
+  - também tira os estilos visuais do Elementor das páginas renderizadas pelo tema.
+- **Cache:** o do LiteSpeed e o da CDN foram limpos depois de cada envio.
+- **Conferência:** todas as rotas responderam 200, a página inexistente respondeu 404 e os redirects 301 funcionaram.
+  - Nenhum termo inventado (ISSN, Qualis, Coimbra, S.A., DOI, "Desde 2010") aparece nas páginas públicas.
+  - Não houve erros de JavaScript nem transbordamento a 1440 px e a 390 px.
+- **Backup:** a API não cria backup em hospedagem compartilhada. O risco foi aceito porque a mudança é só de arquivos de tema, sem tocar no banco.
+
+## Pendências pós-instalação (no painel WordPress)
+- Limpar no banco o conteúdo inventado das páginas antigas. Hoje ele está oculto pelo tema, mas continua armazenado.
+- Avaliar a desativação do Elementor, do Dynamic Content for Elementor e do tema Newspaper, que está inativo.
+- Confirmar os dados que ainda aparecem como pendência só para editores (`voice_todo`).
 **Regra:** cada passo abaixo exige a autorização explícita do Guilherme, e o backup vem sempre primeiro.
 
 ## O que existe em produção (levantado em 2026-12-07)
@@ -21,6 +40,7 @@
 8. Desativar o Elementor e os seus complementos só depois de confirmar que nenhuma outra página depende deles. Esse passo pode ser adiado.
 
 ## Como desfazer
+- Mais rápido: ativar de novo o tema `hello-elementor` (pela API da Hostinger, `wordpress_themes_activate`, ou em Aparência > Temas) e limpar o cache.
 - Ativar de novo o Hello Elementor e voltar o modelo das páginas 1074 e 1510 para `elementor_canvas`.
 - Se algo sair do controle, restaurar o backup do passo 1.
 

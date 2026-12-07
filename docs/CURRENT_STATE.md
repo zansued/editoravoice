@@ -3,6 +3,7 @@
 Atualizado em 2026-12-07.
 
 ## O que está no ar (editoravoice.com.br)
+- **Desde 2026-12-07: tema próprio voice-editorial** (ver DEPLOY.md). A descrição abaixo é do estado anterior, mantida como histórico.
 - WordPress 7.1.5 com Elementor 4.4.2, hospedado na Hostinger.
 - As páginas foram editadas com HTML gerado por IA (Tailwind via CDN, colado sem o `<head>`). Por isso o layout quebrou: ícones aparecem como texto (ARROW_FORWARD) e o "logo" é a capa inteira da revista.
 - **Conteúdo inventado no site atual. Remover antes de qualquer pedido de ISSN:**
