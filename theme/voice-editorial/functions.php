@@ -3,7 +3,7 @@ defined( 'ABSPATH' ) || exit;
 
 require_once __DIR__ . '/inc/catalog.php';
 
-const VOICE_VERSION = '0.1.1';
+const VOICE_VERSION = '0.1.2';
 
 add_action( 'after_setup_theme', function () {
 	add_theme_support( 'title-tag' );

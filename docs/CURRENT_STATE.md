@@ -22,6 +22,13 @@ Atualizado em 2026-12-07.
 - `revista.html`: estrutura exigida pelo CBISSN/IBICT (Apresentação, Edição atual, Edições anteriores, Normas, Expediente, Submissão). O texto é honesto: a revista está em formação e não tem ISSN.
 - Os marcadores amarelos `mark.todo` são pendências do protótipo. **Remover todos antes de publicar.**
 
+## Catálogo
+- 2026-12-07: entrou *Direito em Perspectiva* (Uningá, 2026, 135 p., ISBN 978-65-02-43978-4). O PDF está em `wp-content/uploads/2026/12/`, fora da biblioteca de mídia do WordPress.
+- Pontos a conferir nesta obra:
+  - a ficha CIP grafa o título como "**Direto** em perspectiva";
+  - a ficha CIP diz "Ed. dos Autores";
+  - a Apresentação assina "Voice Editora, **Campo Mourão**", mas a capa diz Maringá.
+
 ## Pendências que dependem do Guilherme
 1. ~~Vol. 2, n. 2 (2024)~~: respondido em 2026-12-07. Era um rascunho de números retroativos que nunca foi publicado. Foi descartado (ver D4).
 2. ~~Periodicidade~~: anual (respondido em 2026-12-07). Ainda faltam: limites de extensão, requisito de titulação, modelo de avaliação e licença (CC BY 4.0 é a recomendação).

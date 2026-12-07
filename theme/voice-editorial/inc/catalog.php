@@ -8,6 +8,10 @@ defined( 'ABSPATH' ) || exit;
 function voice_catalog(): array {
 	$up = 'https://editoravoice.com.br/wp-content/uploads/';
 	return [
+		[ 'id' => 'direito-em-perspectiva-2026', 'spine' => 'Direito em Perspectiva', 'bg' => '#13263b', 'fg' => '#d4a95a', 'year' => 2026, 'pages' => 135,
+		  'title' => 'Direito em Perspectiva: estudos jurídicos contemporâneos',
+		  'credit' => 'Organização de Angélica Ferreira Rosa e Tais Zanini de Sá',
+		  'house' => 'Uningá', 'isbn' => '978-65-02-43978-4', 'pdf' => $up . '2026/12/Direito-em-Perspectiva-2026-Uninga.pdf' ],
 		[ 'id' => 'conjuri-2024-congresso', 'spine' => 'XVI Conjuri', 'bg' => '#141414', 'fg' => '#c9a45c', 'year' => 2024, 'pages' => 768,
 		  'title' => 'XVI Conjuri: Congresso Jurídico Integrado',
 		  'credit' => 'Coordenação de Ezequiel Anderson Junior, Joaquim Pedro de Oliveira Volante e Marice Taques Pereira',
