@@ -22,7 +22,7 @@ Atualizado em 2026-12-07.
 - Os marcadores amarelos `mark.todo` são pendências do protótipo. **Remover todos antes de publicar.**
 
 ## Pendências que dependem do Guilherme
-1. O número Vol. 2, n. 2 (2024) da revista foi publicado? A capa existe, mas nenhum artigo foi encontrado.
+1. ~~Vol. 2, n. 2 (2024)~~: respondido em 2026-12-07. Era um rascunho de números retroativos que nunca foi publicado. Foi descartado (ver D4).
 2. Periodicidade, limites de extensão, requisito de titulação, modelo de avaliação e licença (CC BY 4.0 é a recomendação).
 3. O conselho editorial: nomes reais, com autorização de cada pessoa.
 4. O PDF do ebook de PNL está público, mas a licença dele diz "uso pessoal do comprador". Ele deve ser vendido ou distribuído livremente?
