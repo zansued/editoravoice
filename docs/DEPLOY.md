@@ -84,3 +84,6 @@ Apagadas: 99 ! Без рубрики, 101 1win Turkiye, 102 bbrbet colombia, 103
 - trocar as senhas e ativar a verificação em duas etapas;
 - excluir os plugins desativados;
 - conferir o `.htaccess` em `uploads/2020/02` e `uploads/2022/10`, e o mu-plugin `wp-recovery-agent`.
+
+## Wordfence (2026-12-07)
+Instalado e ativado pela API da Hostinger: `wordfence` 9.2.0, versão gratuita. O site seguiu igual (`cmp.sh`: todas as páginas responderam 200, sem erro de PHP, formulário intacto). O primeiro scan e a configuração do firewall ficam com o Guilherme, no painel.
