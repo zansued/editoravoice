@@ -23,12 +23,18 @@ Atualizado em 2026-12-07.
 
 ## Pendências que dependem do Guilherme
 1. ~~Vol. 2, n. 2 (2024)~~: respondido em 2026-12-07. Era um rascunho de números retroativos que nunca foi publicado. Foi descartado (ver D4).
-2. Periodicidade, limites de extensão, requisito de titulação, modelo de avaliação e licença (CC BY 4.0 é a recomendação).
+2. ~~Periodicidade~~: anual (respondido em 2026-12-07). Ainda faltam: limites de extensão, requisito de titulação, modelo de avaliação e licença (CC BY 4.0 é a recomendação).
 3. O conselho editorial: nomes reais, com autorização de cada pessoa.
 4. O PDF do ebook de PNL está público, mas a licença dele diz "uso pessoal do comprador". Ele deve ser vendido ou distribuído livremente?
 5. A cidade da editora: Maringá ou Campo Mourão? Alguns CIPs dizem "Ed. dos Autores".
 6. A arquitetura final: tema WordPress próprio, versionado neste repositório, ou site estático (ver DECISIONS.md).
 7. Autorização para limpar o conteúdo inventado no site em produção, depois de um backup.
+
+## Contato
+- O único e-mail ativo é contato@editoravoice.com.br. Os endereços submissao@ e revista@ apareceram no site gerado por IA e não foram confirmados, por isso o redesign não os usa.
+
+## Chamada Vol. 1, n. 1 (2027)
+- O texto está em docs/chamada-vol1-n1.md. O prazo é de 90 dias, até 8 de março de 2027, contando a partir de 7 de dezembro de 2026.
 
 ## Caminho para o ISSN (CBISSN/IBICT, gratuito, análise de cerca de 10 dias)
 - Publicar pelo menos 1 número completo, com 5 artigos ou mais.
