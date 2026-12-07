@@ -27,7 +27,7 @@ Atualizado em 2026-12-07.
 3. O conselho editorial: nomes reais, com autorização de cada pessoa.
 4. O PDF do ebook de PNL está público, mas a licença dele diz "uso pessoal do comprador". Ele deve ser vendido ou distribuído livremente?
 5. A cidade da editora: Maringá ou Campo Mourão? Alguns CIPs dizem "Ed. dos Autores".
-6. A arquitetura final: tema WordPress próprio, versionado neste repositório, ou site estático (ver DECISIONS.md).
+6. ~~Arquitetura~~: tema WordPress próprio (decidido em 2026-12-07). O tema está em `theme/voice-editorial/` e o plano de instalação em `docs/DEPLOY.md`.
 7. Autorização para limpar o conteúdo inventado no site em produção, depois de um backup.
 
 ## Contato

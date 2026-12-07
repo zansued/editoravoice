@@ -1,0 +1,21 @@
+# Tema Voice Editorial
+
+Tema WordPress clássico da Editora Voice. Ele não depende do Elementor nem de nenhum construtor de páginas.
+
+| Arquivo | Para quê |
+| :--- | :--- |
+| `front-page.php` | Home: estante, catálogo, instituições, revista, blog (3 últimos posts, dinâmico) e contato |
+| `page-revista.php` | Página com slug `revista`, na estrutura exigida pelo CBISSN/IBICT |
+| `inc/catalog.php` | **Fonte única do catálogo.** Para adicionar uma obra, edite o array e coloque a capa (520 px, .webp) em `assets/covers/{id}.webp` |
+| `index.php` / `single.php` | Lista do blog e post |
+| `page.php` | Páginas comuns, como as políticas |
+| `404.php` | Página não encontrada |
+| `assets/js/shelf.js` | Interação da estante: passar o mouse ou o foco mostra a capa |
+
+## Regras
+- Só entram obras e dados reais, conferidos na publicação (ver `docs/DECISIONS.md`, D1).
+- `voice_todo('...')` marca uma pendência editorial. Ela aparece só para quem está logado como editor, nunca para o público. Remova a chamada quando o dado for confirmado.
+- Os menus podem ser definidos em Aparência > Menus ("Menu principal" e "Links do rodapé"). Sem menu atribuído, o tema usa os links padrão de `functions.php`.
+
+## Testar localmente
+Veja `docs/DEPLOY.md`, seção "Teste local".

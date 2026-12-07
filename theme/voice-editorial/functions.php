@@ -1,0 +1,86 @@
+<?php
+defined( 'ABSPATH' ) || exit;
+
+require_once __DIR__ . '/inc/catalog.php';
+
+const VOICE_VERSION = '0.1.0';
+
+add_action( 'after_setup_theme', function () {
+	add_theme_support( 'title-tag' );
+	add_theme_support( 'post-thumbnails' );
+	add_theme_support( 'html5', [ 'search-form', 'gallery', 'caption', 'style', 'script' ] );
+	register_nav_menus( [
+		'principal' => 'Menu principal',
+		'rodape'    => 'Links do rodapé',
+	] );
+} );
+
+add_action( 'wp_enqueue_scripts', function () {
+	wp_enqueue_style( 'voice-fonts', 'https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,300..700;1,7..72,300..600&family=Public+Sans:wght@400;500;600&display=swap', [], null );
+	wp_enqueue_style( 'voice', get_stylesheet_uri(), [ 'voice-fonts' ], VOICE_VERSION );
+	if ( is_front_page() ) {
+		wp_enqueue_script( 'voice-shelf', get_theme_file_uri( 'assets/js/shelf.js' ), [], VOICE_VERSION, [ 'strategy' => 'defer' ] );
+	}
+} );
+
+add_filter( 'wp_resource_hints', function ( $urls, $type ) {
+	if ( 'preconnect' === $type ) {
+		$urls[] = 'https://fonts.googleapis.com';
+		$urls[] = [ 'href' => 'https://fonts.gstatic.com', 'crossorigin' ];
+	}
+	return $urls;
+}, 10, 2 );
+
+add_action( 'wp_head', function () {
+	echo '<link rel="icon" href="' . esc_url( get_theme_file_uri( 'assets/img/logo-voice.png' ) ) . '">' . "\n";
+	if ( is_front_page() ) {
+		echo '<meta name="description" content="A Editora Voice publica anais de eventos, coletâneas jurídicas e livros de autores, com revisão, diagramação e publicação digital.">' . "\n";
+	} elseif ( is_page( 'revista' ) ) {
+		echo '<meta name="description" content="Revista Voice &amp; Science: Ciência, Tecnologia e Sociedade. Periódico anual de acesso aberto da Editora Voice, em formação.">' . "\n";
+	}
+}, 1 );
+
+/** Menu de fallback enquanto nenhum menu for atribuído no painel. */
+function voice_menu_fallback(): void {
+	$items = [
+		home_url( '/#catalogo' )     => 'Catálogo',
+		home_url( '/revista/' )      => 'Revista',
+		home_url( '/#instituicoes' ) => 'Para instituições',
+		home_url( '/blog/' )         => 'Blog',
+		home_url( '/#contato' )      => 'Contato',
+	];
+	echo '<ul class="nav">';
+	foreach ( $items as $url => $label ) {
+		$current = ( 'Revista' === $label && is_page( 'revista' ) ) || ( 'Blog' === $label && ( is_home() || is_singular( 'post' ) ) );
+		printf( '<li><a href="%s"%s>%s</a></li>', esc_url( $url ), $current ? ' aria-current="page"' : '', esc_html( $label ) );
+	}
+	echo '</ul>';
+}
+
+function voice_footer_fallback(): void {
+	$items = [
+		'/politica-editorial/'    => 'Política editorial',
+		'/politica-de-etica/'     => 'Política de ética',
+		'/politicas-de-privacidade/' => 'Privacidade',
+		'/termos-de-uso/'         => 'Termos de uso',
+	];
+	echo '<ul class="footer__links">';
+	foreach ( $items as $path => $label ) {
+		printf( '<li><a href="%s">%s</a></li>', esc_url( home_url( $path ) ), esc_html( $label ) );
+	}
+	echo '</ul>';
+}
+
+/**
+ * Pendência editorial: visível só para quem edita o site, nunca para o público.
+ * Remover cada chamada assim que o editor confirmar o dado.
+ */
+function voice_todo( string $text ): string {
+	return current_user_can( 'edit_pages' ) ? ' <mark class="todo">' . esc_html( $text ) . '</mark>' : '';
+}
+
+/** Desliga o excesso do Elementor/emoji nas páginas que este tema controla. */
+add_action( 'init', function () {
+	remove_action( 'wp_head', 'print_emoji_detection_script', 7 );
+	remove_action( 'wp_print_styles', 'print_emoji_styles' );
+} );
