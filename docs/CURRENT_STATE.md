@@ -1,0 +1,36 @@
+# Editora Voice: estado atual
+
+Atualizado em 2026-12-07.
+
+## O que está no ar (editoravoice.com.br)
+- WordPress 7.1.5 com Elementor 4.4.2, hospedado na Hostinger.
+- As páginas foram editadas com HTML gerado por IA (Tailwind via CDN, colado sem o `<head>`). Por isso o layout quebrou: ícones aparecem como texto (ARROW_FORWARD) e o "logo" é a capa inteira da revista.
+- **Conteúdo inventado no site atual. Remover antes de qualquer pedido de ISSN:**
+  - livros com preço que a Voice nunca publicou;
+  - "Qualis Capes A1" e "Fator de Impacto";
+  - os ISSNs 2984-182X, 2984-1811 e 2965-0127 (a Voice não tem ISSN);
+  - o DOI 10.5842/voice.v14i28;
+  - "Universidade de Coimbra" no conselho;
+  - "Editora Voice S.A.";
+  - o acervo "2012–2025" e o "Desde 2010".
+- O blog tem mais de 100 posts automáticos diários. O último é de 2025-12-11, então a automação parou.
+
+## Redesign (branch `redesign/editorial-2026`, pasta `redesign/`)
+- `index.html`: home com hero de estante. A largura de cada lombada é proporcional ao número de páginas. Depois vêm o catálogo por ano, a seção "Para instituições", a revista, o blog, o "Sobre" e o contato.
+- `catalog.js`: a fonte única do catálogo. Só entram obras reais, conferidas nos PDFs publicados.
+- `revista.html`: estrutura exigida pelo CBISSN/IBICT (Apresentação, Edição atual, Edições anteriores, Normas, Expediente, Submissão). O texto é honesto: a revista está em formação e não tem ISSN.
+- Os marcadores amarelos `mark.todo` são pendências do protótipo. **Remover todos antes de publicar.**
+
+## Pendências que dependem do Guilherme
+1. O número Vol. 2, n. 2 (2024) da revista foi publicado? A capa existe, mas nenhum artigo foi encontrado.
+2. Periodicidade, limites de extensão, requisito de titulação, modelo de avaliação e licença (CC BY 4.0 é a recomendação).
+3. O conselho editorial: nomes reais, com autorização de cada pessoa.
+4. O PDF do ebook de PNL está público, mas a licença dele diz "uso pessoal do comprador". Ele deve ser vendido ou distribuído livremente?
+5. A cidade da editora: Maringá ou Campo Mourão? Alguns CIPs dizem "Ed. dos Autores".
+6. A arquitetura final: tema WordPress próprio, versionado neste repositório, ou site estático (ver DECISIONS.md).
+7. Autorização para limpar o conteúdo inventado no site em produção, depois de um backup.
+
+## Caminho para o ISSN (CBISSN/IBICT, gratuito, análise de cerca de 10 dias)
+- Publicar pelo menos 1 número completo, com 5 artigos ou mais.
+- A página principal da revista deve ter links para Apresentação, Expediente, Edição atual, Edições anteriores e Normas.
+- Numerar como Vol./n./ano, nunca como "edição".
