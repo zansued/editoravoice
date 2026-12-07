@@ -68,3 +68,19 @@ Feita pela API da Hostinger. Os plugins foram **desativados, não excluídos**: 
 - Elementor Pro, Link Whisper Premium, tagDiv Composer e o tema Newspaper, que já estavam inativos;
 - antes de excluir o MailPoet Premium, exportar os assinantes do MailPoet, se houver;
 - depois, as páginas do ARMember (login e registro).
+
+## Incidente: categorias de spam (2026-12-07)
+**Achado:** 35 categorias de cassino e apostas (IDs 99 a 134), todas com 0 posts. Não havia post nem página de spam publicados. Os 10.073 arquivos de `uploads` não tinham PHP suspeito: os 17 arquivos .php são os "index.php" padrão, de 27 ou 28 bytes.
+
+**Ação:** com a autorização do Guilherme, as categorias foram apagadas pela API REST, por um fluxo n8n de uso único (já arquivado: "Voice | Limpeza única de categorias spam"). O fluxo só apagava um ID da lista que também tivesse 0 posts. Ficaram 13 categorias legítimas, com a mesma contagem de posts.
+
+Apagadas: 99 ! Без рубрики, 101 1win Turkiye, 102 bbrbet colombia, 103 king johnnie, 104 1win India, 105 casino, 106 casino onlina ca, 107 1WIN Official In Russia, 108 1xbet casino BD, 109 pinco, 110 Ramenbet, 111 crazy time, 112 Kasyno Online PL, 113 casinò online it, 114 online casino au, 115 casino online ar, 116 ricky casino australia, 117 1winRussia, 118 1win uzbekistan, 119 sweet bonanza TR, 120 Basaribet, 121 Masalbet, 122 casibom tr, 123 Slots, 124 1xbet Morocco, 125 888starz bd, 126 sugar rush, 127 Bankobet, 128 slottica, 129 Mostbet Russia, 130 Maribet casino TR, 131 Комета Казино, 132 Gama Casino, 133 bizzo casino, 134 verde casino poland.
+
+**Causa: não determinada.** As hipóteses são um plugin pirata ou vulnerável (há restos de Revolution Slider, LayerSlider e BeTheme em `uploads`, e o Ultrapack era a origem dos premium) ou uma senha comprometida.
+
+**Pendências (painel, Guilherme):**
+- rodar o scanner de malware do hPanel;
+- revisar os usuários;
+- trocar as senhas e ativar a verificação em duas etapas;
+- excluir os plugins desativados;
+- conferir o `.htaccess` em `uploads/2020/02` e `uploads/2022/10`, e o mu-plugin `wp-recovery-agent`.
