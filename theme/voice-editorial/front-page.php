@@ -130,7 +130,7 @@ $wa          = 'https://wa.me/5544999920995';
   </section>
   <?php endif; ?>
 
-  <section class="about">
+  <section id="sobre" class="about">
     <div class="wrap"><div class="about__grid">
       <h2>Sobre a Voice</h2>
       <div class="about__text">

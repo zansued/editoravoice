@@ -84,3 +84,63 @@ add_action( 'init', function () {
 	remove_action( 'wp_head', 'print_emoji_detection_script', 7 );
 	remove_action( 'wp_print_styles', 'print_emoji_styles' );
 } );
+
+/*
+ * ---------------------------------------------------------------------------
+ * Transição do site antigo (Elementor) sem alterar o banco de dados.
+ * Tudo abaixo é desfeito automaticamente ao reativar o tema anterior.
+ * Ver docs/DEPLOY.md.
+ * ---------------------------------------------------------------------------
+ */
+
+/** Páginas antigas com conteúdo inventado: redirecionadas, nunca exibidas. */
+function voice_legacy_redirects(): array {
+	return [
+		'sobre-a-revista'                   => '/revista/',
+		'anteriores'                        => '/revista/#edicoes',
+		'formulario-de-submissao-de-artigo' => '/revista/#submissao',
+		'sobre-a-editora'                   => '/#sobre',
+		'home-2'                            => '/',
+	];
+}
+
+add_action( 'template_redirect', function () {
+	if ( ! is_page() ) {
+		return;
+	}
+	$slug = get_post_field( 'post_name', get_queried_object_id() );
+	$map  = voice_legacy_redirects();
+	if ( isset( $map[ $slug ] ) && ! is_front_page() ) {
+		wp_safe_redirect( home_url( $map[ $slug ] ), 301 );
+		exit;
+	}
+} );
+
+/**
+ * As páginas Início e Revista usam o modelo "Elementor Canvas", que ignora o tema.
+ * Este filtro roda por último e garante os templates deste tema nelas.
+ */
+add_filter( 'template_include', function ( $template ) {
+	if ( is_front_page() ) {
+		return get_theme_file_path( 'front-page.php' );
+	}
+	if ( is_page( 'revista' ) ) {
+		return get_theme_file_path( 'page-revista.php' );
+	}
+	return $template;
+}, PHP_INT_MAX );
+
+/** Não expõe pela API pública o conteúdo antigo das páginas que o tema substitui. */
+add_filter( 'rest_prepare_page', function ( $response, $post ) {
+	$replaced = array_merge( [ 'revista' ], array_keys( voice_legacy_redirects() ) );
+	if ( in_array( $post->post_name, $replaced, true ) || (int) $post->ID === (int) get_option( 'page_on_front' ) ) {
+		$data = $response->get_data();
+		foreach ( [ 'content', 'excerpt' ] as $k ) {
+			if ( isset( $data[ $k ] ) ) {
+				$data[ $k ]['rendered'] = '';
+			}
+		}
+		$response->set_data( $data );
+	}
+	return $response;
+}, 10, 2 );
