@@ -49,3 +49,22 @@ WordPress 7.1.5 com o plugin SQLite Database Integration, PHP 8.3 (`php -S` com 
 - `/`, `/revista/`, `/blog/`, as políticas e os posts respondem 200, e `/nao-existe/` responde 404;
 - nenhum erro de PHP ou de JavaScript;
 - nenhum transbordamento horizontal a 1440 px e a 390 px.
+
+## Limpeza de plugins (2026-12-07)
+Feita pela API da Hostinger. Os plugins foram **desativados, não excluídos**: para desfazer, basta reativar.
+
+**Desativados:** ultrapack-auto-updater, advanced-custom-fields-pro, becustom, amp, instant-images, show-posts-and-pages-id, footnotation, armember-membership, wordpress-mcp, hostinger-ai-assistant, mailpoet-premium, fluentformpro, dynamic-content-for-elementor.
+
+**Continuam ativos:** dflip (leitor de PDF dos livros), elementor (até as páginas antigas virarem HTML limpo), fluentform (formulário de contato, versão gratuita), hostinger, litespeed-cache, mailpoet.
+
+**Conferência depois de cada leva** (`cmp.sh`, que compara o texto visível de 9 páginas com o retrato anterior):
+- todas as páginas respondem 200;
+- a única perda é o link "Vá para versão mobile" do AMP (22 caracteres por página);
+- o formulário de contato mantém os campos;
+- nenhum erro de PHP.
+
+**Para o Guilherme excluir no painel** (Plugins > Excluir), depois de fazer um backup:
+- todos os desativados acima;
+- Elementor Pro, Link Whisper Premium, tagDiv Composer e o tema Newspaper, que já estavam inativos;
+- antes de excluir o MailPoet Premium, exportar os assinantes do MailPoet, se houver;
+- depois, as páginas do ARMember (login e registro).
