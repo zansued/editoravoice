@@ -4,7 +4,7 @@ defined( 'ABSPATH' ) || exit;
 require_once __DIR__ . '/inc/catalog.php';
 require_once __DIR__ . '/inc/agent-ready.php';
 
-const VOICE_VERSION = '0.2.1';
+const VOICE_VERSION = '0.3.0';
 
 add_action( 'after_setup_theme', function () {
 	add_theme_support( 'title-tag' );
@@ -22,6 +22,10 @@ add_action( 'wp_enqueue_scripts', function () {
 	if ( is_front_page() ) {
 		// Home tipográfica (D7): só CSS, sem JavaScript. As fontes Archivo e Instrument Serif são do próprio tema.
 		wp_enqueue_style( 'voice-home', get_theme_file_uri( 'assets/css/home.css' ), [ 'voice' ], VOICE_VERSION );
+	} elseif ( is_page( 'revista' ) ) {
+		// Revista na mesma identidade (D9): reaproveita os tokens e painéis de home.css.
+		wp_enqueue_style( 'voice-home', get_theme_file_uri( 'assets/css/home.css' ), [ 'voice' ], VOICE_VERSION );
+		wp_enqueue_style( 'voice-revista', get_theme_file_uri( 'assets/css/revista.css' ), [ 'voice-home' ], VOICE_VERSION );
 	}
 } );
 
@@ -35,7 +39,7 @@ add_filter( 'wp_resource_hints', function ( $urls, $type ) {
 
 add_action( 'wp_head', function () {
 	// Pré-carrega as fontes do título da home, para evitar a troca visível de fonte.
-	if ( is_front_page() ) {
+	if ( voice_is_typographic() ) {
 		foreach ( [ 'archivo-latin', 'instrument-serif-italic-latin' ] as $f ) {
 			echo '<link rel="preload" href="' . esc_url( get_theme_file_uri( "assets/fonts/{$f}.woff2" ) ) . '" as="font" type="font/woff2" crossorigin>' . "\n";
 		}
@@ -47,6 +51,18 @@ add_action( 'wp_head', function () {
 		echo '<meta name="description" content="Revista Voice &amp; Science: Ciência, Tecnologia e Sociedade. Periódico anual de acesso aberto da Voice Editora, em formação.">' . "\n";
 	}
 }, 1 );
+
+/** Páginas já redesenhadas na identidade tipográfica (D7, D9). */
+function voice_is_typographic(): bool {
+	return is_front_page() || is_page( 'revista' );
+}
+
+add_filter( 'body_class', function ( array $classes ): array {
+	if ( voice_is_typographic() ) {
+		$classes[] = 'is-vt';
+	}
+	return $classes;
+} );
 
 /** Menu de fallback enquanto nenhum menu for atribuído no painel. */
 function voice_menu_fallback(): void {

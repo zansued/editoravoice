@@ -45,3 +45,11 @@ O Guilherme comparou 9 direções no Magic Patterns (projeto "Voice Editora — 
 - **Moldura:** todo o site fica dentro de `.site-frame` (aberta em header.php, fechada em footer.php), com cantos arredondados, anel claro, sombra profunda e brilho cobalto sobre um fundo escuro com dois brilhos (cobalto e vermelho). Pedido do Guilherme.
 - **Unidades:** rem para tamanhos e espaços, em para ícones, `cqi` (largura do painel, com `container-type:inline-size`) dentro de `clamp()` para títulos grandes. px só em bordas e sombras duras, que devem ficar nítidas.
 - **Quebra de palavras:** a causa das palavras partidas era tamanho fixo + `hyphens:auto`/`overflow-wrap:anywhere`, não o px em si. Títulos agora usam `overflow-wrap:break-word` sem hifenização. Não reativar `hyphens:auto` nos títulos.
+
+## D9. Revista na identidade tipográfica (0.3.0, 2026-12-08)
+- A página `/revista/` (`page-revista.php`) passou para a identidade D7, a pedido do Guilherme. CSS em `assets/css/revista.css`, carregado só nela, sobre os tokens e painéis de `home.css` (que agora também carrega na revista).
+- Classe `is-vt` no `<body>` das páginas já redesenhadas (`voice_is_typographic()`): elas recebem a folha #F3F0E9 na moldura e o preload das fontes do tema.
+- Conteúdo igual ao da versão anterior (D1): nada novo foi inventado. Única novidade é o calendário da chamada, com as datas de `docs/chamada-vol1-n1.md` (7 dez. 2026 e 8 mar. 2027); avaliação e publicação ficam sem data.
+- Os ids das seções (`#apresentacao`, `#edicao-atual`, `#edicoes`, `#normas`, `#avaliacao`, `#expediente`, `#submissao`) são usados pela home e pelos redirecionamentos: não renomear.
+- As pendências `voice_todo()` continuam (extensão, titulação, avaliação, licença, conselho) e só aparecem para quem edita páginas.
+- As regras antigas `.rv-*` saíram de `style.css`.
