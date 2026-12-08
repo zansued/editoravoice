@@ -2,6 +2,9 @@
 
 Atualizado em 2026-12-08.
 
+## Tema 0.4.0 (branch `claude/revista-formulario`)
+Seção Submissão pronta para o formulário do Fluent Forms Pro (D11). Pro instalado no site em 2026-12-08. Falta montar o formulário seguindo docs/formulario-submissao.md; até lá a página mostra o envio por e-mail.
+
 ## Tema 0.3.0 (branch `claude/revista-tipografica`)
 Página da revista no visual da home (D9). Conferida no harness em 1440, 1280, 1024, 768, 600, 390, 360 e 320 px, sem estouro. Não testada em WordPress real. Entra no ar sozinha quando a branch for mesclada na main.
 
