@@ -2,6 +2,9 @@
 
 Atualizado em 2026-12-08.
 
+## Tema 0.3.0 (branch `claude/revista-tipografica`)
+Página da revista no visual da home (D9). Conferida no harness em 1440, 1280, 1024, 768, 600, 390, 360 e 320 px, sem estouro. Não testada em WordPress real. Entra no ar sozinha quando a branch for mesclada na main.
+
 ## Tema 0.2.1 (mesma branch, ainda não instalado)
 Moldura em volta do site, CSS da home em rem/em/cqi, títulos sem quebra no meio da palavra (ver D8). Conferido no harness em 1440, 1280, 1024, 768, 600, 390, 360 e 320 px, sem estouro de painel. Não testado em WordPress real.
 
