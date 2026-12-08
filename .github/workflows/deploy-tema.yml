@@ -1,4 +1,5 @@
 # Envia SÓ a pasta do tema para a Hostinger quando algo é mesclado na main.
+# Em branches redesign/** roda a seco (dry-run): conecta e compara, não envia nada.
 # Nada fora de wp-content/themes/voice-editorial/ é tocado.
 # Segredos (GitHub > Settings > Secrets and variables > Actions):
 #   FTP_HOST, FTP_USER, FTP_PASSWORD  (conta FTP do hPanel)
@@ -7,8 +8,8 @@ name: Deploy do tema
 
 on:
   push:
-    branches: [main]
-    paths: ['theme/voice-editorial/**']
+    branches: [main, 'redesign/**']
+    paths: ['theme/voice-editorial/**', '.github/workflows/deploy-tema.yml']
   workflow_dispatch:
 
 concurrency:
@@ -24,7 +25,7 @@ jobs:
       - name: Checar sintaxe PHP antes de enviar
         run: find theme/voice-editorial -name '*.php' -print0 | xargs -0 -n1 php -l
 
-      - name: Enviar tema por FTPS
+      - name: ${{ github.ref == 'refs/heads/main' && 'Enviar tema por FTPS' || 'Teste a seco (nada é enviado)' }}
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ${{ secrets.FTP_HOST }}
@@ -34,3 +35,5 @@ jobs:
           local-dir: ./theme/voice-editorial/
           server-dir: ${{ secrets.FTP_THEME_DIR }}
           dangerous-clean-slate: false
+          dry-run: ${{ github.ref != 'refs/heads/main' }}
+          log-level: verbose
