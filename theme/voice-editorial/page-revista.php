@@ -25,10 +25,10 @@ $sections = [
 $rules = [
 	'O artigo deve ser inédito e não estar em avaliação em outro periódico.',
 	'Envie o texto em formato .docx, sem identificação de autoria no arquivo. Os dados dos autores vão no corpo do e-mail.',
-	'Extensão entre 15 e 25 páginas, incluindo referências.' . voice_todo( 'confirmar limites' ),
+	'Extensão entre 12 e 25 páginas, incluindo referências.',
 	'Inclua título em português e em inglês, resumo e abstract de até 250 palavras, e de três a cinco palavras-chave.',
 	'Siga as normas da ABNT: NBR 6022 para a estrutura do artigo, NBR 10520 para citações e NBR 6023 para referências.',
-	'Cada artigo pode ter até três autores. Ao menos um deve ter título de mestre ou estar matriculado em pós-graduação.' . voice_todo( 'confirmar' ),
+	'Cada artigo pode ter até três autores. Não exigimos titulação: estudantes, profissionais e pesquisadores independentes podem publicar. O que conta é a qualidade do texto.',
 ];
 // Calendário da chamada do Vol. 1, n. 1 (docs/chamada-vol1-n1.md). Sem data inventada para avaliação e publicação.
 $calendar = [
@@ -125,8 +125,9 @@ $allowed = [ 'mark' => [ 'class' => true ] ];
     <section id="avaliacao" class="vt-section jr-section" aria-labelledby="h-avaliacao">
       <header class="vt-head"><span class="vt-head__n" aria-hidden="true">5</span><h2 id="h-avaliacao">Avaliação e ética</h2></header>
       <div class="vt-panel jr-text jr-text--wide">
-        <p>Cada artigo passa por uma triagem editorial e, se aprovado nela, por avaliação de dois pareceristas, sem que autores e pareceristas conheçam a identidade uns dos outros.<?php echo voice_todo( 'confirmar modelo de avaliação' ); ?></p>
-        <p>Os autores mantêm os direitos sobre o texto e autorizam sua publicação sob a licença Creative Commons Atribuição 4.0 (CC BY 4.0).<?php echo voice_todo( 'confirmar licença' ); ?> Plágio, autoplágio e fabricação de dados levam à recusa ou à retratação do artigo.</p>
+        <p>Cada artigo passa primeiro por uma triagem editorial. Nela, uma ferramenta de inteligência artificial ajuda o editor a conferir as normas, a originalidade e a coerência do texto. A ferramenta é configurada para não usar os artigos em treinamento, e a decisão de seguir ou não é sempre do editor.</p>
+        <p>Os artigos aprovados na triagem são avaliados por dois pareceristas, sem que autores e pareceristas conheçam a identidade uns dos outros. Nenhum artigo é aceito ou recusado só pela inteligência artificial.</p>
+        <p>Os autores mantêm os direitos sobre o texto e autorizam sua publicação sob a licença <a href="https://creativecommons.org/licenses/by/4.0/deed.pt-br" rel="license">Creative Commons Atribuição 4.0 (CC BY 4.0)</a>. Plágio, autoplágio e fabricação de dados levam à recusa ou à retratação do artigo.</p>
         <p>Leia também a <a href="<?php echo esc_url( home_url( '/politica-de-etica/' ) ); ?>">política de ética</a> e a <a href="<?php echo esc_url( home_url( '/politica-editorial/' ) ); ?>">política editorial</a> da Voice.</p>
       </div>
     </section>

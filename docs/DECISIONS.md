@@ -53,3 +53,9 @@ O Guilherme comparou 9 direções no Magic Patterns (projeto "Voice Editora — 
 - Os ids das seções (`#apresentacao`, `#edicao-atual`, `#edicoes`, `#normas`, `#avaliacao`, `#expediente`, `#submissao`) são usados pela home e pelos redirecionamentos: não renomear.
 - As pendências `voice_todo()` continuam (extensão, titulação, avaliação, licença, conselho) e só aparecem para quem edita páginas.
 - As regras antigas `.rv-*` saíram de `style.css`.
+
+## D10. Normas e avaliação da revista (2026-12-08)
+- Extensão de 12 a 25 páginas; até três autores; **sem exigência de titulação**. Motivo, nas palavras do Guilherme: dar voz às pessoas e quebrar o monopólio do conhecimento ("Voice & Science").
+- Licença CC BY 4.0.
+- **Avaliação híbrida:** a IA apoia a triagem (normas, originalidade, coerência), o editor decide quem passa, e dois pareceristas humanos avaliam às cegas. Nenhum artigo é aceito ou recusado só pela IA. Sem titulação exigida, é a revisão por pares que sustenta a qualidade e a credibilidade para indexação.
+- Compromisso publicado na página: a ferramenta de IA não usa os artigos em treinamento. Os originais são inéditos e confidenciais; usar só ferramenta/plano com essa garantia.
