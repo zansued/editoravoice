@@ -2,6 +2,9 @@
 
 Atualizado em 2026-12-08.
 
+## Tema 0.2.1 (mesma branch, ainda não instalado)
+Moldura em volta do site, CSS da home em rem/em/cqi, títulos sem quebra no meio da palavra (ver D8). Conferido no harness em 1440, 1280, 1024, 768, 600, 390, 360 e 320 px, sem estouro de painel. Não testado em WordPress real.
+
 ## Tema 0.2.0 (branch `redesign/home-tipografica`, ainda não instalado)
 - Home nova "Vanguarda tipográfica" (D7), cabeçalho e rodapé tipográficos, fontes servidas pelo tema.
 - O site no ar continua no 0.1.x até o Guilherme instalar o zip `voice-editorial-0.2.0.zip`.

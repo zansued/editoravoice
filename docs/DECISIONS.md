@@ -40,3 +40,8 @@ O Guilherme comparou 9 direções no Magic Patterns (projeto "Voice Editora — 
 - **Fontes servidas pelo tema** (`assets/fonts/`, licença OFL), não pelo Google Fonts: melhor desempenho e nenhum IP de visitante enviado ao Google (LGPD). Literata e Public Sans continuam vindo do Google nas páginas internas até elas serem redesenhadas.
 - **Escopo do 0.2.0:** a home, o cabeçalho e o rodapé. As páginas internas (revista, blog, políticas) ainda usam a identidade D2 no corpo. Redesenhá-las é o próximo passo.
 - A cidade (Maringá ou Campo Mourão) ficou fora do rodapé, porque ainda não foi confirmada.
+
+## D8. Moldura e unidades (0.2.1, 2026-12-08)
+- **Moldura:** todo o site fica dentro de `.site-frame` (aberta em header.php, fechada em footer.php), com cantos arredondados, anel claro, sombra profunda e brilho cobalto sobre um fundo escuro com dois brilhos (cobalto e vermelho). Pedido do Guilherme.
+- **Unidades:** rem para tamanhos e espaços, em para ícones, `cqi` (largura do painel, com `container-type:inline-size`) dentro de `clamp()` para títulos grandes. px só em bordas e sombras duras, que devem ficar nítidas.
+- **Quebra de palavras:** a causa das palavras partidas era tamanho fixo + `hyphens:auto`/`overflow-wrap:anywhere`, não o px em si. Títulos agora usam `overflow-wrap:break-word` sem hifenização. Não reativar `hyphens:auto` nos títulos.

@@ -4,7 +4,7 @@ defined( 'ABSPATH' ) || exit;
 require_once __DIR__ . '/inc/catalog.php';
 require_once __DIR__ . '/inc/agent-ready.php';
 
-const VOICE_VERSION = '0.2.0';
+const VOICE_VERSION = '0.2.1';
 
 add_action( 'after_setup_theme', function () {
 	add_theme_support( 'title-tag' );

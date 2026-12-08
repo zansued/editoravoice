@@ -3,7 +3,7 @@ Theme Name: Voice Editorial
 Theme URI: https://editoravoice.com.br/
 Author: Voice Editora
 Description: Tema próprio da Voice Editora. Catálogo real, revista em formação e blog. Fonte: github.com/zansued/editoravoice.
-Version: 0.2.0
+Version: 0.2.1
 Requires at least: 6.4
 Requires PHP: 8.0
 License: GPL-2.0-or-later
@@ -45,6 +45,30 @@ body {
   font-optical-sizing: auto;
   text-rendering: optimizeLegibility;
 }
+/* Moldura (0.2.1): o site inteiro fica numa folha clara sobre uma mesa escura,
+   com brilho cobalto e vermelho ao fundo. Em telas estreitas a moldura quase encosta na borda. */
+html { background: #0b0c12; }
+body {
+  background:
+    radial-gradient(60rem 40rem at 12% -10%, rgba(27, 52, 200, .55), transparent 70%),
+    radial-gradient(50rem 36rem at 100% 110%, rgba(214, 30, 22, .32), transparent 70%),
+    #0b0c12;
+  background-attachment: fixed;
+  min-height: 100vh;
+  padding: clamp(.5rem, 2.2vw, 2rem);
+}
+.site-frame {
+  max-width: 84rem; margin-inline: auto;
+  background: var(--papel);
+  border-radius: clamp(.75rem, 1.6vw, 1.5rem);
+  overflow: clip;
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, .10),
+    0 0 0 .5rem rgba(243, 240, 233, .04),
+    0 1.5rem 4rem -1rem rgba(0, 0, 0, .7),
+    0 0 6rem -1rem rgba(27, 52, 200, .55);
+}
+body.home .site-frame { background: #f3f0e9; }
 img { max-width: 100%; display: block; }
 a { color: inherit; }
 h1, h2, h3, h4 { font-family: var(--serif); font-weight: 400; margin: 0; text-wrap: balance; }
@@ -77,15 +101,15 @@ p { margin: 0 0 1em; text-wrap: pretty; }
 /* Cabeçalho */
 /* Cabeçalho tipográfico (D7) */
 .masthead { background: #f3f0e9; color: #0e0e0e; border-bottom: 4px solid #0e0e0e; font-family: var(--vt-sans); }
-.masthead__inner { display: flex; align-items: center; justify-content: space-between; gap: 16px 32px; padding-block: 16px; max-width: 1240px; padding-inline: 20px; }
-.brand { display: inline-flex; align-items: baseline; gap: 8px; text-decoration: none; white-space: nowrap; }
+.masthead__inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem 2rem; padding-block: 1rem; max-width: 77.5rem; padding-inline: clamp(.875rem, 3vw, 1.75rem); }
+.brand { display: inline-flex; align-items: baseline; gap: .5rem; text-decoration: none; white-space: nowrap; }
 .brand__voice { font-stretch: 62%; font-weight: 900; font-size: 2.125rem; line-height: 1; text-transform: uppercase; }
 .brand__editora { font-family: var(--vt-serif); font-style: italic; font-size: 1.625rem; line-height: 1; }
-.nav { display: flex; flex-wrap: wrap; gap: 6px 28px; list-style: none; margin: 0; padding: 0; font: 600 .875rem/1 var(--vt-sans); text-transform: uppercase; }
-.nav a { text-decoration: none; color: inherit; padding-block: 6px; }
+.nav { display: flex; flex-wrap: wrap; gap: .375rem 1.75rem; list-style: none; margin: 0; padding: 0; font: 600 .875rem/1 var(--vt-sans); text-transform: uppercase; }
+.nav a { text-decoration: none; color: inherit; padding-block: .375rem; }
 .nav a:hover { color: #d61e16; }
-.masthead__cta { border: 4px solid #0e0e0e; background: #d61e16; color: #f3f0e9; padding: 8px 16px; font: 700 .875rem/1 var(--vt-sans); text-transform: uppercase; text-decoration: none; white-space: nowrap; transition: transform .15s; }
-.masthead__cta:hover { transform: translateY(-2px); }
+.masthead__cta { border: 4px solid #0e0e0e; background: #d61e16; color: #f3f0e9; padding: .5rem 1rem; box-shadow: 4px 4px 0 #0e0e0e; font: 700 .875rem/1 var(--vt-sans); text-transform: uppercase; text-decoration: none; white-space: nowrap; transition: transform .15s; }
+.masthead__cta:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 #0e0e0e, 0 0 1.5rem rgba(214, 30, 22, .4); }
 .masthead :focus-visible { outline-color: #d61e16; }
 
 /* Abertura e estante */
@@ -244,12 +268,12 @@ p { margin: 0 0 1em; text-wrap: pretty; }
 .contact__list a { color: var(--folha); text-underline-offset: 4px; }
 
 /* Rodapé */
-.footer { background: #f3f0e9; color: #0e0e0e; border-top: 4px solid #0e0e0e; padding-block: 40px; font-family: var(--vt-sans); }
-.footer__grid { display: grid; grid-template-columns: 1.4fr 1fr auto; gap: 32px; align-items: start; max-width: 1240px; padding-inline: 20px; }
+.footer { background: #f3f0e9; color: #0e0e0e; border-top: 4px solid #0e0e0e; padding-block: 2.5rem; font-family: var(--vt-sans); }
+.footer__grid { display: grid; grid-template-columns: 1.4fr 1fr auto; gap: 2rem; align-items: start; max-width: 77.5rem; padding-inline: clamp(.875rem, 3vw, 1.75rem); }
 .footer .brand { margin: 0; }
 .footer .brand__voice { font-size: 1.75rem; }
-.footer__motto { font-family: var(--vt-serif); font-style: italic; font-size: 1.25rem; margin: 12px 0 0; }
-.footer__links { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; font: 600 .8125rem/1.3 var(--vt-sans); text-transform: uppercase; }
+.footer__motto { font-family: var(--vt-serif); font-style: italic; font-size: 1.25rem; margin: .75rem 0 0; }
+.footer__links { list-style: none; margin: 0; padding: 0; display: grid; gap: .625rem; font: 600 .8125rem/1.3 var(--vt-sans); text-transform: uppercase; }
 .footer__links a { color: inherit; text-decoration: none; }
 .footer__links a:hover { color: #d61e16; text-decoration: underline; }
 .footer__legal { font: 600 .8125rem/1.3 var(--vt-sans); text-transform: uppercase; color: #666360; margin: 0; }

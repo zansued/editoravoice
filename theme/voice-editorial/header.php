@@ -8,6 +8,7 @@
 <body <?php body_class(); ?>>
 <?php wp_body_open(); ?>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<div class="site-frame">
 
 <header class="masthead">
   <div class="wrap masthead__inner">
