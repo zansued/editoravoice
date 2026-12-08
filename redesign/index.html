@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Editora Voice — anais, coletâneas e livros acadêmicos</title>
+<meta name="description" content="A Editora Voice publica anais de eventos, coletâneas jurídicas e livros de autores, com revisão, diagramação e publicação digital.">
+<link rel="icon" href="assets/logo-voice.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,300..700;1,7..72,300..600&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a href="./" class="brand"><img src="assets/logo-voice.png" alt="Voice Editora" width="106" height="60"></a>
+    <nav aria-label="Principal">
+      <ul class="nav">
+        <li><a href="#catalogo">Catálogo</a></li>
+        <li><a href="revista.html">Revista</a></li>
+        <li><a href="#instituicoes">Para instituições</a></li>
+        <li><a href="https://editoravoice.com.br/blog/">Blog</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+  <section class="hero">
+    <div class="wrap hero__grid">
+      <div class="hero__text">
+        <h1>Do artigo ao livro publicado.</h1>
+        <p class="lede">A Voice edita anais de eventos, coletâneas jurídicas e livros de autores. Cuidamos da revisão, da diagramação, da capa e da publicação, para que o trabalho de alunos, professores e pesquisadores chegue inteiro ao leitor.</p>
+        <p class="hero__actions">
+          <a class="btn btn--light" href="#instituicoes">Publicar os anais do seu evento</a>
+          <a class="link-quiet" href="#catalogo">Ver o catálogo</a>
+        </p>
+      </div>
+
+      <figure class="shelf" aria-labelledby="shelf-caption">
+        <div class="shelf__stage">
+          <img class="shelf__preview" id="shelf-preview" src="assets/covers/conjuri-2024-congresso.webp" alt="" width="260" height="368">
+          <ol class="shelf__books" id="shelf"></ol>
+        </div>
+        <figcaption id="shelf-caption" class="shelf__caption" aria-live="polite">
+          <span class="shelf__title">Oito obras publicadas, 2.395 páginas ao todo.</span>
+          <span class="shelf__hint">A largura de cada lombada acompanha o número de páginas da obra.</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="catalogo" class="catalog wrap">
+    <header class="section-head">
+      <h2>Catálogo</h2>
+      <p>Obras publicadas pela Voice, com acesso ao texto completo quando a publicação é aberta.</p>
+    </header>
+    <div id="catalog-list"></div>
+  </section>
+
+  <section id="instituicoes" class="institutions">
+    <div class="wrap institutions__grid">
+      <div>
+        <h2>Para coordenações de curso e organizadores de eventos</h2>
+        <p>Seu congresso, simpósio ou jornada acadêmica produziu artigos e resumos que merecem um livro. A Voice acompanha a publicação do começo ao fim, e o resultado é uma obra citável, com registro e identidade visual próprios.</p>
+        <p class="partners">Já publicamos com a <strong>OAB Subseção Maringá</strong>, a <strong>Faculdade Maringá</strong> e a <strong>Uningá</strong>.</p>
+        <a class="btn btn--ink" href="https://wa.me/5544999920995?text=Ol%C3%A1%2C%20quero%20publicar%20os%20anais%20de%20um%20evento%20com%20a%20Voice.">Conversar sobre o seu evento</a>
+      </div>
+      <ol class="steps">
+        <li><h3>Recebimento dos trabalhos</h3><p>Organizamos os artigos e resumos aprovados pela comissão científica do evento.</p></li>
+        <li><h3>Revisão e normalização</h3><p>Revisão textual e padronização de citações e referências.</p></li>
+        <li><h3>Projeto gráfico</h3><p>Capa exclusiva e diagramação pensadas para a leitura longa.</p></li>
+        <li><h3>Registro</h3><p>ISBN e ficha catalográfica, para que a obra possa ser citada e encontrada.</p></li>
+        <li><h3>Publicação</h3><p>Livro digital com acesso aberto no site da editora.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="journal">
+    <div class="wrap journal__grid">
+      <div class="journal__plate" aria-hidden="true">
+        <span class="journal__plate-name">Voice &amp; Science</span>
+        <strong>Vol. 1, n. 1</strong>
+        <span>em preparação</span>
+      </div>
+      <div>
+        <h2>Revista Voice &amp; Science</h2>
+        <p class="journal__sub">Ciência, Tecnologia e Sociedade</p>
+        <p>Periódico de acesso aberto da Editora Voice, dedicado a pesquisas em Direito, tecnologia e humanidades. A revista está em formação e recebe artigos para o seu primeiro número.</p>
+        <ul class="journal__links">
+          <li><a href="revista.html#apresentacao">Apresentação</a></li>
+          <li><a href="revista.html#normas">Normas para autores</a></li>
+          <li><a href="revista.html#expediente">Expediente</a></li>
+          <li><a href="revista.html#edicoes">Edições</a></li>
+        </ul>
+        <a class="btn btn--light" href="revista.html#submissao">Enviar um artigo</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="blog wrap">
+    <header class="section-head">
+      <h2>Do blog</h2>
+      <p>Textos sobre escrita, publicação e direitos autorais.</p>
+    </header>
+    <ul class="posts">
+      <li><a href="https://editoravoice.com.br/autopublicacao-digital-como-garantir-seus-direitos-e-evitar-surpresas/"><time datetime="2025-12-11">11 dez. 2025</time><span>Autopublicação digital: como garantir seus direitos e evitar surpresas</span></a></li>
+      <li><a href="https://editoravoice.com.br/descanso-como-ferramenta-para-potencializar-sua-escrita/"><time datetime="2025-12-10">10 dez. 2025</time><span>Descanso como ferramenta para potencializar sua escrita</span></a></li>
+      <li><a href="https://editoravoice.com.br/o-poder-do-boca-a-boca-na-divulgacao-de-livros/"><time datetime="2025-12-09">9 dez. 2025</time><span>O poder do boca a boca na divulgação de livros</span></a></li>
+    </ul>
+    <p><a class="link-quiet link-quiet--ink" href="https://editoravoice.com.br/blog/">Todos os textos do blog</a></p>
+  </section>
+
+  <section class="about">
+    <div class="wrap"><div class="about__grid">
+      <h2>Sobre a Voice</h2>
+      <div class="about__text">
+        <p>A Voice é uma editora independente, conduzida por Guilherme Zanini de Sá, escritor e editor. Ela nasceu da vontade de publicar livros próprios e de amigos, e cresceu publicando a produção acadêmica de cursos de Direito e eventos jurídicos do Paraná.</p>
+        <p>Trabalhamos em escala pequena de propósito: cada obra passa pelas mãos de quem a edita, do primeiro arquivo recebido ao livro publicado.</p>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <section id="contato" class="contact wrap">
+    <h2>Contato</h2>
+    <dl class="contact__list">
+      <div><dt>E-mail, também para originais e artigos da revista</dt><dd><a href="mailto:contato@editoravoice.com.br">contato@editoravoice.com.br</a></dd></div>
+      <div><dt>WhatsApp</dt><dd><a href="https://wa.me/5544999920995">(44) 99992-0995</a>, de segunda a sexta, das 9h às 18h</dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div>
+      <img src="assets/logo-voice.png" alt="Voice Editora" width="106" height="60" loading="lazy">
+      <p class="footer__motto">Se você pode sonhar, podemos realizar.</p>
+    </div>
+    <ul class="footer__links">
+      <li><a href="https://editoravoice.com.br/politica-editorial/">Política editorial</a></li>
+      <li><a href="https://editoravoice.com.br/politica-de-etica/">Política de ética</a></li>
+      <li><a href="https://editoravoice.com.br/politicas-de-privacidade/">Privacidade</a></li>
+      <li><a href="https://editoravoice.com.br/termos-de-uso/">Termos de uso</a></li>
+    </ul>
+    <p class="footer__legal">© 2026 Editora Voice</p>
+  </div>
+</footer>
+
+<script src="catalog.js"></script>
+</body>
+</html>
