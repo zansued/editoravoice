@@ -59,3 +59,10 @@ O Guilherme comparou 9 direções no Magic Patterns (projeto "Voice Editora — 
 - Licença CC BY 4.0.
 - **Avaliação híbrida:** a IA apoia a triagem (normas, originalidade, coerência), o editor decide quem passa, e dois pareceristas humanos avaliam às cegas. Nenhum artigo é aceito ou recusado só pela IA. Sem titulação exigida, é a revisão por pares que sustenta a qualidade e a credibilidade para indexação.
 - Compromisso publicado na página: a ferramenta de IA não usa os artigos em treinamento. Os originais são inéditos e confidenciais; usar só ferramenta/plano com essa garantia.
+
+## D11. Formulário de submissão no Fluent Forms Pro (2026-12-08)
+- O Fluent Forms gratuito não tem upload de arquivo. O Guilherme escolheu comprar o **Pro oficial**, entre três opções: formulário próprio no tema, formulário grátis com o arquivo enviado à parte por e-mail, ou o Pro.
+- O tema não guarda o id do formulário. `inc/submissao.php` acha o formulário publicado pelo título exato (`VOICE_SUB_FORM_TITLE`) e o mostra em `/revista/#submissao`. Sem o formulário, a página mostra o envio por e-mail. Assim, nada quebra antes ou durante a instalação.
+- Como montar o formulário: `docs/formulario-submissao.md`. Arquivos ficam em "Fluent Forms Default", nunca na Media Library, que é pública.
+- Dados mínimos: só o nome e o e-mail do autor responsável são obrigatórios. Formação, instituição e ORCID são opcionais, em linha com D10, que não exige titulação.
+- Uma versão própria no tema chegou a ser escrita e foi descartada antes de entrar na main.

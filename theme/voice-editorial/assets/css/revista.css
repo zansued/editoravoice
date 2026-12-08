@@ -124,7 +124,44 @@
 .jr-send__list ul { list-style: none; margin: .75rem 0 0; padding: 0; display: grid; gap: .25rem; }
 .jr-send__list li { font-stretch: 62%; font-weight: 900; text-transform: uppercase; font-size: clamp(1.5rem, 11cqi, 2.25rem); line-height: 1; }
 .jr-note { margin: 1.25rem 0 0; max-width: 64ch; font-size: .9375rem; color: var(--vt-soft); }
-@media (min-width: 64rem) { .jr-send { grid-template-columns: 8fr 4fr; } }
+@media (min-width: 64rem) { .jr-send { grid-template-columns: 8fr 4fr; align-items: start; } }
+.jr-side { display: grid; gap: 1rem; }
+.jr-send__list p { margin: 1rem 0 0; font-size: .875rem; color: rgba(243, 240, 233, .85); }
+.jr-side .jr-send__mail a { font-size: clamp(1.125rem, 8.4cqi, 2rem); }
+
+/* Formulário de submissão (D11): Fluent Forms Pro na identidade da revista.
+   Só sobrescreve a aparência das classes do Fluent Forms dentro de .jr-form. */
+.jr-form { padding: clamp(1.25rem, 4vw, 2rem); }
+.jr .jr-form .fluentform { font-family: var(--vt-sans); color: var(--vt-ink); }
+.jr .jr-form .ff-el-group { margin-bottom: 1.25rem; }
+.jr .jr-form .ff-el-input--label label { font-size: .8125rem; font-weight: 600; text-transform: uppercase; letter-spacing: .03em; color: var(--vt-ink); }
+.jr .jr-form .ff-el-section-title, .jr .jr-form .ff-el-section-break h3 { font-stretch: 62%; font-weight: 900; text-transform: uppercase; font-size: 1.75rem; line-height: .9; margin: 1rem 0 .5rem; }
+.jr .jr-form .ff-el-section-break hr { border: 0; border-top: 4px solid var(--vt-ink); }
+.jr .jr-form .ff-el-form-control {
+  width: 100%; font: 400 1rem/1.4 var(--vt-sans); color: var(--vt-ink); background: #fff;
+  border: 3px solid var(--vt-ink); border-radius: 0; padding: .625rem .75rem; box-shadow: none;
+}
+.jr .jr-form .ff-el-form-control:focus { outline: 4px solid var(--vt-red); outline-offset: 2px; border-color: var(--vt-ink); }
+.jr .jr-form .ff-el-help-message { font-size: .8125rem; color: var(--vt-faint); font-style: normal; }
+.jr .jr-form .ff-el-form-check label { font-size: .9375rem; line-height: 1.4; text-transform: none; letter-spacing: 0; font-weight: 400; }
+.jr .jr-form .ff-el-form-check input { width: 1.25rem; height: 1.25rem; accent-color: var(--vt-cobalt); }
+.jr .jr-form .ff_upload_btn.ff-btn { display: inline-block; margin-bottom: .5rem;
+  font: 700 .8125rem/1 var(--vt-sans); text-transform: uppercase; border: 3px solid var(--vt-ink); border-radius: 0;
+  background: var(--vt-cobalt); color: var(--vt-sheet); padding: .75rem 1rem;
+}
+.jr .jr-form .ff-btn-submit {
+  display: inline-flex; align-items: center; gap: .75rem; cursor: pointer;
+  background: var(--vt-red); color: var(--vt-sheet); border: var(--vt-line) solid var(--vt-ink); border-radius: 0; box-shadow: var(--vt-shadow);
+  padding: 1rem 1.5rem; font: 900 1.75rem/1 var(--vt-sans); font-stretch: 62%; text-transform: uppercase;
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.jr .jr-form .ff-btn-submit:hover { opacity: 1; transform: translate(-3px, -3px); box-shadow: var(--vt-shadow-up), 0 0 2.5rem rgba(214, 30, 22, .45); }
+.jr .jr-form .ff-el-is-error .ff-el-form-control { border-color: var(--vt-red); }
+.jr .jr-form .error.text-danger { color: var(--vt-red); font-size: .8125rem; font-weight: 600; }
+.jr .jr-form .ff-message-success { border: 4px solid var(--vt-ink); background: var(--vt-cobalt); color: var(--vt-sheet); box-shadow: var(--vt-shadow); padding: 1.25rem 1.5rem; font-size: 1.0625rem; }
+.jr-privacy { margin: 1rem 0 0; font-size: .8125rem; color: var(--vt-soft); }
+.jr-send__mail--main a { font-size: clamp(1.25rem, 7.6cqi, 3.5rem); }
+@media (prefers-reduced-motion: reduce) { .jr .jr-form .ff-btn-submit { transition: none; } .jr .jr-form .ff-btn-submit:hover { transform: none; } }
 
 /* Pendência do editor (só aparece para quem edita páginas) */
 .jr mark.todo { font-family: var(--vt-sans); white-space: normal; }

@@ -24,7 +24,7 @@ $sections = [
 ];
 $rules = [
 	'O artigo deve ser inédito e não estar em avaliação em outro periódico.',
-	'Envie o texto em formato .docx, sem identificação de autoria no arquivo. Os dados dos autores vão no corpo do e-mail.',
+	'Envie o texto em formato .docx, sem identificação de autoria no arquivo. Os dados dos autores vão no formulário de envio, não no arquivo.',
 	'Extensão entre 12 e 25 páginas, incluindo referências.',
 	'Inclua título em português e em inglês, resumo e abstract de até 250 palavras, e de três a cinco palavras-chave.',
 	'Siga as normas da ABNT: NBR 6022 para a estrutura do artigo, NBR 10520 para citações e NBR 6023 para referências.',
@@ -145,22 +145,39 @@ $allowed = [ 'mark' => [ 'class' => true ] ];
     <section id="submissao" class="vt-section jr-section" aria-labelledby="h-submissao">
       <header class="vt-head"><span class="vt-head__n" aria-hidden="true">7</span><h2 id="h-submissao">Submissão</h2><p>Chamada do Vol. 1, n. 1 aberta até 8 de março de 2027.</p></header>
       <div class="jr-send">
-        <div class="vt-panel jr-send__mail">
-          <span class="vt-label">Envie o arquivo para</span>
+        <?php $form_id = voice_sub_form_id(); if ( $form_id ) : ?>
+        <div class="vt-panel jr-form">
+          <?php echo do_shortcode( '[fluentform id="' . $form_id . '"]' ); // phpcs:ignore ?>
+          <p class="jr-privacy">Seus dados são usados só para avaliar e publicar o artigo. Veja a <a href="<?php echo esc_url( home_url( '/politicas-de-privacidade/' ) ); ?>">política de privacidade</a>.</p>
+        </div>
+        <?php else : ?>
+        <div class="vt-panel jr-send__mail jr-send__mail--main">
+          <span class="vt-label">Envie o arquivo .docx para</span>
           <a href="<?php echo esc_url( $mailto ); ?>"><?php echo esc_html( $mail ); ?></a>
-          <p>Assunto: “<?php echo esc_html( $subject ); ?>”.</p>
+          <p>Assunto: “<?php echo esc_html( $subject ); ?>”. No corpo, o nome, o e-mail e, se tiver, a formação, a instituição e o ORCID de cada autor.</p>
         </div>
-        <div class="vt-panel jr-send__list">
-          <span class="vt-label">No corpo do e-mail, de cada autor</span>
-          <ul>
-            <li>Nome completo</li>
-            <li>Titulação</li>
-            <li>Instituição</li>
-            <li>ORCID</li>
-          </ul>
-        </div>
+        <?php endif; ?>
+        <aside class="jr-side">
+          <div class="vt-panel jr-send__list">
+            <span class="vt-label">Depois do envio</span>
+            <ul>
+              <li>Confirmação</li>
+              <li>Triagem</li>
+              <li>Pareceres</li>
+              <li>Resultado</li>
+            </ul>
+            <p>Tudo pelo e-mail do autor responsável.</p>
+          </div>
+          <?php if ( $form_id ) : ?>
+          <div class="vt-panel jr-send__mail">
+            <span class="vt-label">Prefere e-mail?</span>
+            <a href="<?php echo esc_url( $mailto ); ?>"><?php echo esc_html( $mail ); ?></a>
+            <p>Assunto: “<?php echo esc_html( $subject ); ?>”. No corpo, o nome, o e-mail e, se tiver, a formação, a instituição e o ORCID de cada autor.</p>
+          </div>
+          <?php endif; ?>
+        </aside>
       </div>
-      <p class="jr-note">A revista recebe artigos em fluxo contínuo. Você recebe a confirmação de recebimento e, depois, o resultado da avaliação, sempre pelo mesmo e-mail.</p>
+      <p class="jr-note">A revista recebe artigos em fluxo contínuo. A chamada do Vol. 1, n. 1 vai até 8 de março de 2027.</p>
     </section>
 
   </div>
