@@ -17,7 +17,7 @@ function voice_same_as(): array {
 /**
  * Como o conteúdo pode ser usado por sistemas automatizados (contentsignals.org).
  * search: aparecer em buscadores; ai-input: ser usado em respostas de IA com o site como fonte;
- * ai-train: treinar modelos. Decisão do Guilherme.
+ * ai-train: treinar modelos. Confirmado pelo Guilherme em 2026-12-08.
  */
 const VOICE_CONTENT_SIGNAL = 'search=yes, ai-input=yes, ai-train=no';
 

@@ -30,4 +30,4 @@ Tema 0.1.4 (`inc/agent-ready.php`): JSON-LD (Organization, WebSite, Book para ca
 - **Não publicar MCP Server Card** (`/.well-known/mcp/server-card.json`) enquanto não houver um servidor MCP real: o card declara um endpoint e capacidades, e declarar algo inexistente fere D1.
 - **Markdown por `Accept: text/markdown`: adiado.** O LiteSpeed e a CDN guardam cache por URL; sem `Vary: Accept` confiável, um navegador poderia receber Markdown (ou o agente, HTML). O `llms.txt` na raiz cumpre papel parecido, mas está desatualizado (título ".Voice Editora", resumos de posts automáticos).
 - `sameAs` só com perfis confirmados pelo Guilherme (`voice_same_as()`); endereço fora do JSON-LD enquanto a cidade (Maringá ou Campo Mourão) não for confirmada.
-- `VOICE_CONTENT_SIGNAL` padrão: `search=yes, ai-input=yes, ai-train=no`, a confirmar com o Guilherme.
+- `VOICE_CONTENT_SIGNAL`: `search=yes, ai-input=yes, ai-train=no`, confirmado pelo Guilherme em 2026-12-08.
