@@ -43,7 +43,7 @@ Moldura em volta do site, CSS da home em rem/em/cqi, títulos sem quebra no meio
 
 ## Pendências que dependem do Guilherme
 1. ~~Vol. 2, n. 2 (2024)~~: respondido em 2026-12-07. Era um rascunho de números retroativos que nunca foi publicado. Foi descartado (ver D4).
-2. ~~Periodicidade~~: anual (2026-12-07). ~~Extensão~~ 12 a 25 páginas, ~~titulação~~ não exigida (missão: dar voz a quem pesquisa fora da academia), ~~licença~~ CC BY 4.0 (respondidos em 2026-12-08). Falta: modelo de avaliação (ele quer triagem com IA; ver proposta híbrida).
+2. ~~Periodicidade~~: anual (2026-12-07). ~~Extensão~~ 12 a 25 páginas, ~~titulação~~ não exigida (missão: dar voz a quem pesquisa fora da academia), ~~licença~~ CC BY 4.0 (respondidos em 2026-12-08). ~~Avaliação~~ híbrida (D10).
 3. O conselho editorial: nomes reais, com autorização de cada pessoa. Candidatos citados por ele em 2026-12-08 (sem nomes ainda): uma mestre em Direito, uma pós-doutora em Direito, uma engenheira, um teólogo e um contador.
 4. O PDF do ebook de PNL está público, mas a licença dele diz "uso pessoal do comprador". Ele deve ser vendido ou distribuído livremente?
 5. A cidade da editora: Maringá ou Campo Mourão? Alguns CIPs dizem "Ed. dos Autores".

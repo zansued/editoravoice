@@ -25,7 +25,7 @@ Quem apresentou um resumo expandido ou um artigo em congresso, simpósio ou jorn
 - **Endereço:** contato@editoravoice.com.br, com o assunto "Submissão de artigo: Vol. 1, n. 1".
 - **Arquivo:** .docx, sem identificação de autoria. No corpo do e-mail, informe o nome completo, a titulação, a instituição e o ORCID de cada autor.
 - **Formato:** título, resumo e palavras-chave em português e em inglês. Siga as normas da ABNT (NBR 6022, 10520 e 6023). Extensão: de 12 a 25 páginas. Até três autores por artigo, sem exigência de titulação.
-- **Avaliação:** [triagem editorial e parecer de dois avaliadores, sem identificação de autores nem de pareceristas].
+- **Avaliação:** triagem editorial com apoio de inteligência artificial (normas, originalidade e coerência; a decisão é do editor) e parecer de dois avaliadores, sem identificação de autores nem de pareceristas.
 - **Custos:** nenhum. A publicação é gratuita para autores e leitores.
 - **Licença:** Creative Commons CC BY 4.0. O autor mantém os direitos sobre o texto.
 
@@ -55,6 +55,6 @@ As normas estão aqui: https://editoravoice.com.br/revista/#normas. Se puder rep
 
 ## Antes de enviar (checklist do editor)
 - [x] Publicar a página da revista com as normas (no ar desde 2026-12-08).
-- [ ] Confirmar o modelo de avaliação (extensão, autores e licença decididos em 2026-12-08).
+- [x] Extensão, autores, licença e modelo de avaliação decididos em 2026-12-08.
 - [ ] Convidar de 2 a 4 pareceristas (professores com mestrado ou doutorado). Eles também podem compor o conselho editorial, com autorização.
 - [ ] Definir o que fazer se houver menos de 5 artigos aprovados no prazo. Sugestão: prorrogar a chamada e não publicar um número incompleto, porque o IBICT exige 5.
