@@ -31,3 +31,17 @@ Tema 0.1.4 (`inc/agent-ready.php`): JSON-LD (Organization, WebSite, Book para ca
 - **Markdown por `Accept: text/markdown`: adiado.** O LiteSpeed e a CDN guardam cache por URL; sem `Vary: Accept` confiável, um navegador poderia receber Markdown (ou o agente, HTML). O `llms.txt` na raiz cumpre papel parecido, mas está desatualizado (título ".Voice Editora", resumos de posts automáticos).
 - `sameAs` só com perfis confirmados pelo Guilherme (`voice_same_as()`); endereço fora do JSON-LD enquanto a cidade (Maringá ou Campo Mourão) não for confirmada.
 - `VOICE_CONTENT_SIGNAL`: `search=yes, ai-input=yes, ai-train=no`, confirmado pelo Guilherme em 2026-12-08.
+
+## D7. Home "Vanguarda tipográfica" (2026-12-08)
+O Guilherme comparou 9 direções no Magic Patterns (projeto "Voice Editora — Home") e escolheu a **B1 · Vanguarda tipográfica**. Ele descartou a estante editorial (D2) e as paletas dela por serem "contidas demais".
+- **A letra é a imagem:** sem ilustração e sem foto. Painéis com borda preta de 4 px, títulos em Archivo estreita e pesada (900, largura 62%) com Instrument Serif itálica.
+- **Cores:** papel #F3F0E9, tinta #0E0E0E, cobalto #1B34C8 e vermelho de ação #D61E16. O vermelho fica só nas chamadas e nos números de seção. Contraste: papel sobre cobalto 7,8:1; papel sobre vermelho 4,55:1 (passa no AA no limite, então não usar texto pequeno e fino sobre o vermelho).
+- **Catálogo:** a largura de cada painel acompanha o número de páginas (a ideia da estante continua). A cor indica o tipo (`type` em `inc/catalog.php`): Anais em cobalto, Coletânea em preto, Obra de autor em papel.
+- **Fontes servidas pelo tema** (`assets/fonts/`, licença OFL), não pelo Google Fonts: melhor desempenho e nenhum IP de visitante enviado ao Google (LGPD). Literata e Public Sans continuam vindo do Google nas páginas internas até elas serem redesenhadas.
+- **Escopo do 0.2.0:** a home, o cabeçalho e o rodapé. As páginas internas (revista, blog, políticas) ainda usam a identidade D2 no corpo. Redesenhá-las é o próximo passo.
+- A cidade (Maringá ou Campo Mourão) ficou fora do rodapé, porque ainda não foi confirmada.
+
+## D8. Moldura e unidades (0.2.1, 2026-12-08)
+- **Moldura:** todo o site fica dentro de `.site-frame` (aberta em header.php, fechada em footer.php), com cantos arredondados, anel claro, sombra profunda e brilho cobalto sobre um fundo escuro com dois brilhos (cobalto e vermelho). Pedido do Guilherme.
+- **Unidades:** rem para tamanhos e espaços, em para ícones, `cqi` (largura do painel, com `container-type:inline-size`) dentro de `clamp()` para títulos grandes. px só em bordas e sombras duras, que devem ficar nítidas.
+- **Quebra de palavras:** a causa das palavras partidas era tamanho fixo + `hyphens:auto`/`overflow-wrap:anywhere`, não o px em si. Títulos agora usam `overflow-wrap:break-word` sem hifenização. Não reativar `hyphens:auto` nos títulos.

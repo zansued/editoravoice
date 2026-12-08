@@ -8,10 +8,11 @@
 <body <?php body_class(); ?>>
 <?php wp_body_open(); ?>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<div class="site-frame">
 
 <header class="masthead">
   <div class="wrap masthead__inner">
-    <a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="brand"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/logo-voice.png' ) ); ?>" alt="Voice Editora" width="106" height="60"></a>
+    <a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="brand" aria-label="Voice Editora, página inicial"><span class="brand__voice" aria-hidden="true">Voice</span><span class="brand__editora" aria-hidden="true">Editora</span></a>
     <nav aria-label="Principal">
       <?php
       wp_nav_menu( [
@@ -23,5 +24,6 @@
       ] );
       ?>
     </nav>
+    <a class="masthead__cta" href="<?php echo esc_url( home_url( '/#contato' ) ); ?>">Fale conosco</a>
   </div>
 </header>

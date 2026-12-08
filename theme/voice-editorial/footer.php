@@ -2,7 +2,7 @@
 <footer class="footer">
   <div class="wrap footer__grid">
     <div>
-      <img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/logo-voice.png' ) ); ?>" alt="Voice Editora" width="106" height="60" loading="lazy">
+      <p class="brand"><span class="brand__voice">Voice</span><span class="brand__editora">Editora</span></p>
       <p class="footer__motto">Se você pode sonhar, podemos realizar.</p>
     </div>
     <?php
@@ -17,6 +17,7 @@
     <p class="footer__legal">© <?php echo esc_html( wp_date( 'Y' ) ); ?> Voice Editora</p>
   </div>
 </footer>
+</div><!-- .site-frame -->
 <?php wp_footer(); ?>
 </body>
 </html>

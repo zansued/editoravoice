@@ -1,6 +1,15 @@
 # Editora Voice: estado atual
 
-Atualizado em 2026-12-07.
+Atualizado em 2026-12-08.
+
+## Tema 0.2.1 (mesma branch, ainda não instalado)
+Moldura em volta do site, CSS da home em rem/em/cqi, títulos sem quebra no meio da palavra (ver D8). Conferido no harness em 1440, 1280, 1024, 768, 600, 390, 360 e 320 px, sem estouro de painel. Não testado em WordPress real.
+
+## Tema 0.2.0 (branch `redesign/home-tipografica`, ainda não instalado)
+- Home nova "Vanguarda tipográfica" (D7), cabeçalho e rodapé tipográficos, fontes servidas pelo tema.
+- O site no ar continua no 0.1.x até o Guilherme instalar o zip `voice-editorial-0.2.0.zip`.
+- `assets/js/shelf.js` deixou de ser carregado (a home não tem mais a estante animada); o arquivo ficou no tema e pode sair numa limpeza.
+- Os estilos antigos da home (`.hero`, `.shelf`, `.work` etc.) continuam em `style.css` e podem sair quando as páginas internas forem redesenhadas.
 
 ## O que está no ar (editoravoice.com.br)
 - **Desde 2026-12-07: tema próprio voice-editorial** (ver DEPLOY.md). A descrição abaixo é do estado anterior, mantida como histórico.
