@@ -90,3 +90,6 @@ Instalado e ativado pela API da Hostinger: `wordfence` 9.2.0, versão gratuita. 
 
 ## Tema 0.1.3 (2026-12-08)
 Troca "Editora Voice" por "Voice Editora" no tema (D5). Só arquivos de tema, sem tocar no banco. Pendências no painel, com o Guilherme: título do site sem o ponto inicial e Configurações > Leitura > Página de posts = "Blog Voice" (hoje vazia, por isso o link "Todos os textos do blog" cai na home e /blog/ fica sem posts).
+
+## Tema 0.1.4 (2026-12-08)
+Inclui a 0.1.3. Adiciona `inc/agent-ready.php` (D6). Só arquivos de tema. Testado com stubs de PHP: JSON-LD válido com 12 nós na home, robots.txt com a linha Content-Signal dentro de `User-agent: *`, links de Sobre/Contato no rodapé. Conferir em produção depois da instalação: `view-source` da home, `/robots.txt`, `/wp-sitemap-posts-page-1.xml` e o Rich Results Test do Google.

@@ -2,8 +2,9 @@
 defined( 'ABSPATH' ) || exit;
 
 require_once __DIR__ . '/inc/catalog.php';
+require_once __DIR__ . '/inc/agent-ready.php';
 
-const VOICE_VERSION = '0.1.3';
+const VOICE_VERSION = '0.1.4';
 
 add_action( 'after_setup_theme', function () {
 	add_theme_support( 'title-tag' );
@@ -67,6 +68,9 @@ function voice_footer_fallback(): void {
 	echo '<ul class="footer__links">';
 	foreach ( $items as $path => $label ) {
 		printf( '<li><a href="%s">%s</a></li>', esc_url( home_url( $path ) ), esc_html( $label ) );
+	}
+	foreach ( voice_footer_extra_links() as $url => $label ) {
+		printf( '<li><a href="%s">%s</a></li>', esc_url( $url ), esc_html( $label ) );
 	}
 	echo '</ul>';
 }

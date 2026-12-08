@@ -24,3 +24,10 @@ Caminho adotado: o Vol. 1, n. 1 terá artigos novos ou versões ampliadas de tra
 O Guilherme confirmou que o nome é **Voice Editora**, não "Editora Voice". O tema 0.1.3 usa esse nome em todo texto visível e nas meta descriptions. O título do site no WordPress (Configurações > Geral) deve ser "Voice Editora", sem o ponto inicial. O domínio continua editoravoice.com.br.
 
 Plugins: o Guilherme decidiu manter ativos o Ultrapack Auto Updater e o Wordfence Security Activator (2026-12-08). Não desativá-los sem novo pedido dele.
+
+## D6. Site legível por agentes, sem declarar o que não existe (2026-12-08)
+Tema 0.1.4 (`inc/agent-ready.php`): JSON-LD (Organization, WebSite, Book para cada obra do catálogo, ItemList, Periodical na revista, BlogPosting nos posts), `lastmod` no sitemap do WordPress, `Content-Signal` no robots.txt e links de Sobre e Contato no rodapé.
+- **Não publicar MCP Server Card** (`/.well-known/mcp/server-card.json`) enquanto não houver um servidor MCP real: o card declara um endpoint e capacidades, e declarar algo inexistente fere D1.
+- **Markdown por `Accept: text/markdown`: adiado.** O LiteSpeed e a CDN guardam cache por URL; sem `Vary: Accept` confiável, um navegador poderia receber Markdown (ou o agente, HTML). O `llms.txt` na raiz cumpre papel parecido, mas está desatualizado (título ".Voice Editora", resumos de posts automáticos).
+- `sameAs` só com perfis confirmados pelo Guilherme (`voice_same_as()`); endereço fora do JSON-LD enquanto a cidade (Maringá ou Campo Mourão) não for confirmada.
+- `VOICE_CONTENT_SIGNAL` padrão: `search=yes, ai-input=yes, ai-train=no`, a confirmar com o Guilherme.
