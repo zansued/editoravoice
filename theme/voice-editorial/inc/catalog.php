@@ -1,6 +1,6 @@
 <?php
 /**
- * Catálogo real da Editora Voice. Fonte: PDFs publicados em editoravoice.com.br (auditados em 2026-12-07).
+ * Catálogo real da Voice Editora. Fonte: PDFs publicados em editoravoice.com.br (auditados em 2026-12-07).
  * Não adicionar obras, ISBNs ou números que não estejam na própria publicação (ver docs/DECISIONS.md, D1).
  */
 defined( 'ABSPATH' ) || exit;

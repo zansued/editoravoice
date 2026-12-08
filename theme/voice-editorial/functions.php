@@ -3,7 +3,7 @@ defined( 'ABSPATH' ) || exit;
 
 require_once __DIR__ . '/inc/catalog.php';
 
-const VOICE_VERSION = '0.1.2';
+const VOICE_VERSION = '0.1.3';
 
 add_action( 'after_setup_theme', function () {
 	add_theme_support( 'title-tag' );
@@ -34,9 +34,9 @@ add_filter( 'wp_resource_hints', function ( $urls, $type ) {
 add_action( 'wp_head', function () {
 	echo '<link rel="icon" href="' . esc_url( get_theme_file_uri( 'assets/img/logo-voice.png' ) ) . '">' . "\n";
 	if ( is_front_page() ) {
-		echo '<meta name="description" content="A Editora Voice publica anais de eventos, coletâneas jurídicas e livros de autores, com revisão, diagramação e publicação digital.">' . "\n";
+		echo '<meta name="description" content="A Voice Editora publica anais de eventos, coletâneas jurídicas e livros de autores, com revisão, diagramação e publicação digital.">' . "\n";
 	} elseif ( is_page( 'revista' ) ) {
-		echo '<meta name="description" content="Revista Voice &amp; Science: Ciência, Tecnologia e Sociedade. Periódico anual de acesso aberto da Editora Voice, em formação.">' . "\n";
+		echo '<meta name="description" content="Revista Voice &amp; Science: Ciência, Tecnologia e Sociedade. Periódico anual de acesso aberto da Voice Editora, em formação.">' . "\n";
 	}
 }, 1 );
 

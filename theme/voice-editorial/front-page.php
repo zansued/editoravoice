@@ -99,7 +99,7 @@ $wa          = 'https://wa.me/5544999920995';
       <div>
         <h2>Revista Voice &amp; Science</h2>
         <p class="journal__sub">Ciência, Tecnologia e Sociedade</p>
-        <p>Periódico anual de acesso aberto da Editora Voice, dedicado a pesquisas em Direito, tecnologia e humanidades. A revista está em formação e recebe artigos para o seu primeiro número.</p>
+        <p>Periódico anual de acesso aberto da Voice Editora, dedicado a pesquisas em Direito, tecnologia e humanidades. A revista está em formação e recebe artigos para o seu primeiro número.</p>
         <?php $rv = home_url( '/revista/' ); ?>
         <ul class="journal__links">
           <li><a href="<?php echo esc_url( $rv . '#apresentacao' ); ?>">Apresentação</a></li>

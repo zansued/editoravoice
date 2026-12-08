@@ -12,7 +12,7 @@ get_header();
       <div>
         <h1>Revista Voice &amp; Science</h1>
         <p class="rv-hero__sub">Ciência, Tecnologia e Sociedade</p>
-        <p class="lede">Periódico de acesso aberto da Editora Voice, dedicado a pesquisas em Direito, tecnologia e humanidades. A revista está em formação: recebe artigos para o seu primeiro número.</p>
+        <p class="lede">Periódico de acesso aberto da Voice Editora, dedicado a pesquisas em Direito, tecnologia e humanidades. A revista está em formação: recebe artigos para o seu primeiro número.</p>
         <a class="btn btn--light" href="#submissao">Enviar um artigo</a>
       </div>
     </div>
@@ -34,7 +34,7 @@ get_header();
     <div class="rv-content">
       <section id="apresentacao">
         <h2>Apresentação</h2>
-        <p>A Revista Voice &amp; Science publica artigos científicos inéditos sobre as relações entre ciência, tecnologia e sociedade, com atenção especial ao Direito. É editada pela Editora Voice e tem acesso aberto: todo o conteúdo pode ser lido gratuitamente, sem cadastro.</p>
+        <p>A Revista Voice &amp; Science publica artigos científicos inéditos sobre as relações entre ciência, tecnologia e sociedade, com atenção especial ao Direito. É editada pela Voice Editora e tem acesso aberto: todo o conteúdo pode ser lido gratuitamente, sem cadastro.</p>
         <dl class="rv-facts">
           <div><dt>Periodicidade</dt><dd>Anual</dd></div>
           <div><dt>Formato</dt><dd>Exclusivamente on-line</dd></div>
@@ -75,7 +75,7 @@ get_header();
       <section id="expediente">
         <h2>Expediente</h2>
         <dl class="rv-facts">
-          <div><dt>Editora</dt><dd>Editora Voice</dd></div>
+          <div><dt>Editora</dt><dd>Voice Editora</dd></div>
           <div><dt>Editor-chefe</dt><dd>Guilherme Zanini de Sá</dd></div>
           <div><dt>Conselho editorial</dt><dd>Em composição.<?php echo voice_todo( 'nomes, titulação e instituição de cada membro, com autorização deles' ); ?></dd></div>
           <div><dt>Contato</dt><dd><a href="mailto:contato@editoravoice.com.br">contato@editoravoice.com.br</a></dd></div>

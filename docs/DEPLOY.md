@@ -87,3 +87,6 @@ Apagadas: 99 ! Без рубрики, 101 1win Turkiye, 102 bbrbet colombia, 103
 
 ## Wordfence (2026-12-07)
 Instalado e ativado pela API da Hostinger: `wordfence` 9.2.0, versão gratuita. O site seguiu igual (`cmp.sh`: todas as páginas responderam 200, sem erro de PHP, formulário intacto). O primeiro scan e a configuração do firewall ficam com o Guilherme, no painel.
+
+## Tema 0.1.3 (2026-12-08)
+Troca "Editora Voice" por "Voice Editora" no tema (D5). Só arquivos de tema, sem tocar no banco. Pendências no painel, com o Guilherme: título do site sem o ponto inicial e Configurações > Leitura > Página de posts = "Blog Voice" (hoje vazia, por isso o link "Todos os textos do blog" cai na home e /blog/ fica sem posts).

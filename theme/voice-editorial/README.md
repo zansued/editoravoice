@@ -1,6 +1,6 @@
 # Tema Voice Editorial
 
-Tema WordPress clássico da Editora Voice. Ele não depende do Elementor nem de nenhum construtor de páginas.
+Tema WordPress clássico da Voice Editora. Ele não depende do Elementor nem de nenhum construtor de páginas.
 
 | Arquivo | Para quê |
 | :--- | :--- |

@@ -14,7 +14,7 @@
         'fallback_cb'    => 'voice_footer_fallback',
     ] );
     ?>
-    <p class="footer__legal">© <?php echo esc_html( wp_date( 'Y' ) ); ?> Editora Voice</p>
+    <p class="footer__legal">© <?php echo esc_html( wp_date( 'Y' ) ); ?> Voice Editora</p>
   </div>
 </footer>
 <?php wp_footer(); ?>
