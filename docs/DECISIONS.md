@@ -78,3 +78,11 @@ O Guilherme comparou 9 direções no Magic Patterns (projeto "Voice Editora — 
   - grão de papel sutil no fundo; o "&" da revista respira.
 - **Regras do movimento:** tudo em `assets/css/vida.css` e `assets/js/vida.js`, só na home. Sem JavaScript, ou com "reduzir movimento" ligado no sistema, a página aparece completa e parada. Se `vida.js` não carregar em 4 s, um script no `<head>` desliga as animações para nada ficar invisível.
 - Os exemplos da linha do tempo saem de `inc/catalog.php` (D1). Não escrever números à mão em `front-page.php`.
+
+## D13. Blog na identidade tipográfica (0.6.0, 2026-12-09)
+- Pedido do Guilherme: "estruturar o blog". `index.php` (lista, categorias, busca) e `single.php` (post) passaram para a identidade D7. CSS em `assets/css/blog.css`, sobre `home.css`. Funções em `inc/blog.php`.
+- **Lista:** cabeçalho cobalto com filtros por categoria (as que tiverem posts, sem "Featured"), o texto mais recente em destaque, grade com imagem de destaque, cartão da revista no meio da grade, paginação numerada.
+- **Post:** título em Instrument Serif, texto em Literata (leitura longa), capitular vermelha, listas e citações no estilo dos painéis, barra de progresso de leitura (CSS puro, `animation-timeline`; navegadores sem suporte só não mostram). No fim: uma obra real do catálogo ("Da estante da Voice": posts de direito recebem obra jurídica), a revista, três textos da mesma categoria e anterior/próximo.
+- **Categorias:** o tema não fixa nomes. Ele mostra as que existirem no painel. A escolha das categorias é do Guilherme.
+- **/blog/ estava em branco:** a página "Blog Voice" existe, mas Configurações > Leitura > Página de posts está vazia. O tema passa a usar a página de slug `blog` como página de posts enquanto a opção estiver vazia (filtro `option_page_for_posts`). Nada é gravado no banco; se a opção for preenchida no painel, ela vale.
+- Posts automáticos (automação do blog) aparecem sem ajuste nenhum, desde que tenham imagem de destaque e categoria. Sem categoria, o cartão fica sem etiqueta.
