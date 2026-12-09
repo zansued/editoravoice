@@ -5,7 +5,7 @@ require_once __DIR__ . '/inc/catalog.php';
 require_once __DIR__ . '/inc/agent-ready.php';
 require_once __DIR__ . '/inc/submissao.php';
 
-const VOICE_VERSION = '0.4.0';
+const VOICE_VERSION = '0.5.0';
 
 add_action( 'after_setup_theme', function () {
 	add_theme_support( 'title-tag' );
@@ -21,8 +21,11 @@ add_action( 'wp_enqueue_scripts', function () {
 	wp_enqueue_style( 'voice-fonts', 'https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,300..700;1,7..72,300..600&family=Public+Sans:wght@400;500;600&display=swap', [], null );
 	wp_enqueue_style( 'voice', get_stylesheet_uri(), [ 'voice-fonts' ], VOICE_VERSION );
 	if ( is_front_page() ) {
-		// Home tipográfica (D7): só CSS, sem JavaScript. As fontes Archivo e Instrument Serif são do próprio tema.
+		// Home tipográfica (D7). As fontes Archivo e Instrument Serif são do próprio tema.
 		wp_enqueue_style( 'voice-home', get_theme_file_uri( 'assets/css/home.css' ), [ 'voice' ], VOICE_VERSION );
+		// Vida (0.5.0): capas reais, estante 3D e movimento. O JS só acrescenta animação; sem ele a página fica completa.
+		wp_enqueue_style( 'voice-vida', get_theme_file_uri( 'assets/css/vida.css' ), [ 'voice-home' ], VOICE_VERSION );
+		wp_enqueue_script( 'voice-vida', get_theme_file_uri( 'assets/js/vida.js' ), [], VOICE_VERSION, [ 'strategy' => 'defer', 'in_footer' => true ] );
 	} elseif ( is_page( 'revista' ) ) {
 		// Revista na mesma identidade (D9): reaproveita os tokens e painéis de home.css.
 		wp_enqueue_style( 'voice-home', get_theme_file_uri( 'assets/css/home.css' ), [ 'voice' ], VOICE_VERSION );
@@ -44,6 +47,10 @@ add_action( 'wp_head', function () {
 		foreach ( [ 'archivo-latin', 'instrument-serif-italic-latin' ] as $f ) {
 			echo '<link rel="preload" href="' . esc_url( get_theme_file_uri( "assets/fonts/{$f}.woff2" ) ) . '" as="font" type="font/woff2" crossorigin>' . "\n";
 		}
+	}
+	if ( is_front_page() ) {
+		// Liga o movimento antes da pintura (evita piscar). Se vida.js não carregar em 4 s, desliga e mostra tudo parado.
+		echo "<script>document.documentElement.classList.add('vt-js');setTimeout(function(){if(!window.vtVida)document.documentElement.classList.remove('vt-js')},4000);</script>\n";
 	}
 	echo '<link rel="icon" href="' . esc_url( get_theme_file_uri( 'assets/img/logo-voice.png' ) ) . '">' . "\n";
 	if ( is_front_page() ) {
