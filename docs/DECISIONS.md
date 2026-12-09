@@ -66,3 +66,15 @@ O Guilherme comparou 9 direções no Magic Patterns (projeto "Voice Editora — 
 - Como montar o formulário: `docs/formulario-submissao.md`. Arquivos ficam em "Fluent Forms Default", nunca na Media Library, que é pública.
 - Dados mínimos: só o nome e o e-mail do autor responsável são obrigatórios. Formação, instituição e ORCID são opcionais, em linha com D10, que não exige titulação.
 - Uma versão própria no tema chegou a ser escrita e foi descartada antes de entrar na main.
+
+## D12. Home com vida (0.5.0, 2026-12-09)
+- Pedido do Guilherme: a home 0.4.0 estava "sem vida, sem imagem, sem animação". As capas reais já estavam no tema (`assets/covers/`) desde o 0.1.x, mas a home B1 não as mostrava.
+- **Mantida a identidade B1** (D7: cobalto, vermelho, Archivo + Instrument Serif, painéis de borda grossa). O que entrou por cima:
+  - abertura em largura total, com três capas reais em leque que entram, flutuam e seguem o mouse;
+  - contadores (9 obras, 2.530 páginas) que sobem de 0 ao valor real ao aparecer;
+  - faixa vermelha correndo com os títulos das obras;
+  - **estante 3D**: cada obra é um livro com a capa real; a espessura da lombada sai de `pages` em `inc/catalog.php` e a cor da lombada sai de `bg`/`fg`. Ao passar o mouse o livro gira de frente. Filtro Anais / Coletâneas / Obras de autor;
+  - linha do tempo "do artigo ao livro" com um fio vermelho que se enche ao rolar e um exemplo real do catálogo em cada etapa ("Na prática");
+  - grão de papel sutil no fundo; o "&" da revista respira.
+- **Regras do movimento:** tudo em `assets/css/vida.css` e `assets/js/vida.js`, só na home. Sem JavaScript, ou com "reduzir movimento" ligado no sistema, a página aparece completa e parada. Se `vida.js` não carregar em 4 s, um script no `<head>` desliga as animações para nada ficar invisível.
+- Os exemplos da linha do tempo saem de `inc/catalog.php` (D1). Não escrever números à mão em `front-page.php`.

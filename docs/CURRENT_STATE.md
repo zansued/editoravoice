@@ -1,6 +1,9 @@
 # Editora Voice: estado atual
 
-Atualizado em 2026-12-08.
+Atualizado em 2026-12-09.
+
+## Tema 0.5.0 (branch `redesign/home-com-vida`)
+Home com capas reais, estante 3D, linha do tempo e animação (D12). Conferida no harness PHP + Chrome em 1440 e 390 px, com e sem "reduzir movimento", sem erros de JavaScript. Não testada em WordPress real. Entra no ar sozinha quando a branch for mesclada na main.
 
 ## Tema 0.4.0 (branch `claude/revista-formulario`)
 Seção Submissão pronta para o formulário do Fluent Forms Pro (D11). Pro instalado no site em 2026-12-08. Falta montar o formulário seguindo docs/formulario-submissao.md; até lá a página mostra o envio por e-mail.
