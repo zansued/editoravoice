@@ -4,8 +4,9 @@ defined( 'ABSPATH' ) || exit;
 require_once __DIR__ . '/inc/catalog.php';
 require_once __DIR__ . '/inc/agent-ready.php';
 require_once __DIR__ . '/inc/submissao.php';
+require_once __DIR__ . '/inc/blog.php';
 
-const VOICE_VERSION = '0.5.0';
+const VOICE_VERSION = '0.6.0';
 
 add_action( 'after_setup_theme', function () {
 	add_theme_support( 'title-tag' );
@@ -26,6 +27,10 @@ add_action( 'wp_enqueue_scripts', function () {
 		// Vida (0.5.0): capas reais, estante 3D e movimento. O JS só acrescenta animação; sem ele a página fica completa.
 		wp_enqueue_style( 'voice-vida', get_theme_file_uri( 'assets/css/vida.css' ), [ 'voice-home' ], VOICE_VERSION );
 		wp_enqueue_script( 'voice-vida', get_theme_file_uri( 'assets/js/vida.js' ), [], VOICE_VERSION, [ 'strategy' => 'defer', 'in_footer' => true ] );
+	} elseif ( voice_is_blog() ) {
+		// Blog na mesma identidade (D13): tokens e painéis de home.css, mais blog.css.
+		wp_enqueue_style( 'voice-home', get_theme_file_uri( 'assets/css/home.css' ), [ 'voice' ], VOICE_VERSION );
+		wp_enqueue_style( 'voice-blog', get_theme_file_uri( 'assets/css/blog.css' ), [ 'voice-home' ], VOICE_VERSION );
 	} elseif ( is_page( 'revista' ) ) {
 		// Revista na mesma identidade (D9): reaproveita os tokens e painéis de home.css.
 		wp_enqueue_style( 'voice-home', get_theme_file_uri( 'assets/css/home.css' ), [ 'voice' ], VOICE_VERSION );
@@ -62,7 +67,12 @@ add_action( 'wp_head', function () {
 
 /** Páginas já redesenhadas na identidade tipográfica (D7, D9). */
 function voice_is_typographic(): bool {
-	return is_front_page() || is_page( 'revista' );
+	return is_front_page() || is_page( 'revista' ) || voice_is_blog();
+}
+
+/** Páginas do blog: lista, categorias, tags, datas, busca e posts (D13). */
+function voice_is_blog(): bool {
+	return is_home() || is_category() || is_tag() || is_date() || is_author() || is_search() || is_singular( 'post' );
 }
 
 add_filter( 'body_class', function ( array $classes ): array {
@@ -83,7 +93,7 @@ function voice_menu_fallback(): void {
 	];
 	echo '<ul class="nav">';
 	foreach ( $items as $url => $label ) {
-		$current = ( 'Revista' === $label && is_page( 'revista' ) ) || ( 'Blog' === $label && ( is_home() || is_singular( 'post' ) ) );
+		$current = ( 'Revista' === $label && is_page( 'revista' ) ) || ( 'Blog' === $label && voice_is_blog() );
 		printf( '<li><a href="%s"%s>%s</a></li>', esc_url( $url ), $current ? ' aria-current="page"' : '', esc_html( $label ) );
 	}
 	echo '</ul>';

@@ -2,6 +2,9 @@
 
 Atualizado em 2026-12-09.
 
+## Tema 0.6.0 (branch `redesign/blog`)
+Blog e posts na identidade tipográfica (D13). Conferido no harness PHP + Chrome em 1440 e 390 px com 10 posts reais (imagens trocadas por marcadores, porque o ambiente de teste não baixa arquivos do site). O filtro que faz /blog/ virar página de posts não pôde ser testado em WordPress real.
+
 ## Tema 0.5.0 (branch `redesign/home-com-vida`)
 Home com capas reais, estante 3D, linha do tempo e animação (D12). Conferida no harness PHP + Chrome em 1440 e 390 px, com e sem "reduzir movimento", sem erros de JavaScript. Não testada em WordPress real. Entra no ar sozinha quando a branch for mesclada na main.
 
