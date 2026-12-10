@@ -9,7 +9,7 @@ require_once __DIR__ . '/inc/agent-ready.php';
 require_once __DIR__ . '/inc/submissao.php';
 require_once __DIR__ . '/inc/blog.php';
 
-const VOICE_VERSION = '1.1.1';
+const VOICE_VERSION = '1.1.2';
 
 add_action( 'after_setup_theme', function () {
 	add_theme_support( 'title-tag' );

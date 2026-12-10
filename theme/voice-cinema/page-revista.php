@@ -34,8 +34,11 @@ $calendar = [
 	[ 'Depois do prazo', 'Avaliação', 'Triagem editorial e pareceres.' ],
 	[ '2027', 'Publicação', 'Vol. 1, n. 1, com pelo menos cinco artigos.' ],
 ];
-$allowed = [ 'mark' => [ 'class' => true ] ];
-$form_id = voice_sub_form_id();
+$allowed       = [ 'mark' => [ 'class' => true ] ];
+$form_id       = voice_sub_form_id();
+$template_docx = get_theme_file_uri( 'assets/docs/Revista-Voice-Science-Template-Submissao.docx' );
+$modelo_pdf    = get_theme_file_uri( 'assets/docs/Revista-Voice-Science-Modelo-Oficial-Diagramacao.pdf' );
+$has_dflip     = shortcode_exists( 'dflip' );
 ?>
 <main id="conteudo">
   <header class="vc-rev-hero">
@@ -109,6 +112,19 @@ $form_id = voice_sub_form_id();
         <section id="normas" class="vc-rev-sec" aria-labelledby="h-normas">
           <header class="vc-rev-sec-head"><span class="vc-rev-sec-n" aria-hidden="true">04</span><h2 id="h-normas">Normas para autores</h2></header>
           <p>Leia atentamente antes de enviar seu manuscrito.</p>
+
+          <div class="vc-rev-template">
+            <div>
+              <span class="vc-eyebrow">Modelo oficial · Vol. 1, n. 1</span>
+              <h3>Escreva direto no modelo da revista</h3>
+              <p>Arquivo Word (<code>.docx</code>) pronto para avaliação duplo-cega, com estilos configurados, normas ABNT (NBR 6022, 10520:2023 e 6023) e licença CC BY 4.0.</p>
+            </div>
+            <div class="vc-rev-template-actions">
+              <a class="vc-btn-gold" href="<?php echo esc_url( $template_docx ); ?>" download="Revista-Voice-Science-Template-Submissao.docx">Baixar modelo (.docx) <span aria-hidden="true">&darr;</span></a>
+              <a class="vc-btn-ghost" href="<?php echo esc_url( $modelo_pdf ); ?>" target="_blank" rel="noopener"<?php echo $has_dflip ? ' data-dflip-open="df_vcrevmodelo"' : ''; ?>>Ver exemplo diagramado <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </div>
+
           <ol class="vc-rev-rules">
             <?php foreach ( $rules as $n => $rule ) : ?>
               <li>
@@ -141,6 +157,11 @@ $form_id = voice_sub_form_id();
           <header class="vc-rev-sec-head"><span class="vc-rev-sec-n" aria-hidden="true">07</span><h2 id="h-submissao">Submissão</h2></header>
           <p>A revista recebe artigos em fluxo contínuo. A chamada do <strong>Vol. 1, n. 1</strong> fica aberta até <strong>8 de março de 2027</strong>.</p>
 
+          <div class="vc-rev-sub-tip">
+            <span><strong>Modelo obrigatório em Word (.docx):</strong> estruturado para avaliação duplo-cega, sem identificação de autoria no arquivo.</span>
+            <a href="<?php echo esc_url( $template_docx ); ?>" download="Revista-Voice-Science-Template-Submissao.docx">Baixar modelo (.docx) &darr;</a>
+          </div>
+
           <div class="vc-rev-send">
             <div class="vc-rev-form-box">
               <?php if ( $form_id ) : ?>
@@ -172,4 +193,9 @@ $form_id = voice_sub_form_id();
     </div>
   </div>
 </main>
+<?php if ( $has_dflip ) : ?>
+<div class="vc-dflip-pool" aria-hidden="true">
+  <?php voice_render_dflip_trigger( 'vcrevmodelo', $modelo_pdf, 'Revista Voice & Science — Modelo Oficial de Diagramação', 'modelo-revista-voice-science' ); ?>
+</div>
+<?php endif; ?>
 <?php get_footer();
