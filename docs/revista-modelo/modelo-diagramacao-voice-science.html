@@ -1,0 +1,1202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Revista Voice &amp; Science — Modelo Oficial de Diagramação (Vol. 1, n. 1, 2027)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --petrol-deep: #083939;
+      --petrol-mid: #0F4C5C;
+      --petrol-soft: #EBF2F2;
+      --gold: #B8924A;
+      --gold-light: #DFC99B;
+      --paper: #FFFFFF;
+      --paper-tint: #F7F8F6;
+      --ink: #1B2326;
+      --ink-muted: #516066;
+      --ink-subtle: #6E7D83;
+      --rule: #D6DFDF;
+      --rule-strong: #9CB2B4;
+      --orcid: #A6CE39;
+
+      --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+      --font-display: "Instrument Serif", "Source Serif 4", Georgia, serif;
+      --font-sans: "Plus Jakarta Sans", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      background: #E5E9EA;
+      color: var(--ink);
+      font-family: var(--font-serif);
+      font-feature-settings: "lnum" 1, "kern" 1, "liga" 1;
+      font-variant-numeric: lining-nums;
+      line-height: 1.52;
+      padding: 28px 0 48px;
+    }
+
+    /* =========================================================================
+       PÁGINA A4 (210mm x 297mm) — Estrutura exata para impressão e PDF editorial
+       ========================================================================= */
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    .sheet {
+      width: 210mm;
+      height: 297mm;
+      margin: 0 auto 24px;
+      background: var(--paper);
+      box-shadow: 0 14px 40px rgba(8, 57, 57, 0.14);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      padding: 15mm 22mm 14mm;
+      overflow: hidden;
+      page-break-after: always;
+      break-after: page;
+    }
+
+    .sheet:last-child {
+      page-break-after: auto;
+      break-after: auto;
+      margin-bottom: 0;
+    }
+
+    @media print {
+      body {
+        background: none;
+        padding: 0;
+      }
+      .sheet {
+        margin: 0;
+        box-shadow: none;
+        width: 210mm;
+        height: 297mm;
+      }
+    }
+
+    /* =========================================================================
+       FAIXA SUPERIOR DA PÁGINA 1 (Sem sobreposições ou cortes)
+       ========================================================================= */
+    .top-strip {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 2.8mm;
+      border-bottom: 0.7mm solid var(--petrol-deep);
+      position: relative;
+      margin-bottom: 5mm;
+    }
+
+    .top-strip::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -1.4mm;
+      height: 0.35mm;
+      background: var(--gold);
+    }
+
+    .top-strip-left {
+      font-family: var(--font-sans);
+      font-size: 7.4pt;
+      font-weight: 700;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--petrol-deep);
+    }
+
+    .top-strip-left span {
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      text-transform: none;
+      color: var(--ink-muted);
+      margin-left: 4px;
+    }
+
+    .top-strip-right {
+      font-family: var(--font-sans);
+      font-size: 7.4pt;
+      font-weight: 600;
+      color: var(--petrol-mid);
+      letter-spacing: 0.03em;
+    }
+
+    .top-strip-right .sep {
+      color: var(--gold);
+      margin: 0 5px;
+    }
+
+    /* =========================================================================
+       CABEÇALHO EDITORIAL PÁGINA 1 (Emblema Petróleo + Metadados/Autoria)
+       ========================================================================= */
+    .masthead-grid {
+      display: grid;
+      grid-template-columns: 54mm 1fr;
+      gap: 5.5mm;
+      margin-bottom: 4.2mm;
+      align-items: stretch;
+    }
+
+    .brand-card {
+      background: linear-gradient(155deg, var(--petrol-deep) 0%, var(--petrol-mid) 100%);
+      color: #FFFFFF;
+      padding: 4.8mm 5mm 4.5mm;
+      border-top: 1.1mm solid var(--gold);
+      border-radius: 1.2mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    .brand-emblem {
+      display: flex;
+      align-items: center;
+      gap: 2.5mm;
+      margin-bottom: 2.2mm;
+    }
+
+    .brand-eyebrow {
+      font-family: var(--font-sans);
+      font-size: 6.2pt;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+    }
+
+    .brand-title {
+      font-family: var(--font-display);
+      font-size: 21pt;
+      line-height: 0.96;
+      letter-spacing: 0.01em;
+      color: #FFFFFF;
+      margin-bottom: 1.4mm;
+    }
+
+    .brand-title em {
+      font-style: italic;
+      color: var(--gold-light);
+    }
+
+    .brand-sub {
+      font-family: var(--font-sans);
+      font-size: 6.8pt;
+      font-weight: 400;
+      line-height: 1.3;
+      color: rgba(255, 255, 255, 0.84);
+      padding-bottom: 3mm;
+      border-bottom: 0.2mm solid rgba(223, 201, 155, 0.3);
+      margin-bottom: 2.5mm;
+    }
+
+    .brand-meta {
+      font-family: var(--font-sans);
+      font-size: 6.4pt;
+      line-height: 1.45;
+      color: rgba(255, 255, 255, 0.82);
+    }
+
+    .brand-meta strong {
+      color: #FFFFFF;
+      font-weight: 600;
+    }
+
+    .meta-panel {
+      background: var(--paper-tint);
+      border: 0.25mm solid var(--rule);
+      border-left: 0.8mm solid var(--petrol-mid);
+      border-radius: 1.2mm;
+      padding: 4mm 5mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .meta-tag-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 3mm;
+      margin-bottom: 2.2mm;
+      padding-bottom: 1.8mm;
+      border-bottom: 0.2mm solid var(--rule);
+    }
+
+    .section-pill {
+      font-family: var(--font-sans);
+      font-size: 6.3pt;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--petrol-deep);
+      background: var(--petrol-soft);
+      padding: 0.9mm 2.4mm;
+      border-radius: 0.8mm;
+      white-space: nowrap;
+    }
+
+    .dates-inline {
+      font-family: var(--font-sans);
+      font-size: 6.3pt;
+      color: var(--ink-muted);
+      text-align: right;
+      line-height: 1.35;
+    }
+
+    .dates-inline strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .authors-block {
+      display: flex;
+      flex-direction: column;
+      gap: 2.4mm;
+    }
+
+    .author-entry {
+      font-family: var(--font-sans);
+      font-size: 7.4pt;
+      line-height: 1.38;
+      color: var(--ink);
+    }
+
+    .author-header {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 4px 8px;
+    }
+
+    .author-name {
+      font-weight: 700;
+      font-size: 8.2pt;
+      color: var(--petrol-deep);
+    }
+
+    .author-email {
+      font-size: 7pt;
+      color: var(--petrol-mid);
+      text-decoration: none;
+    }
+
+    .orcid-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      font-size: 6.8pt;
+      color: var(--ink-muted);
+      text-decoration: none;
+    }
+
+    .author-bio {
+      font-size: 6.8pt;
+      color: var(--ink-muted);
+      margin-top: 0.6mm;
+    }
+
+    .editorial-note-strip {
+      margin-top: 2mm;
+      padding-top: 1.8mm;
+      border-top: 0.2mm dashed var(--rule-strong);
+      font-family: var(--font-sans);
+      font-size: 6.3pt;
+      color: var(--ink-subtle);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 3mm;
+    }
+
+    .editorial-note-strip .nowrap {
+      white-space: nowrap;
+      font-weight: 600;
+      color: var(--petrol-deep);
+    }
+
+    /* =========================================================================
+       TÍTULO E SUBTÍTULO (PT / EN)
+       ========================================================================= */
+    .title-block {
+      margin-bottom: 4mm;
+      padding-bottom: 3.4mm;
+      border-bottom: 0.3mm solid var(--rule);
+    }
+
+    .article-title-pt {
+      font-family: var(--font-serif);
+      font-size: 16.5pt;
+      font-weight: 700;
+      line-height: 1.2;
+      color: var(--petrol-deep);
+      letter-spacing: -0.01em;
+      margin-bottom: 1.8mm;
+    }
+
+    .article-title-en {
+      font-family: var(--font-serif);
+      font-size: 10.6pt;
+      font-weight: 400;
+      font-style: italic;
+      line-height: 1.3;
+      color: var(--ink-muted);
+    }
+
+    /* =========================================================================
+       RESUMO & ABSTRACT LADO A LADO
+       ========================================================================= */
+    .abstracts-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6.5mm;
+      background: var(--paper-tint);
+      border: 0.25mm solid var(--rule);
+      border-top: 0.7mm solid var(--petrol-mid);
+      border-radius: 1.2mm;
+      padding: 4mm 5mm;
+      margin-bottom: 4mm;
+      position: relative;
+    }
+
+    .abstracts-grid::before {
+      content: "";
+      position: absolute;
+      top: 4mm;
+      bottom: 4mm;
+      left: 50%;
+      width: 0.25mm;
+      background: var(--rule);
+    }
+
+    .abstract-col h2 {
+      font-family: var(--font-sans);
+      font-size: 7.4pt;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--petrol-deep);
+      margin-bottom: 1.6mm;
+    }
+
+    .abstract-col p {
+      font-family: var(--font-serif);
+      font-size: 8.5pt;
+      line-height: 1.42;
+      text-align: justify;
+      hyphens: auto;
+      color: var(--ink);
+      margin-bottom: 2.2mm;
+    }
+
+    .keywords {
+      font-family: var(--font-sans);
+      font-size: 7.2pt;
+      line-height: 1.42;
+      color: var(--ink-muted);
+      padding-top: 2mm;
+      border-top: 0.2mm solid var(--rule);
+    }
+
+    .keywords strong {
+      color: var(--petrol-deep);
+      font-weight: 700;
+    }
+
+    /* =========================================================================
+       BOX "COMO CITAR" & DESTAQUE INICIAL NA PÁGINA 1
+       ========================================================================= */
+    .cite-box {
+      background: #FFFFFF;
+      border: 0.25mm solid var(--rule);
+      border-left: 0.8mm solid var(--gold);
+      border-radius: 1mm;
+      padding: 2.6mm 4mm;
+      margin-bottom: 4.2mm;
+    }
+
+    .cite-label {
+      font-family: var(--font-sans);
+      font-size: 6.6pt;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1mm;
+    }
+
+    .cite-text {
+      font-family: var(--font-sans);
+      font-size: 7.2pt;
+      line-height: 1.45;
+      color: var(--ink-muted);
+    }
+
+    .cite-text strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* =========================================================================
+       CABEÇALHO CORRENTE (PÁGINAS 2+)
+       ========================================================================= */
+    .running-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding-bottom: 2.4mm;
+      margin-bottom: 6mm;
+      border-bottom: 0.35mm solid var(--rule-strong);
+      font-family: var(--font-sans);
+      font-size: 7.2pt;
+      color: var(--ink-muted);
+    }
+
+    .running-header .journal-run {
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--petrol-deep);
+    }
+
+    .running-header .journal-run span {
+      font-weight: 500;
+      text-transform: none;
+      letter-spacing: 0.02em;
+      color: var(--ink-muted);
+    }
+
+    .running-header .article-run {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 7.8pt;
+      color: var(--ink-muted);
+      max-width: 92mm;
+      text-align: right;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* =========================================================================
+       CORPO DO ARTIGO (1 COLUNA NOBRE — LEITURA LONGA CONFORTÁVEL)
+       ========================================================================= */
+    .content-area {
+      flex: 1 1 auto;
+    }
+
+    .sec-h1 {
+      font-family: var(--font-sans);
+      font-size: 11.4pt;
+      font-weight: 700;
+      color: var(--petrol-deep);
+      letter-spacing: 0.01em;
+      margin-top: 5.5mm;
+      margin-bottom: 2.6mm;
+      padding-bottom: 1.4mm;
+      border-bottom: 0.35mm solid var(--rule);
+      display: flex;
+      align-items: baseline;
+      gap: 2.4mm;
+    }
+
+    .sec-h1:first-child {
+      margin-top: 0;
+    }
+
+    .sec-num {
+      color: var(--gold);
+      font-weight: 800;
+    }
+
+    .sec-h1.no-num {
+      gap: 0;
+    }
+
+    .sec-h2 {
+      font-family: var(--font-sans);
+      font-size: 9.8pt;
+      font-weight: 700;
+      color: var(--petrol-mid);
+      margin-top: 3.8mm;
+      margin-bottom: 1.8mm;
+    }
+
+    .sec-h3 {
+      font-family: var(--font-sans);
+      font-size: 9pt;
+      font-weight: 600;
+      font-style: italic;
+      color: var(--ink);
+      margin-top: 3mm;
+      margin-bottom: 1.4mm;
+    }
+
+    .body-p {
+      font-family: var(--font-serif);
+      font-size: 9.9pt;
+      line-height: 1.5;
+      text-align: justify;
+      hyphens: auto;
+      color: var(--ink);
+      margin-bottom: 2.2mm;
+      text-indent: 9mm;
+    }
+
+    .body-p.no-indent {
+      text-indent: 0;
+    }
+
+    .body-p strong {
+      font-weight: 600;
+      color: var(--petrol-deep);
+    }
+
+    .body-p code {
+      font-family: "Consolas", "Courier New", monospace;
+      font-size: 8.6pt;
+      background: var(--petrol-soft);
+      color: var(--petrol-deep);
+      padding: 0.3mm 1.2mm;
+      border-radius: 0.6mm;
+    }
+
+    .fn-ref {
+      font-family: var(--font-sans);
+      font-size: 6.5pt;
+      font-weight: 700;
+      color: var(--petrol-mid);
+      vertical-align: super;
+      line-height: 0;
+      margin-left: 0.5px;
+    }
+
+    /* Citação direta longa (ABNT NBR 10520:2023) */
+    .long-quote {
+      margin: 3.6mm 0 3.8mm 26mm;
+      padding: 2.6mm 4mm 2.6mm 4.2mm;
+      border-left: 0.7mm solid var(--petrol-mid);
+      background: var(--paper-tint);
+      font-family: var(--font-serif);
+      font-size: 9pt;
+      line-height: 1.38;
+      text-align: justify;
+      hyphens: auto;
+      color: var(--ink);
+    }
+
+    /* Quadro de destaque editorial (callout) */
+    .callout {
+      margin: 3.6mm 0 4.2mm;
+      padding: 3.2mm 4.5mm;
+      background: var(--petrol-soft);
+      border-left: 0.9mm solid var(--petrol-deep);
+      border-radius: 0 1mm 1mm 0;
+    }
+
+    .callout-title {
+      font-family: var(--font-sans);
+      font-size: 7.4pt;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--petrol-deep);
+      margin-bottom: 1.2mm;
+    }
+
+    .callout p {
+      font-family: var(--font-sans);
+      font-size: 8.1pt;
+      line-height: 1.46;
+      color: var(--ink);
+    }
+
+    /* Tabela acadêmica padrão IBGE / ABNT (somente fios horizontais) */
+    .table-wrap {
+      margin: 4mm 0 4.4mm;
+    }
+
+    .table-caption {
+      font-family: var(--font-sans);
+      font-size: 8.2pt;
+      line-height: 1.38;
+      color: var(--ink);
+      margin-bottom: 1.8mm;
+    }
+
+    .table-caption strong {
+      color: var(--petrol-deep);
+    }
+
+    table.academic-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: var(--font-sans);
+      font-size: 7.8pt;
+      line-height: 1.38;
+      border-top: 0.6mm solid var(--petrol-deep);
+      border-bottom: 0.6mm solid var(--petrol-deep);
+    }
+
+    table.academic-table thead th {
+      text-align: left;
+      font-weight: 700;
+      color: var(--petrol-deep);
+      background: var(--petrol-soft);
+      padding: 1.9mm 2.6mm;
+      border-bottom: 0.35mm solid var(--petrol-mid);
+    }
+
+    table.academic-table tbody td {
+      padding: 1.75mm 2.6mm;
+      border-bottom: 0.2mm solid var(--rule);
+      vertical-align: top;
+      color: var(--ink);
+    }
+
+    table.academic-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    table.academic-table tbody td:first-child {
+      font-weight: 600;
+      color: var(--petrol-deep);
+      width: 32%;
+    }
+
+    .table-source {
+      font-family: var(--font-sans);
+      font-size: 7pt;
+      color: var(--ink-muted);
+      margin-top: 1.4mm;
+    }
+
+    /* Lista limpa */
+    .clean-list {
+      margin: 2mm 0 3.4mm 6mm;
+      padding-left: 3mm;
+    }
+
+    .clean-list li {
+      font-family: var(--font-serif);
+      font-size: 9.8pt;
+      line-height: 1.48;
+      margin-bottom: 1.5mm;
+      text-align: justify;
+    }
+
+    .clean-list li::marker {
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    /* Notas de rodapé no final da área de texto da página */
+    .footnotes-area {
+      margin-top: auto;
+      padding-top: 2.4mm;
+      border-top: 0.3mm solid var(--rule-strong);
+      width: 100%;
+      margin-bottom: 2.5mm;
+    }
+
+    .footnote-item {
+      font-family: var(--font-sans);
+      font-size: 7.2pt;
+      line-height: 1.42;
+      color: var(--ink-muted);
+      padding-left: 4mm;
+      text-indent: -4mm;
+    }
+
+    .footnote-item strong {
+      color: var(--petrol-deep);
+      margin-right: 1.2mm;
+    }
+
+    /* Referências (ABNT NBR 6023: alinhadas à esquerda, espaço simples, separadas entre si) */
+    .references-list {
+      list-style: none;
+      margin-top: 2mm;
+    }
+
+    .references-list li {
+      font-family: var(--font-serif);
+      font-size: 8.9pt;
+      line-height: 1.38;
+      text-align: left;
+      color: var(--ink);
+      margin-bottom: 2.2mm;
+      overflow-wrap: break-word;
+    }
+
+    .references-list li strong {
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    /* Bloco de declarações finais (ética, conflito de interesses e licença) */
+    .declarations-grid {
+      margin-top: 3.6mm;
+      padding: 3.4mm 4.4mm;
+      background: var(--paper-tint);
+      border: 0.25mm solid var(--rule);
+      border-top: 0.6mm solid var(--gold);
+      border-radius: 1mm;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.6mm 5.5mm;
+      font-family: var(--font-sans);
+      font-size: 7pt;
+      line-height: 1.4;
+      color: var(--ink-muted);
+    }
+
+    .decl-item h3 {
+      font-size: 7pt;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--petrol-deep);
+      margin-bottom: 0.8mm;
+    }
+
+    .decl-item.full {
+      grid-column: 1 / -1;
+      padding-top: 2.2mm;
+      border-top: 0.2mm solid var(--rule);
+    }
+
+    /* =========================================================================
+       RODAPÉ EDITORIAL (Todas as páginas — CC BY 4.0 + URL + Paginação)
+       ========================================================================= */
+    .page-footer {
+      margin-top: auto;
+      padding-top: 2.8mm;
+      border-top: 0.35mm solid var(--rule-strong);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--font-sans);
+      font-size: 7pt;
+      color: var(--ink-muted);
+    }
+
+    .footer-license {
+      display: inline-flex;
+      align-items: center;
+      gap: 2.2mm;
+    }
+
+    .cc-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 1.2mm;
+      background: var(--petrol-deep);
+      color: #FFFFFF;
+      padding: 0.8mm 2mm;
+      border-radius: 0.8mm;
+      font-size: 6.4pt;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+    }
+
+    .footer-center {
+      color: var(--ink-subtle);
+      font-size: 6.9pt;
+    }
+
+    .footer-page {
+      font-weight: 700;
+      font-size: 7.8pt;
+      color: var(--petrol-deep);
+      min-width: 14mm;
+      text-align: right;
+    }
+
+    .footer-page span {
+      font-weight: 400;
+      color: var(--ink-subtle);
+      font-size: 6.8pt;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- =========================================================================
+       PÁGINA 1 — ABERTURA EDITORIAL, AUTORIA, TÍTULO, RESUMO/ABSTRACT E INÍCIO
+       ========================================================================= -->
+  <section class="sheet">
+    <header class="top-strip">
+      <div class="top-strip-left">
+        Revista Voice &amp; Science <span>· Ciência, Tecnologia e Sociedade</span>
+      </div>
+      <div class="top-strip-right">
+        Vol. 1, n. 1 (2027)<span class="sep">·</span>Acesso Aberto<span class="sep">·</span>Artigo Científico
+      </div>
+    </header>
+
+    <div class="masthead-grid">
+      <aside class="brand-card">
+        <div>
+          <div class="brand-emblem">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M4 5.5C4 4.67 4.67 4 5.5 4H11C12.1 4 13 4.9 13 6V19.5C13 18.67 12.1 18 11 18H5.5C4.67 18 4 17.33 4 16.5V5.5Z" stroke="#DFC99B" stroke-width="1.5"/>
+              <path d="M20 5.5C20 4.67 19.33 4 18.5 4H13C11.9 4 11 4.9 11 6V19.5C11 18.67 11.9 18 13 18H18.5C19.33 18 20 17.33 20 16.5V5.5Z" stroke="#FFFFFF" stroke-width="1.5"/>
+              <circle cx="12" cy="21" r="1.1" fill="#DFC99B"/>
+            </svg>
+            <span class="brand-eyebrow">Voice Editora</span>
+          </div>
+          <div class="brand-title">Voice <em>&amp;</em> Science</div>
+          <div class="brand-sub">Periódico Científico de Acesso Aberto · Publicação Anual On-line</div>
+        </div>
+        <div class="brand-meta">
+          <strong>Áreas:</strong> Direito, Tecnologia e Humanidades<br />
+          <strong>ISSN:</strong> em processo de atribuição (IBICT)<br />
+          <strong>Site:</strong> editoravoice.com.br/revista/
+        </div>
+      </aside>
+
+      <div class="meta-panel">
+        <div class="meta-tag-row">
+          <span class="section-pill">Modelo Oficial</span>
+          <span class="dates-inline">
+            <strong>Recebido:</strong> dd/mm/aaaa · <strong>Aprovado:</strong> dd/mm/aaaa · <strong>Publicado:</strong> dd/mm/aaaa
+          </span>
+        </div>
+
+        <div class="authors-block">
+          <div class="author-entry">
+            <div class="author-header">
+              <span class="author-name">Nome Completo do(a) Primeiro(a) Autor(a)</span>
+              <a class="author-email" href="mailto:contato@editoravoice.com.br">autor1@dominio.com.br</a>
+              <span class="orcid-link">
+                <svg width="11" height="11" viewBox="0 0 256 256" aria-hidden="true">
+                  <circle cx="128" cy="128" r="128" fill="#A6CE39"/>
+                  <path d="M86.3 186.2H70.9V79.1h15.4v107.1zM108.9 79.1h41.6c39.6 0 57 28.3 57 53.6 0 27.5-21.5 53.6-56.8 53.6h-41.8V79.1zm15.4 93.3h24.5c34.9 0 42.9-26.5 42.9-39.7C191.7 111.2 178 93 148 93h-23.7v79.4zM88.7 56.8c0 5.5-4.5 10.1-10.1 10.1s-10.1-4.6-10.1-10.1c0-5.6 4.5-10.1 10.1-10.1s10.1 4.6 10.1 10.1z" fill="#FFFFFF"/>
+                </svg>
+                orcid.org/0000-0000-0000-0000
+              </span>
+            </div>
+            <div class="author-bio">Breve nota biográfica (opcional): formação, atuação profissional ou vínculo institucional, cidade e país.</div>
+          </div>
+
+          <div class="author-entry">
+            <div class="author-header">
+              <span class="author-name">Nome Completo do(a) Coautor(a) (até 3 autores)</span>
+              <a class="author-email" href="mailto:contato@editoravoice.com.br">autor2@dominio.com.br</a>
+              <span class="orcid-link">
+                <svg width="11" height="11" viewBox="0 0 256 256" aria-hidden="true">
+                  <circle cx="128" cy="128" r="128" fill="#A6CE39"/>
+                  <path d="M86.3 186.2H70.9V79.1h15.4v107.1zM108.9 79.1h41.6c39.6 0 57 28.3 57 53.6 0 27.5-21.5 53.6-56.8 53.6h-41.8V79.1zm15.4 93.3h24.5c34.9 0 42.9-26.5 42.9-39.7C191.7 111.2 178 93 148 93h-23.7v79.4zM88.7 56.8c0 5.5-4.5 10.1-10.1 10.1s-10.1-4.6-10.1-10.1c0-5.6 4.5-10.1 10.1-10.1s10.1 4.6 10.1 10.1z" fill="#FFFFFF"/>
+                </svg>
+                orcid.org/0000-0000-0000-0000
+              </span>
+            </div>
+            <div class="author-bio">Nota editorial: os dados de autoria são inseridos pela editoria somente após a aprovação duplo-cega.</div>
+          </div>
+        </div>
+
+        <div class="editorial-note-strip">
+          <span>Triagem editorial + revisão duplo-cega por 2 pareceristas</span>
+          <span class="nowrap">Licença CC BY 4.0</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="title-block">
+      <h1 class="article-title-pt">
+        Diretrizes Editoriais e Modelo Oficial de Publicação da Revista Voice &amp; Science: Estrutura, Padrão Tipográfico e Normas ABNT
+      </h1>
+      <p class="article-title-en">
+        Editorial Guidelines and Official Publication Template of Revista Voice &amp; Science: Structure, Typographic Standards, and ABNT Norms
+      </p>
+    </div>
+
+    <section class="abstracts-grid" aria-label="Resumo e Abstract">
+      <div class="abstract-col">
+        <h2>Resumo</h2>
+        <p>
+          Este documento apresenta o modelo oficial de diagramação e as diretrizes editoriais da <em>Revista Voice &amp; Science</em>, periódico científico de acesso aberto publicado pela Voice Editora a partir do Volume 1, número 1 (2027). Demonstra-se a arquitetura em coluna única, o sistema tipográfico de duas famílias e os metadados de publicação individual em PDF, detalhando a submissão duplo-cega, as normas ABNT NBR 6022, NBR 10520:2023 e NBR 6023, a avaliação híbrida com pareceristas humanos e a licença Creative Commons CC BY 4.0.
+        </p>
+        <div class="keywords">
+          <strong>Palavras-chave:</strong> Periódico científico. Acesso aberto. Normas ABNT. Revisão por pares. Voice &amp; Science.
+        </div>
+      </div>
+
+      <div class="abstract-col">
+        <h2>Abstract</h2>
+        <p>
+          This document presents the official layout template and editorial guidelines of <em>Revista Voice &amp; Science</em>, an open-access scientific journal published by Voice Editora starting with Volume 1, Issue 1 (2027). It illustrates the single-column architecture, the two-family typographic system, and individual PDF metadata, detailing double-blind submission rules, ABNT NBR 6022, NBR 10520:2023, and NBR 6023 standards, the hybrid review workflow with human reviewers, and the Creative Commons CC BY 4.0 license.
+        </p>
+        <div class="keywords">
+          <strong>Keywords:</strong> Scientific journal. Open access. ABNT standards. Peer review. Voice &amp; Science.
+        </div>
+      </div>
+    </section>
+
+    <div class="cite-box">
+      <div class="cite-label">Como citar este artigo (ABNT NBR 6023)</div>
+      <div class="cite-text">
+        SOBRENOME, Nome do Autor. Diretrizes editoriais e modelo oficial de publicação da Revista Voice &amp; Science: estrutura, padrão tipográfico e normas ABNT. <strong>Revista Voice &amp; Science</strong>, v. 1, n. 1, p. 1–4, 2027. Disponível em: https://editoravoice.com.br/revista/. Acesso em: dd mmm. aaaa.
+      </div>
+    </div>
+
+    <main class="content-area">
+      <h2 class="sec-h1"><span class="sec-num">1.</span> Introdução</h2>
+      <p class="body-p no-indent">
+        A <strong>Revista Voice &amp; Science: Ciência, Tecnologia e Sociedade</strong> é o periódico científico de acesso aberto editado pela Voice Editora, dedicado a pesquisas inéditas nas áreas de Direito, tecnologia e humanidades. Este arquivo demonstra como cada manuscrito aprovado é diagramado pela equipe editorial para publicação individual em PDF; para o envio inicial, utiliza-se o <em>Template Oficial de Submissão (.docx)</em> sem identificação de autoria<span class="fn-ref">1</span>.
+      </p>
+    </main>
+
+    <div class="footnotes-area">
+      <p class="footnote-item"><strong>1</strong>Os dados dos autores (nome, e-mail, formação, instituição e ORCID) são informados exclusivamente no formulário de submissão em editoravoice.com.br/revista/#submissao e inseridos pela editoria apenas após a aprovação duplo-cega.</p>
+    </div>
+
+    <footer class="page-footer">
+      <div class="footer-license">
+        <span class="cc-badge">CC BY 4.0</span>
+        <span>Atribuição 4.0 Internacional</span>
+      </div>
+      <div class="footer-center">Voice Editora · https://editoravoice.com.br/revista/</div>
+      <div class="footer-page">1 <span>/ 4</span></div>
+    </footer>
+  </section>
+
+  <!-- =========================================================================
+       PÁGINA 2 — ESCOPO, EXTENSÃO, TABELA DE NORMAS E AVALIAÇÃO HÍBRIDA
+       ========================================================================= -->
+  <section class="sheet">
+    <header class="running-header">
+      <div class="journal-run">Revista Voice &amp; Science <span>· Vol. 1, n. 1 (2027)</span></div>
+      <div class="article-run">Diretrizes Editoriais e Modelo Oficial de Publicação</div>
+    </header>
+
+    <main class="content-area">
+      <h2 class="sec-h1"><span class="sec-num">2.</span> Normas de Submissão e Estrutura do Artigo</h2>
+      <p class="body-p no-indent">
+        Todos os manuscritos submetidos à <em>Revista Voice &amp; Science</em> devem ser originais, inéditos e não estar sob avaliação simultânea em outro periódico. A organização textual segue a <strong>ABNT NBR 6022</strong> (Informação e documentação — Artigo em publicação periódica técnica e/ou científica — Apresentação), dispensando sumário interno e privilegiando a continuidade limpa entre elementos pré-textuais, textuais e pós-textuais (ABNT, 2018).
+      </p>
+
+      <div class="table-wrap">
+        <div class="table-caption"><strong>Quadro 1</strong> — Síntese das diretrizes oficiais da Revista Voice &amp; Science (Vol. 1, n. 1, 2027)</div>
+        <table class="academic-table">
+          <thead>
+            <tr>
+              <th>Parâmetro editorial</th>
+              <th>Regra oficial vigente</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Formato de submissão</td>
+              <td>Arquivo <code>.docx</code>, redigido no template oficial e <strong>sem identificação de autoria</strong> no texto ou nas propriedades do arquivo.</td>
+            </tr>
+            <tr>
+              <td>Extensão do manuscrito</td>
+              <td>De <strong>12 a 25 páginas</strong> (formato A4), computando elementos pré-textuais, notas, tabelas, figuras e referências.</td>
+            </tr>
+            <tr>
+              <td>Autoria e titulação</td>
+              <td>Até <strong>3 autores</strong> por artigo. <strong>Não há exigência de titulação</strong>: estudantes, profissionais e pesquisadores independentes podem publicar.</td>
+            </tr>
+            <tr>
+              <td>Metadados obrigatórios</td>
+              <td>Título em português e inglês; Resumo e Abstract de até <strong>250 palavras</strong> cada; de <strong>3 a 5 palavras-chave</strong> e keywords.</td>
+            </tr>
+            <tr>
+              <td>Normalização técnica</td>
+              <td>ABNT NBR 6022 (estrutura do artigo), ABNT NBR 10520:2023 (citações) e ABNT NBR 6023 (referências).</td>
+            </tr>
+            <tr>
+              <td>Processo de avaliação</td>
+              <td>Híbrido: triagem editorial assistida por IA (sem uso dos originais em treinamento) seguida de revisão duplo-cega por <strong>2 pareceristas humanos</strong>.</td>
+            </tr>
+            <tr>
+              <td>Licença e taxas</td>
+              <td>Acesso aberto gratuito (sem taxa de submissão ou publicação). Licença <strong>Creative Commons Atribuição 4.0 (CC BY 4.0)</strong>.</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="table-source">Fonte: Diretrizes Editoriais da Voice Editora (2026). Disponível em: https://editoravoice.com.br/revista/#normas.</div>
+      </div>
+
+      <h3 class="sec-h2">2.1. Arquitetura tipográfica e leitura em coluna única</h3>
+      <p class="body-p no-indent">
+        A diagramação oficial adota <strong>coluna única</strong> em página A4, com margens generosas e medida de linha entre 65 e 78 caracteres. Essa escolha elimina os grandes espaços vazios internos (“rios”) típicos de colunas estreitas em textos jurídicos e acadêmicos, preserva a integridade de citações longas, tabelas e links de jurisprudência, e assegura leitura confortável tanto em monitores e tablets quanto na impressão em papel.
+      </p>
+      <p class="body-p">
+        O sistema tipográfico combina apenas duas famílias complementares: <em>Source Serif 4</em> para o corpo do texto e os títulos principais — com algarismos alinhados para citações legais e datas — e <em>Plus Jakarta Sans</em> para subtítulos estruturais, cabeçalhos correntes, quadros e metadados. A hierarquia visual é orientada pelo azul-petróleo institucional da Voice Editora, acompanhado por filetes dourados sutis.
+      </p>
+
+      <div class="callout">
+        <div class="callout-title">Compromisso Editorial com a Integridade e a Revisão Humana</div>
+        <p>
+          Na triagem inicial, uma ferramenta de inteligência artificial auxilia o editor a verificar aderência às normas, coerência formal e indícios de plágio, configurada para <strong>não utilizar os manuscritos em treinamento</strong>. A decisão editorial é sempre humana, e nenhum artigo é aceito ou recusado exclusivamente por sistemas automatizados.
+        </p>
+      </div>
+    </main>
+
+    <footer class="page-footer">
+      <div class="footer-license">
+        <span class="cc-badge">CC BY 4.0</span>
+        <span>Atribuição 4.0 Internacional</span>
+      </div>
+      <div class="footer-center">Voice Editora · https://editoravoice.com.br/revista/</div>
+      <div class="footer-page">2 <span>/ 4</span></div>
+    </footer>
+  </section>
+
+  <!-- =========================================================================
+       PÁGINA 3 — HIERARQUIA, CITAÇÕES ABNT 10520:2023 E ELEMENTOS ILUSTRATIVOS
+       ========================================================================= -->
+  <section class="sheet">
+    <header class="running-header">
+      <div class="journal-run">Revista Voice &amp; Science <span>· Vol. 1, n. 1 (2027)</span></div>
+      <div class="article-run">Diretrizes Editoriais e Modelo Oficial de Publicação</div>
+    </header>
+
+    <main class="content-area">
+      <h3 class="sec-h2" style="margin-top: 0;">2.2. Hierarquia de seções</h3>
+      <p class="body-p no-indent">
+        As seções do artigo utilizam numeração progressiva arábica (ABNT NBR 6024), limitando-se preferencialmente a três níveis para preservar a clareza expositiva:
+      </p>
+      <ul class="clean-list">
+        <li><strong>Seção primária (1. Título):</strong> abre grandes blocos do artigo (Introdução, Metodologia, Desenvolvimento, Considerações Finais).</li>
+        <li><strong>Seção secundária (2.1. Subtítulo):</strong> organiza subdivisões temáticas dentro de uma seção primária.</li>
+        <li><strong>Seção terciária (2.1.1. Subdivisão):</strong> empregada apenas quando estritamente necessária para desdobrar tópicos específicos.</li>
+      </ul>
+
+      <h2 class="sec-h1"><span class="sec-num">3.</span> Citações, Notas e Elementos Ilustrativos</h2>
+      <p class="body-p no-indent">
+        A revisão da <strong>ABNT NBR 10520:2023</strong> introduziu atualização relevante na apresentação de autorias dentro de parênteses: os sobrenomes de pessoas físicas passam a ser grafados em <strong>letras maiúsculas e minúsculas</strong>, em vez de caixa alta integral (ABNT, 2023). Mantêm-se em letras maiúsculas apenas as siglas de instituições e entidades quando adotadas como autoria, como no exemplo anterior.
+      </p>
+
+      <h3 class="sec-h2">3.1. Citações indiretas e diretas (ABNT NBR 10520:2023)</h3>
+      <p class="body-p no-indent">
+        Nas <strong>citações indiretas</strong> (paráfrases), indica-se o sobrenome do autor e o ano da publicação — por exemplo, conforme observa Silva (2024), ou ao final da frase (Silva, 2024). Nas <strong>citações diretas curtas</strong> (de até três linhas), o trecho reproduzido integra o parágrafo entre aspas duplas, acompanhado da página correspondente: “a clareza editorial é condição indispensável para a circulação democrática do conhecimento científico” (Oliveira; Santos, 2024, p. 18).
+      </p>
+
+      <h4 class="sec-h3">3.1.1. Apresentação de citações diretas longas</h4>
+      <p class="body-p no-indent">
+        As citações diretas com mais de três linhas devem ser destacadas em parágrafo próprio, com recuo à esquerda, fonte em corpo menor, espaçamento simples, sem aspas e acompanhadas da referência completa ao final, conforme demonstrado a seguir:
+      </p>
+
+      <blockquote class="long-quote">
+        A publicação periódica em acesso aberto exige não apenas a gratuidade de acesso ao texto final, mas também transparência nos critérios de avaliação, padronização de metadados bibliográficos e clareza na licença de reutilização. Quando o desenho editorial favorece a leitura em tela e a preservação documental, a revista cumpre sua função social de disseminar pesquisa com credibilidade e rigor metodológico (Pereira, 2025, p. 42).
+      </blockquote>
+
+      <h3 class="sec-h2">3.2. Figuras, gráficos e quadros</h3>
+      <p class="body-p no-indent">
+        Ilustrações, gráficos, fotografias e tabelas devem ser inseridos o mais próximo possível do trecho a que se referem, em resolução mínima de 300 dpi (para imagens rasterizadas) ou preferencialmente em formato vetorial. Toda ilustração deve apresentar título numerado na parte superior (ex.: <strong>Figura 1</strong> — Fluxo de revisão editorial) e indicação obrigatória da fonte na parte inferior, ainda que seja elaboração própria do(a) autor(a).
+      </p>
+      <p class="body-p">
+        As notas de rodapé devem ser reservadas a esclarecimentos breves e relevantes que não caibam no fluxo principal da argumentação, evitando-se o uso de notas extensas para referências bibliográficas — que pertencem ao sistema autor-data no corpo do texto e à lista final de referências.
+      </p>
+    </main>
+
+    <footer class="page-footer">
+      <div class="footer-license">
+        <span class="cc-badge">CC BY 4.0</span>
+        <span>Atribuição 4.0 Internacional</span>
+      </div>
+      <div class="footer-center">Voice Editora · https://editoravoice.com.br/revista/</div>
+      <div class="footer-page">3 <span>/ 4</span></div>
+    </footer>
+  </section>
+
+  <!-- =========================================================================
+       PÁGINA 4 — CONSIDERAÇÕES FINAIS, REFERÊNCIAS (NBR 6023) E DECLARAÇÕES
+       ========================================================================= -->
+  <section class="sheet">
+    <header class="running-header">
+      <div class="journal-run">Revista Voice &amp; Science <span>· Vol. 1, n. 1 (2027)</span></div>
+      <div class="article-run">Diretrizes Editoriais e Modelo Oficial de Publicação</div>
+    </header>
+
+    <main class="content-area">
+      <h2 class="sec-h1"><span class="sec-num">4.</span> Considerações Finais</h2>
+      <p class="body-p no-indent">
+        A consolidação de um padrão editorial refinado, limpo e tecnicamente consistente constitui o alicerce da <em>Revista Voice &amp; Science</em> desde o seu número inaugural (Vol. 1, n. 1, 2027). Ao separar claramente o template anônimo de submissão (.docx) da diagramação final em PDF individual por artigo, a Voice Editora assegura a imparcialidade da avaliação duplo-cega, simplifica o trabalho dos autores e oferece aos leitores e indexadores documentos com rigor normativo e acabamento visual de excelência.
+      </p>
+      <p class="body-p">
+        Os manuscritos para o fluxo contínuo e para a chamada inaugural do periódico podem ser enviados diretamente pelo portal <strong>editoravoice.com.br/revista/</strong> ou pelo e-mail institucional <strong>contato@editoravoice.com.br</strong>.
+      </p>
+
+      <h2 class="sec-h1 no-num">Referências</h2>
+      <p class="body-p no-indent" style="font-family: var(--font-sans); font-size: 7.6pt; color: var(--ink-muted); margin-bottom: 2.8mm;">
+        Observação normativa: segundo a ABNT NBR 6023, a seção de Referências não recebe numeração, apresenta alinhamento <strong>à esquerda</strong> (não justificado), espaçamento simples interno e espaço entre entradas em ordem alfabética.
+      </p>
+
+      <ul class="references-list">
+        <li>
+          ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. <strong>ABNT NBR 6022</strong>: informação e documentação: artigo em publicação periódica técnica e/ou científica: apresentação. 2. ed. Rio de Janeiro: ABNT, 2018.
+        </li>
+        <li>
+          ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. <strong>ABNT NBR 6023</strong>: informação e documentação: referências: elaboração. 2. ed. Rio de Janeiro: ABNT, 2018. (Versão corrigida: 2020).
+        </li>
+        <li>
+          ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. <strong>ABNT NBR 6024</strong>: informação e documentação: numeração progressiva das seções de um documento: apresentação. 2. ed. Rio de Janeiro: ABNT, 2012.
+        </li>
+        <li>
+          ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. <strong>ABNT NBR 10520</strong>: informação e documentação: citações em documentos: apresentação. 2. ed. Rio de Janeiro: ABNT, 2023.
+        </li>
+        <li>
+          CREATIVE COMMONS. <strong>Atribuição 4.0 Internacional (CC BY 4.0)</strong>. Disponível em: https://creativecommons.org/licenses/by/4.0/deed.pt-br. Acesso em: 9 dez. 2026.
+        </li>
+        <li>
+          INSTITUTO BRASILEIRO DE INFORMAÇÃO EM CIÊNCIA E TECNOLOGIA (IBICT). <strong>Centro Brasileiro do ISSN (CBISSN)</strong>: critérios para atribuição do ISSN. Brasília, DF: IBICT. Disponível em: https://cbissn.ibict.br/. Acesso em: 9 dez. 2026.
+        </li>
+        <li>
+          VOICE EDITORA. <strong>Revista Voice &amp; Science</strong>: normas para autores, política editorial e chamada Vol. 1, n. 1 (2027). Disponível em: https://editoravoice.com.br/revista/. Acesso em: 9 dez. 2026.
+        </li>
+      </ul>
+
+      <section class="declarations-grid" aria-label="Declarações Editoriais e Licenciamento">
+        <div class="decl-item">
+          <h3>Conflito de interesses</h3>
+          <p>Os autores declaram não haver conflito de interesses de natureza financeira, institucional ou pessoal relacionado à publicação deste trabalho.</p>
+        </div>
+        <div class="decl-item">
+          <h3>Financiamento e ética</h3>
+          <p>Informar eventual agência de fomento ou declarar ausência de financiamento externo. Pesquisas envolvendo seres humanos devem indicar aprovação ética pertinente.</p>
+        </div>
+        <div class="decl-item full">
+          <h3>Direitos autorais e licença de acesso aberto</h3>
+          <p>
+            Os autores mantêm os direitos autorais sobre o texto e concedem à <strong>Revista Voice &amp; Science</strong> (Voice Editora) o direito de primeira publicação sob a licença <strong>Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)</strong>, que permite compartilhar e adaptar o material em qualquer meio ou formato, para qualquer fim, desde que atribuído o devido crédito aos autores e indicada a publicação original neste periódico.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      <div class="footer-license">
+        <span class="cc-badge">CC BY 4.0</span>
+        <span>Atribuição 4.0 Internacional</span>
+      </div>
+      <div class="footer-center">Voice Editora · https://editoravoice.com.br/revista/</div>
+      <div class="footer-page">4 <span>/ 4</span></div>
+    </footer>
+  </section>
+
+</body>
+</html>
