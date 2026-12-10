@@ -9,7 +9,7 @@ require_once __DIR__ . '/inc/agent-ready.php';
 require_once __DIR__ . '/inc/submissao.php';
 require_once __DIR__ . '/inc/blog.php';
 
-const VOICE_VERSION = '1.0.2';
+const VOICE_VERSION = '1.1.0';
 
 add_action( 'after_setup_theme', function () {
 	add_theme_support( 'title-tag' );
@@ -89,6 +89,7 @@ add_action( 'wp_head', function () {
 	}
 	echo '<link rel="icon" href="' . esc_url( get_theme_file_uri( 'assets/img/logo-voice.png' ) ) . '">' . "\n";
 	if ( is_front_page() ) {
+		echo '<link rel="preload" href="' . esc_url( get_theme_file_uri( 'assets/img/hero-poster.webp' ) ) . '" as="image" type="image/webp" fetchpriority="high">' . "\n";
 		echo '<meta name="description" content="Editora Voice (Campo Mourão, PR): coletâneas jurídicas, anais acadêmicos e obras de autor com revisão editorial, diagramação e acesso aberto.">' . "\n";
 	} elseif ( is_page( 'revista' ) ) {
 		echo '<meta name="description" content="Revista Voice &amp; Science: Ciência, Tecnologia e Sociedade. Periódico científico de acesso aberto da Editora Voice, Campo Mourão, PR.">' . "\n";

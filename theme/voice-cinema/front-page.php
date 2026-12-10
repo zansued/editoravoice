@@ -7,10 +7,10 @@
 defined( 'ABSPATH' ) || exit;
 get_header();
 
-$img_dir    = get_theme_file_uri( 'assets/img/' );
-$video_path = get_theme_file_path( 'assets/video/hero-cinema.mp4' );
-$video_uri  = get_theme_file_uri( 'assets/video/hero-cinema.mp4' );
-$has_video  = file_exists( $video_path ) && filesize( $video_path ) > 10000;
+$img_dir     = get_theme_file_uri( 'assets/img/' );
+$frames_dir  = get_theme_file_uri( 'assets/frames/' );
+$frame_files = glob( get_theme_file_path( 'assets/frames/f*.webp' ) );
+$frame_count = is_array( $frame_files ) ? count( $frame_files ) : 0;
 
 $books    = voice_catalog();
 $featured = $books[0];
@@ -123,27 +123,23 @@ $mail_href = 'mailto:contato@editoravoice.com.br?subject=' . rawurlencode( 'Prop
     <button class="vc-scrub-btn" type="button" data-target="sobre"><span class="lbl">Contato</span><span class="vc-scrub-dot"></span></button>
   </nav>
 
-  <!-- ABERTURA -->
-  <section id="abertura" class="vc-hero" data-vc-section>
+  <!-- ABERTURA · MOTION SCROLL 35MM -->
+  <section id="abertura" class="vc-hero" data-vc-section data-vc-frames-base="<?php echo esc_url( $frames_dir ); ?>" data-vc-frames-count="<?php echo (int) $frame_count; ?>">
     <div class="vc-hero-sticky">
       <div class="vc-hero-media" id="vcHeroMedia" aria-hidden="true">
-        <?php if ( $has_video ) : ?>
-          <video class="vc-hero-video" id="vcHeroVideo" autoplay muted loop playsinline preload="metadata" poster="<?php echo esc_url( $img_dir . 'hero-poster.webp' ); ?>">
-            <source src="<?php echo esc_url( $video_uri ); ?>" type="video/mp4">
-          </video>
-        <?php else : ?>
-          <img class="vc-hero-poster skip-lazy" data-no-lazy="1" src="<?php echo esc_url( $img_dir . 'hero-poster.webp' ); ?>" alt="" fetchpriority="high" loading="eager" decoding="sync">
+        <img class="vc-hero-poster skip-lazy" id="vcHeroPoster" data-no-lazy="1" src="<?php echo esc_url( $img_dir . 'hero-poster.webp' ); ?>" alt="" fetchpriority="high" loading="eager" decoding="sync">
+        <?php if ( $frame_count > 1 ) : ?>
+          <canvas class="vc-hero-canvas" id="vcHeroCanvas"></canvas>
         <?php endif; ?>
         <div class="vc-hero-vignette"></div>
+        <div class="vc-hero-scrim" id="vcHeroScrim"></div>
       </div>
 
       <div class="vc-hero-dust" id="vcHeroDust" aria-hidden="true"></div>
       <div class="vc-hero-watermark" id="vcHeroWatermark" aria-hidden="true">VOICE</div>
-      <div class="vc-curtain vc-curtain--l" id="vcCurtainL" aria-hidden="true"></div>
-      <div class="vc-curtain vc-curtain--r" id="vcCurtainR" aria-hidden="true"></div>
 
-      <div class="vc-wrap vc-hero-grid">
-        <div>
+      <div class="vc-wrap vc-hero-stage">
+        <div class="vc-hero-beat vc-hero-beat--1" id="vcHeroBeat1">
           <span class="vc-eyebrow">Editora Voice · Campo Mourão, PR</span>
           <h1 class="vc-hero-h1">Todo livro nasce<br>em <em>silêncio.</em></h1>
           <p class="vc-hero-sub">Antes de chegar às mãos do leitor, cada ideia pede tempo, rigor e uma casa que a escute.</p>
@@ -153,20 +149,17 @@ $mail_href = 'mailto:contato@editoravoice.com.br?subject=' . rawurlencode( 'Prop
           </div>
         </div>
 
-        <div class="vc-hero-portal" id="vcHeroPortal">
-          <div class="vc-arch-frame">
-            <div class="vc-arch-inner">
-              <img class="skip-lazy" data-no-lazy="1" src="<?php echo esc_url( $img_dir . 'cena-04-portal-pagina.webp' ); ?>" alt="Páginas abertas sob luz quente de leitura" width="600" height="800" fetchpriority="high" loading="eager" decoding="sync">
-              <div class="vc-arch-cap">
-                <strong>Onde ideias ganham forma</strong>
-              </div>
-            </div>
+        <div class="vc-hero-beat vc-hero-beat--2 is-inactive" id="vcHeroBeat2" aria-hidden="true">
+          <span class="vc-eyebrow">A página desperta</span>
+          <p class="vc-hero-h2">E ganha luz para <em>atravessar o mundo.</em></p>
+          <div class="vc-hero-actions" style="justify-content: center; margin-top: 22px;">
+            <a class="vc-btn-ghost" href="#portais">Entrar nos caminhos <span aria-hidden="true">&darr;</span></a>
           </div>
         </div>
       </div>
 
-      <a class="vc-scroll-cue" href="#portais">
-        <span>Role a página</span>
+      <a class="vc-scroll-cue" id="vcScrollCue" href="#portais">
+        <span>Role para abrir o livro</span>
         <span class="vc-scroll-line" aria-hidden="true"></span>
       </a>
     </div>
