@@ -1,0 +1,7 @@
+AddType application/vnd.openxmlformats-officedocument.wordprocessingml.document .docx
+<IfModule mod_headers.c>
+  <FilesMatch "\.docx$">
+    Header set Content-Type "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    Header set Content-Disposition "attachment; filename=\"Revista-Voice-Science-Template-Submissao.docx\""
+  </FilesMatch>
+</IfModule>
