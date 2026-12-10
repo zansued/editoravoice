@@ -289,7 +289,7 @@ $mail_href = 'mailto:contato@editoravoice.com.br?subject=' . rawurlencode( 'Prop
 
           <div class="vc-hero-actions" style="margin-top: 24px;">
             <?php if ( ! empty( $featured['pdf'] ) ) : ?>
-              <a class="vc-btn-gold" href="<?php echo esc_url( $featured['pdf'] ); ?>" target="_blank" rel="noopener"<?php echo $has_dflip ? ' data-dflip-open="df_vcbook1"' : ''; ?>><?php echo $has_dflip ? 'Folhear em 3D' : 'Ler edição em PDF'; ?> <span aria-hidden="true">&rarr;</span></a>
+              <a class="vc-btn-gold" href="<?php echo esc_url( $featured['pdf'] ); ?>" target="_blank" rel="noopener"<?php echo $has_dflip ? ' data-dflip-open="df_vcbook1"' : ''; ?>>Ler obra <span aria-hidden="true">&rarr;</span></a>
             <?php endif; ?>
             <button class="vc-btn-ghost" type="button" data-open-book data-book-json="<?php echo esc_attr( (string) $feat_json ); ?>">Ficha da obra</button>
           </div>
@@ -342,7 +342,7 @@ $mail_href = 'mailto:contato@editoravoice.com.br?subject=' . rawurlencode( 'Prop
               <p><?php echo esc_html( $b['house'] ); ?></p>
               <div class="vc-book-foot">
                 <span class="tabular"><?php echo esc_html( voice_pages_fmt( (int) $b['pages'] ) ); ?> p.</span>
-                <strong><?php echo $df_dom_id ? 'Folhear 3D →' : ( ! empty( $b['pdf'] ) ? 'Ler PDF →' : 'Ver ficha →' ); ?></strong>
+                <strong><?php echo ! empty( $b['pdf'] ) ? 'Abrir obra →' : 'Ver ficha →'; ?></strong>
               </div>
             </div>
           </button>
@@ -476,7 +476,7 @@ $mail_href = 'mailto:contato@editoravoice.com.br?subject=' . rawurlencode( 'Prop
         <div class="vc-credit-row"><dt>ISBN</dt><dd class="tabular" id="vcModalIsbn"></dd></div>
       </dl>
       <div class="vc-hero-actions" style="margin-top: 20px;">
-        <a class="vc-btn-gold" id="vcModalFlip" href="#" target="_blank" rel="noopener">Folhear em 3D <span aria-hidden="true">&rarr;</span></a>
+        <a class="vc-btn-gold" id="vcModalFlip" href="#" target="_blank" rel="noopener">Ler obra <span aria-hidden="true">&rarr;</span></a>
         <a class="vc-btn-ghost" id="vcModalPdf" href="#" target="_blank" rel="noopener">Baixar PDF <span aria-hidden="true">&nearr;</span></a>
       </div>
     </div>

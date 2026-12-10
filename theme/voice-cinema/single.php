@@ -82,7 +82,7 @@ while ( have_posts() ) :
             <span class="vc-eyebrow">Da estante da Voice</span>
             <strong class="vc-after-title"><?php echo esc_html( $book['title'] ); ?></strong>
             <span class="vc-after-meta"><?php echo esc_html( $book['house'] . ' · ' . $book['year'] ); ?></span>
-            <span class="vc-after-link"><?php echo $has_book_flip ? 'Folhear edição em 3D →' : ( ! empty( $book['pdf'] ) ? 'Ler edição em PDF ↗' : 'Ver no catálogo →' ); ?></span>
+            <span class="vc-after-link"><?php echo ! empty( $book['pdf'] ) ? 'Ler edição →' : 'Ver no catálogo →'; ?></span>
           </div>
         </a>
 
