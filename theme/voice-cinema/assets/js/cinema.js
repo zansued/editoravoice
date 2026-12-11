@@ -160,7 +160,20 @@
       }
       resizeCanvas();
       window.addEventListener('resize', resizeCanvas, { passive: true });
-      pump();
+
+      /* Adia o preload dos 87 frames para após window.load (ou 1º scroll), liberando o load inicial */
+      var framesStarted = false;
+      function startFrames() {
+        if (framesStarted) return;
+        framesStarted = true;
+        pump();
+      }
+      if (document.readyState === 'complete') {
+        startFrames();
+      } else {
+        window.addEventListener('load', startFrames, { once: true });
+        window.addEventListener('scroll', startFrames, { once: true, passive: true });
+      }
 
       motionSeq = { setProgress: setProgress };
     }

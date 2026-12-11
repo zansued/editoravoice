@@ -465,7 +465,7 @@ $mail_href = 'mailto:contato@editoravoice.com.br?subject=' . rawurlencode( 'Prop
 <div class="vc-modal" id="vcBookModal" role="dialog" aria-modal="true" aria-labelledby="vcModalTitle" aria-hidden="true">
   <div class="vc-modal-box">
     <button class="vc-modal-close" id="vcModalClose" type="button" aria-label="Fechar ficha">&times;</button>
-    <img class="vc-modal-cover" id="vcModalCover" src="" alt="">
+    <img class="vc-modal-cover" id="vcModalCover" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" decoding="async">
     <div>
       <span class="vc-eyebrow" id="vcModalType"></span>
       <h3 class="vc-modal-title" id="vcModalTitle"></h3>

@@ -9,7 +9,7 @@ require_once __DIR__ . '/inc/agent-ready.php';
 require_once __DIR__ . '/inc/submissao.php';
 require_once __DIR__ . '/inc/blog.php';
 
-const VOICE_VERSION = '1.1.2';
+const VOICE_VERSION = '1.1.3';
 
 add_action( 'after_setup_theme', function () {
 	add_theme_support( 'title-tag' );
@@ -83,11 +83,15 @@ add_filter( 'wp_resource_hints', function ( $urls, $type ) {
 	return $urls;
 }, 10, 2 );
 
+add_filter( 'site_icon_meta_tags', '__return_empty_array' );
+
 add_action( 'wp_head', function () {
 	foreach ( [ 'instrument-serif-latin', 'instrument-serif-italic-latin' ] as $f ) {
 		echo '<link rel="preload" href="' . esc_url( get_theme_file_uri( "assets/fonts/{$f}.woff2" ) ) . '" as="font" type="font/woff2" crossorigin>' . "\n";
 	}
-	echo '<link rel="icon" href="' . esc_url( get_theme_file_uri( 'assets/img/logo-voice.png' ) ) . '">' . "\n";
+	$icon_url = get_theme_file_uri( 'assets/img/logo-voice.png' );
+	echo '<link rel="icon" type="image/png" href="' . esc_url( $icon_url ) . '">' . "\n";
+	echo '<link rel="apple-touch-icon" href="' . esc_url( $icon_url ) . '">' . "\n";
 	if ( is_front_page() ) {
 		echo '<link rel="preload" href="' . esc_url( get_theme_file_uri( 'assets/img/hero-poster.webp' ) ) . '" as="image" type="image/webp" fetchpriority="high">' . "\n";
 		echo '<meta name="description" content="Editora Voice (Campo Mourão, PR): coletâneas jurídicas, anais acadêmicos e obras de autor com revisão editorial, diagramação e acesso aberto.">' . "\n";

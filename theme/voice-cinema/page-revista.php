@@ -20,9 +20,12 @@ $sections = [
 	'expediente'   => 'Expediente',
 	'submissao'    => 'Submissão',
 ];
-$rules = [
+$form_id  = voice_sub_form_id();
+$rules    = [
 	'O artigo deve ser inédito e não estar em avaliação em outro periódico.',
-	'Envie o texto em formato .docx, sem identificação de autoria no arquivo. Os dados dos autores vão no formulário de envio, não no arquivo.',
+	$form_id
+		? 'Envie o texto em formato .docx, sem identificação de autoria no arquivo. Os dados dos autores vão no formulário de envio, não no arquivo.'
+		: 'Envie o texto em formato .docx, sem identificação de autoria no arquivo. Os dados dos autores vão no corpo do e-mail de envio, não no arquivo.',
 	'Extensão entre 12 e 25 páginas, incluindo referências.',
 	'Inclua título em português e em inglês, resumo e abstract de até 250 palavras, e de três a cinco palavras-chave.',
 	'Siga as normas da ABNT: NBR 6022 para a estrutura do artigo, NBR 10520 para citações e NBR 6023 para referências.',
@@ -35,7 +38,6 @@ $calendar = [
 	[ '2027', 'Publicação', 'Vol. 1, n. 1, com pelo menos cinco artigos.' ],
 ];
 $allowed       = [ 'mark' => [ 'class' => true ] ];
-$form_id       = voice_sub_form_id();
 $template_docx = get_theme_file_uri( 'assets/docs/Revista-Voice-Science-Template-Submissao.docx' );
 $modelo_pdf    = get_theme_file_uri( 'assets/docs/Revista-Voice-Science-Modelo-Oficial-Diagramacao.pdf' );
 $has_dflip     = shortcode_exists( 'dflip' );

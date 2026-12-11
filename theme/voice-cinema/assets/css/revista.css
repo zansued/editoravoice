@@ -104,7 +104,6 @@
   gap: 48px;
   align-items: start;
 }
-@media (max-width: 880px) { .vc-rev-layout { grid-template-columns: 1fr; } }
 
 .vc-rev-toc {
   position: sticky;
@@ -113,6 +112,11 @@
   border-radius: 12px;
   border: 1px solid rgba(26, 23, 21, 0.14);
   background: rgba(255, 255, 255, 0.52);
+}
+
+@media (max-width: 880px) {
+  .vc-rev-layout { grid-template-columns: 1fr; gap: 28px; }
+  .vc-rev-toc { position: static; top: auto; }
 }
 .vc-rev-toc-title {
   display: block;
