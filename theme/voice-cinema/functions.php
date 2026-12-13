@@ -1,6 +1,6 @@
 <?php
 /**
- * Funções centrais do tema Voice Cinema (Editora Voice — Campo Mourão, PR).
+ * Funções centrais do tema Voice Cinema (Voice Editora — Campo Mourão, PR).
  */
 defined( 'ABSPATH' ) || exit;
 
@@ -9,7 +9,45 @@ require_once __DIR__ . '/inc/agent-ready.php';
 require_once __DIR__ . '/inc/submissao.php';
 require_once __DIR__ . '/inc/blog.php';
 
-const VOICE_VERSION = '1.1.3';
+const VOICE_VERSION = '1.2.0';
+
+function voice_is_publish_page(): bool {
+	return is_page( [ 'publicar', 'como-funciona' ] );
+}
+
+/** Perguntas frequentes da página /publicar/, compartilhadas entre o template e o JSON-LD. */
+function voice_publish_faqs(): array {
+	return [
+		[
+			'q' => 'Vocês publicam qualquer livro?',
+			'a' => 'Cada obra passa primeiro pela nossa análise editorial. Podemos recusar projetos que fujam ao escopo da casa ou apresentem plágio, violação de direitos autorais, conteúdo ilícito ou risco ético.',
+		],
+		[
+			'q' => 'Como funcionam os direitos autorais e o contrato?',
+			'a' => 'Todas as condições — escopo, prazos, valores e direitos autorais — são definidas de forma clara em contrato antes de qualquer pagamento ou início de serviço. Quando você publica na Amazon pelo nosso modelo padrão, a conta KDP e os royalties ficam diretamente em seu nome.',
+		],
+		[
+			'q' => 'Preciso ter título acadêmico para publicar um livro ou artigo?',
+			'a' => 'Não. Não exigimos titulação acadêmica nem para livros autorais nem para submissões à Revista Voice & Science. O critério é a qualidade, a clareza e a consistência do texto.',
+		],
+		[
+			'q' => 'Vocês usam inteligência artificial?',
+			'a' => 'Seguimos o mesmo compromisso publicado na nossa revista: ferramentas digitais podem apoiar a triagem editorial e a conferência técnica de normas, sempre sob decisão humana e sem usar seus originais para treinar modelos. O livro nasce e permanece na sua voz — e, ao publicar na Amazon, orientamos a declaração obrigatória de conteúdo gerado por IA quando aplicável.',
+		],
+		[
+			'q' => 'Quanto custa e quanto tempo leva para publicar?',
+			'a' => 'Não trabalhamos com tabela cega na tela porque o esforço varia conforme extensão, estado do texto e formato desejado. Após a análise gratuita, enviamos por escrito o orçamento discriminado (custos fixos, variáveis e de terceiros), as condições de pagamento e o cronograma do seu projeto.',
+		],
+		[
+			'q' => 'Posso ter o livro impresso?',
+			'a' => 'Sim. Preparamos os arquivos tanto para impressão sob demanda (como na Amazon KDP) quanto para tiragem em gráfica. O custo gráfico de produção e envio é informado à parte no orçamento.',
+		],
+		[
+			'q' => 'Meu livro fica em acesso aberto ou à venda?',
+			'a' => 'Os dois caminhos existem e respondem a objetivos diferentes. Coletâneas institucionais e anais costumam sair em acesso aberto gratuito; obras de autor podem ser comercializadas em loja, disponibilizadas em acesso aberto ou combinar formatos — observando apenas que, se o e-book entrar no programa KDP Select (Kindle Unlimited), a Amazon exige exclusividade digital por ciclos de 90 dias.',
+		],
+	];
+}
 
 add_action( 'after_setup_theme', function () {
 	add_theme_support( 'title-tag' );
@@ -64,6 +102,9 @@ add_action( 'wp_enqueue_scripts', function () {
 		wp_enqueue_style( 'voice-cinema-blog', get_theme_file_uri( 'assets/css/blog.css' ), [ 'voice-cinema' ], VOICE_VERSION );
 	} elseif ( is_page( 'revista' ) ) {
 		wp_enqueue_style( 'voice-cinema-revista', get_theme_file_uri( 'assets/css/revista.css' ), [ 'voice-cinema' ], VOICE_VERSION );
+	} elseif ( voice_is_publish_page() ) {
+		wp_enqueue_style( 'voice-cinema-revista', get_theme_file_uri( 'assets/css/revista.css' ), [ 'voice-cinema' ], VOICE_VERSION );
+		wp_enqueue_style( 'voice-cinema-publicar', get_theme_file_uri( 'assets/css/publicar.css' ), [ 'voice-cinema-revista' ], VOICE_VERSION );
 	}
 
 	wp_enqueue_script(
@@ -94,9 +135,11 @@ add_action( 'wp_head', function () {
 	echo '<link rel="apple-touch-icon" href="' . esc_url( $icon_url ) . '">' . "\n";
 	if ( is_front_page() ) {
 		echo '<link rel="preload" href="' . esc_url( get_theme_file_uri( 'assets/img/hero-poster.webp' ) ) . '" as="image" type="image/webp" fetchpriority="high">' . "\n";
-		echo '<meta name="description" content="Editora Voice (Campo Mourão, PR): coletâneas jurídicas, anais acadêmicos e obras de autor com revisão editorial, diagramação e acesso aberto.">' . "\n";
+		echo '<meta name="description" content="Voice Editora (Campo Mourão, PR): coletâneas jurídicas, anais acadêmicos e obras de autor em acesso aberto ou edição comercial, com revisão editorial e diagramação.">' . "\n";
 	} elseif ( is_page( 'revista' ) ) {
-		echo '<meta name="description" content="Revista Voice &amp; Science: Ciência, Tecnologia e Sociedade. Periódico científico de acesso aberto da Editora Voice, Campo Mourão, PR.">' . "\n";
+		echo '<meta name="description" content="Revista Voice &amp; Science: Ciência, Tecnologia e Sociedade. Periódico científico de acesso aberto da Voice Editora, Campo Mourão, PR.">' . "\n";
+	} elseif ( voice_is_publish_page() ) {
+		echo '<meta name="description" content="Como publicar na Voice Editora (Campo Mourão, PR): análise gratuita do original, revisão por equipe própria, diagramação, ISBN, acesso aberto e publicação na Amazon KDP.">' . "\n";
 	}
 }, 1 );
 
@@ -106,12 +149,14 @@ function voice_menu_fallback(): void {
 		home_url( '/#catalogo' )  => 'Catálogo',
 		home_url( '/revista/' )   => 'Revista',
 		home_url( '/blog/' )      => 'Blog',
-		home_url( '/#publicar' )  => 'Publicar',
+		home_url( '/publicar/' )  => 'Publicar',
 		home_url( '/#contato' )   => 'Contato',
 	];
 	echo '<ul>';
 	foreach ( $items as $url => $label ) {
-		$current = ( 'Revista' === $label && is_page( 'revista' ) ) || ( 'Blog' === $label && voice_is_blog() );
+		$current = ( 'Revista' === $label && is_page( 'revista' ) )
+			|| ( 'Blog' === $label && voice_is_blog() )
+			|| ( 'Publicar' === $label && voice_is_publish_page() );
 		printf( '<li><a href="%s"%s>%s</a></li>', esc_url( $url ), $current ? ' aria-current="page"' : '', esc_html( $label ) );
 	}
 	echo '</ul>';
@@ -211,11 +256,14 @@ add_filter( 'template_include', function ( $template ) {
 	if ( is_page( 'revista' ) ) {
 		return get_theme_file_path( 'page-revista.php' );
 	}
+	if ( voice_is_publish_page() ) {
+		return get_theme_file_path( 'page-publicar.php' );
+	}
 	return $template;
 }, PHP_INT_MAX );
 
 add_filter( 'rest_prepare_page', function ( $response, $post ) {
-	$replaced = array_merge( [ 'revista' ], array_keys( voice_legacy_redirects() ) );
+	$replaced = array_merge( [ 'revista', 'publicar', 'como-funciona' ], array_keys( voice_legacy_redirects() ) );
 	if ( in_array( $post->post_name, $replaced, true ) || (int) $post->ID === (int) get_option( 'page_on_front' ) ) {
 		$data = $response->get_data();
 		foreach ( [ 'content', 'excerpt' ] as $k ) {

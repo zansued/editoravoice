@@ -6,7 +6,7 @@ while ( have_posts() ) : the_post();
 <main id="conteudo">
   <section class="vc-page-hero">
     <div class="vc-wrap">
-      <span class="vc-eyebrow">Editora Voice · Campo Mourão, PR</span>
+      <span class="vc-eyebrow">Voice Editora · Campo Mourão, PR</span>
       <h1><?php the_title(); ?></h1>
     </div>
   </section>

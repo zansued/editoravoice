@@ -15,7 +15,7 @@ defined( 'ABSPATH' ) || exit;
           <li><a href="<?php echo esc_url( home_url( '/#catalogo' ) ); ?>">Catálogo</a></li>
           <li><a href="<?php echo esc_url( home_url( '/revista/' ) ); ?>">Revista Voice &amp; Science</a></li>
           <li><a href="<?php echo esc_url( home_url( '/blog/' ) ); ?>">Blog</a></li>
-          <li><a href="<?php echo esc_url( home_url( '/#publicar' ) ); ?>">Publicar com a Voice</a></li>
+          <li><a href="<?php echo esc_url( home_url( '/publicar/' ) ); ?>">Publicar com a Voice</a></li>
         </ul>
       </div>
 
@@ -37,7 +37,7 @@ defined( 'ABSPATH' ) || exit;
     </div>
 
     <div class="vc-footer-bottom">
-      <span>&copy; <?php echo esc_html( wp_date( 'Y' ) ); ?> Editora Voice · Campo Mourão, PR</span>
+      <span>&copy; <?php echo esc_html( wp_date( 'Y' ) ); ?> Voice Editora · Campo Mourão, PR</span>
       <span><a href="mailto:contato@editoravoice.com.br">contato@editoravoice.com.br</a></span>
     </div>
   </div>

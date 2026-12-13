@@ -1,6 +1,6 @@
 <?php
 /**
- * Catálogo real da Editora Voice.
+ * Catálogo real da Voice Editora.
  * Fonte única das obras publicadas, com PDFs, ISBNs e capas locais (.webp).
  */
 defined( 'ABSPATH' ) || exit;

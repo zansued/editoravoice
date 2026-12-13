@@ -18,10 +18,10 @@ function voice_org_node(): array {
 	$org = [
 		'@type'        => 'Organization',
 		'@id'          => voice_org_id(),
-		'name'         => 'Editora Voice',
+		'name'         => 'Voice Editora',
 		'url'          => home_url( '/' ),
 		'logo'         => get_theme_file_uri( 'assets/img/logo-voice.png' ),
-		'description'  => 'Editora independente sediada em Campo Mourão, PR, dedicada a coletâneas jurídicas, anais de eventos acadêmicos e livros autorais em acesso aberto.',
+		'description'  => 'Editora independente sediada em Campo Mourão, PR, dedicada a coletâneas jurídicas, anais de eventos acadêmicos e livros autorais em acesso aberto ou publicação comercial.',
 		'email'        => 'contato@editoravoice.com.br',
 		'telephone'    => '+55-44-99992-0995',
 		'founder'      => [ '@type' => 'Person', 'name' => 'Guilherme Zanini de Sá' ],
@@ -81,7 +81,7 @@ function voice_jsonld_graph(): array {
 		[
 			'@type'      => 'WebSite',
 			'@id'        => home_url( '/#site' ),
-			'name'       => 'Editora Voice',
+			'name'       => 'Voice Editora',
 			'url'        => home_url( '/' ),
 			'inLanguage' => 'pt-BR',
 			'publisher'  => [ '@id' => voice_org_id() ],
@@ -96,7 +96,7 @@ function voice_jsonld_graph(): array {
 		$graph[] = [
 			'@type'           => 'ItemList',
 			'@id'             => home_url( '/#catalogo' ),
-			'name'            => 'Catálogo da Editora Voice',
+			'name'            => 'Catálogo da Voice Editora',
 			'numberOfItems'   => count( $books ),
 			'itemListElement' => array_map(
 				fn( $b, $i ) => [ '@type' => 'ListItem', 'position' => $i + 1, 'item' => [ '@id' => home_url( '/#obra-' . $b['id'] ) ] ],
@@ -113,6 +113,27 @@ function voice_jsonld_graph(): array {
 			'inLanguage'          => 'pt-BR',
 			'isAccessibleForFree' => true,
 			'publisher'           => [ '@id' => voice_org_id() ],
+		];
+	} elseif ( voice_is_publish_page() ) {
+		$graph[] = [
+			'@type'      => 'FAQPage',
+			'@id'        => get_permalink() . '#faq',
+			'url'        => get_permalink(),
+			'name'       => 'Publicar com a Voice Editora — Perguntas frequentes',
+			'inLanguage' => 'pt-BR',
+			'isPartOf'   => [ '@id' => home_url( '/#site' ) ],
+			'publisher'  => [ '@id' => voice_org_id() ],
+			'mainEntity' => array_map(
+				fn( $item ) => [
+					'@type'          => 'Question',
+					'name'           => $item['q'],
+					'acceptedAnswer' => [
+						'@type' => 'Answer',
+						'text'  => $item['a'],
+					],
+				],
+				voice_publish_faqs()
+			),
 		];
 	} elseif ( is_singular( 'post' ) ) {
 		$graph[] = [
