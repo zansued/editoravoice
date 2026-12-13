@@ -115,10 +115,11 @@ function voice_jsonld_graph(): array {
 			'publisher'           => [ '@id' => voice_org_id() ],
 		];
 	} elseif ( voice_is_publish_page() ) {
+		$pub_url = get_permalink() ?: home_url( '/publicar/' );
 		$graph[] = [
 			'@type'      => 'FAQPage',
-			'@id'        => get_permalink() . '#faq',
-			'url'        => get_permalink(),
+			'@id'        => $pub_url . '#faq',
+			'url'        => $pub_url,
 			'name'       => 'Publicar com a Voice Editora — Perguntas frequentes',
 			'inLanguage' => 'pt-BR',
 			'isPartOf'   => [ '@id' => home_url( '/#site' ) ],

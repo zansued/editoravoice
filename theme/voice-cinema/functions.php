@@ -11,9 +11,20 @@ require_once __DIR__ . '/inc/blog.php';
 
 const VOICE_VERSION = '1.2.0';
 
-function voice_is_publish_page(): bool {
-	return is_page( [ 'publicar', 'como-funciona' ] );
+function voice_publish_request_slug(): string {
+	$req_path  = (string) wp_parse_url( $_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH );
+	$home_path = (string) wp_parse_url( home_url( '/' ), PHP_URL_PATH );
+	$rel       = trim( (string) preg_replace( '#^' . preg_quote( rtrim( $home_path, '/' ), '#' ) . '#i', '', $req_path ), '/' );
+	return in_array( $rel, [ 'publicar', 'como-funciona' ], true ) ? $rel : '';
 }
+
+function voice_is_publish_page(): bool {
+	return is_page( [ 'publicar', 'como-funciona' ] ) || 'publicar' === voice_publish_request_slug();
+}
+
+add_filter( 'option_blogname', function ( $name ) {
+	return is_string( $name ) ? ltrim( $name, '.' ) : $name;
+} );
 
 /** Perguntas frequentes da página /publicar/, compartilhadas entre o template e o JSON-LD. */
 function voice_publish_faqs(): array {
@@ -140,6 +151,9 @@ add_action( 'wp_head', function () {
 		echo '<meta name="description" content="Revista Voice &amp; Science: Ciência, Tecnologia e Sociedade. Periódico científico de acesso aberto da Voice Editora, Campo Mourão, PR.">' . "\n";
 	} elseif ( voice_is_publish_page() ) {
 		echo '<meta name="description" content="Como publicar na Voice Editora (Campo Mourão, PR): análise gratuita do original, revisão por equipe própria, diagramação, ISBN, acesso aberto e publicação na Amazon KDP.">' . "\n";
+		if ( ! get_queried_object_id() ) {
+			echo '<link rel="canonical" href="' . esc_url( home_url( '/publicar/' ) ) . '">' . "\n";
+		}
 	}
 }, 1 );
 
@@ -236,6 +250,31 @@ function voice_legacy_redirects(): array {
 		'home-2'                            => '/',
 	];
 }
+
+add_action( 'wp', function () {
+	if ( ! is_404() ) {
+		return;
+	}
+	$slug = voice_publish_request_slug();
+	if ( 'como-funciona' === $slug ) {
+		wp_safe_redirect( home_url( '/publicar/' ), 301 );
+		exit;
+	}
+	if ( 'publicar' === $slug ) {
+		global $wp_query;
+		$wp_query->is_404      = false;
+		$wp_query->is_page     = true;
+		$wp_query->is_singular = true;
+		status_header( 200 );
+	}
+}, 1 );
+
+add_filter( 'document_title_parts', function ( array $parts ): array {
+	if ( voice_is_publish_page() && ! get_queried_object_id() ) {
+		$parts['title'] = 'Publicar com a Voice';
+	}
+	return $parts;
+} );
 
 add_action( 'template_redirect', function () {
 	if ( ! is_page() ) {
