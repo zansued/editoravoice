@@ -61,7 +61,7 @@ $portals = [
 	[
 		'num'  => '06',
 		'name' => 'Publicar',
-		'sub'  => 'Como funciona e orçamento',
+		'sub'  => 'Traga seu manuscrito',
 		'href' => home_url( '/publicar/' ),
 		'img'  => $img_dir . 'cena-04-portal-pagina.webp',
 	],
@@ -95,9 +95,9 @@ $story_scenes = [
 	[
 		'kicker' => '04 · O Leitor',
 		'title'  => 'E a obra atravessa o portal.',
-		'text'   => 'Com registro editorial, acesso aberto ou edição comercial, o trabalho chega às mãos de quem precisa dele.',
+		'text'   => 'Com registro editorial, acesso aberto e permanência, o trabalho chega às mãos de quem precisa dele.',
 		'img'    => $img_dir . 'cena-04-portal-pagina.webp',
-		'cap_l'  => 'Acesso e alcance',
+		'cap_l'  => 'Acesso aberto',
 		'cap_r'  => 'O livro no mundo',
 	],
 ];
@@ -233,8 +233,8 @@ $mail_href = 'mailto:contato@editoravoice.com.br?subject=' . rawurlencode( 'Prop
                 <span>Registro formal em cada obra</span>
               </div>
               <div class="vc-pillar">
-                <strong>Aberto ou à Venda</strong>
-                <span>Do acesso livre às lojas</span>
+                <strong>Acesso Aberto</strong>
+                <span>Leitura livre, sem barreiras</span>
               </div>
               <div class="vc-pillar">
                 <strong>Texto &amp; Áudio</strong>
@@ -444,10 +444,6 @@ $mail_href = 'mailto:contato@editoravoice.com.br?subject=' . rawurlencode( 'Prop
         <div class="vc-desk-actions">
           <a class="vc-desk-primary" href="<?php echo esc_url( $mail_href ); ?>">
             <span>Enviar proposta por e-mail</span>
-            <span aria-hidden="true">&rarr;</span>
-          </a>
-          <a class="vc-desk-sec" href="<?php echo esc_url( home_url( '/publicar/' ) ); ?>">
-            <span>Como funciona e orçamento</span>
             <span aria-hidden="true">&rarr;</span>
           </a>
           <a class="vc-desk-sec" href="<?php echo esc_url( home_url( '/revista/#submissao' ) ); ?>">
