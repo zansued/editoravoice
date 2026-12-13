@@ -47,7 +47,7 @@ $has_dflip     = shortcode_exists( 'dflip' );
     <div class="vc-wrap">
       <div class="vc-rev-hero-grid">
         <div>
-          <span class="vc-eyebrow">Periódico científico · Editora Voice</span>
+          <span class="vc-eyebrow">Periódico científico · Voice Editora</span>
           <h1>Revista Voice <em>&amp; Science</em></h1>
           <p class="vc-rev-subtitle">Ciência, Tecnologia e Sociedade</p>
           <p class="vc-rev-lede">Periódico de acesso aberto dedicado a pesquisas em Direito, tecnologia e humanidades. A revista está em formação e recebe artigos inéditos para o seu primeiro número.</p>
@@ -92,7 +92,7 @@ $has_dflip     = shortcode_exists( 'dflip' );
         <section id="apresentacao" class="vc-rev-sec" aria-labelledby="h-apresentacao">
           <header class="vc-rev-sec-head"><span class="vc-rev-sec-n" aria-hidden="true">01</span><h2 id="h-apresentacao">Apresentação</h2></header>
           <p>A Revista Voice &amp; Science publica artigos científicos inéditos sobre as relações entre ciência, tecnologia e sociedade, com atenção especial ao Direito.</p>
-          <p>É editada pela Editora Voice e tem acesso aberto: todo o conteúdo pode ser lido gratuitamente, sem cadastro. O ISSN será solicitado ao IBICT depois da publicação do primeiro número completo.</p>
+          <p>É editada pela Voice Editora e tem acesso aberto: todo o conteúdo pode ser lido gratuitamente, sem cadastro. O ISSN será solicitado ao IBICT depois da publicação do primeiro número completo.</p>
           <ul class="vc-rev-areas" aria-label="Áreas temáticas">
             <li>Direito</li>
             <li>Tecnologia</li>
@@ -148,7 +148,7 @@ $has_dflip     = shortcode_exists( 'dflip' );
         <section id="expediente" class="vc-rev-sec" aria-labelledby="h-expediente">
           <header class="vc-rev-sec-head"><span class="vc-rev-sec-n" aria-hidden="true">06</span><h2 id="h-expediente">Expediente</h2></header>
           <dl class="vc-rev-dl">
-            <div><dt>Editora</dt><dd>Editora Voice · Campo Mourão, PR</dd></div>
+            <div><dt>Editora</dt><dd>Voice Editora · Campo Mourão, PR</dd></div>
             <div><dt>Editor-chefe</dt><dd>Guilherme Zanini de Sá</dd></div>
             <div><dt>Conselho editorial</dt><dd>Em composição<?php echo voice_todo( 'nomes, titulação e instituição de cada membro, com autorização deles' ); ?></dd></div>
             <div><dt>Contato</dt><dd><a href="mailto:<?php echo esc_attr( $mail ); ?>"><?php echo esc_html( $mail ); ?></a></dd></div>

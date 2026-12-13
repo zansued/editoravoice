@@ -1,6 +1,6 @@
 <?php
 /**
- * Página inicial cinematográfica da Editora Voice (Campo Mourão, PR).
+ * Página inicial cinematográfica da Voice Editora (Campo Mourão, PR).
  * Narrativa poética contínua, vídeo 35mm no Hero, 6 portais, scrolltelling com rio de tinta,
  * estante 3D com acervo real, Revista Voice & Science, Blog e Mesa do Editor.
  */
@@ -61,8 +61,8 @@ $portals = [
 	[
 		'num'  => '06',
 		'name' => 'Publicar',
-		'sub'  => 'Traga seu manuscrito',
-		'href' => '#contato',
+		'sub'  => 'Como funciona e orçamento',
+		'href' => home_url( '/publicar/' ),
 		'img'  => $img_dir . 'cena-04-portal-pagina.webp',
 	],
 ];
@@ -95,9 +95,9 @@ $story_scenes = [
 	[
 		'kicker' => '04 · O Leitor',
 		'title'  => 'E a obra atravessa o portal.',
-		'text'   => 'Com registro editorial, acesso aberto e permanência, o trabalho chega às mãos de quem precisa dele.',
+		'text'   => 'Com registro editorial, acesso aberto ou edição comercial, o trabalho chega às mãos de quem precisa dele.',
 		'img'    => $img_dir . 'cena-04-portal-pagina.webp',
-		'cap_l'  => 'Acesso aberto',
+		'cap_l'  => 'Acesso e alcance',
 		'cap_r'  => 'O livro no mundo',
 	],
 ];
@@ -110,7 +110,7 @@ $blog_query = new WP_Query( [
 	'no_found_rows'       => true,
 ] );
 
-$mail_href = 'mailto:contato@editoravoice.com.br?subject=' . rawurlencode( 'Proposta editorial — Editora Voice' );
+$mail_href = 'mailto:contato@editoravoice.com.br?subject=' . rawurlencode( 'Proposta editorial — Voice Editora' );
 ?>
 <main id="conteudo">
 
@@ -140,12 +140,12 @@ $mail_href = 'mailto:contato@editoravoice.com.br?subject=' . rawurlencode( 'Prop
 
       <div class="vc-wrap vc-hero-stage">
         <div class="vc-hero-beat vc-hero-beat--1" id="vcHeroBeat1">
-          <span class="vc-eyebrow">Editora Voice · Campo Mourão, PR</span>
+          <span class="vc-eyebrow">Voice Editora · Campo Mourão, PR</span>
           <h1 class="vc-hero-h1">Todo livro nasce<br>em <em>silêncio.</em></h1>
           <p class="vc-hero-sub">Antes de chegar às mãos do leitor, cada ideia pede tempo, rigor e uma casa que a escute.</p>
           <div class="vc-hero-actions">
             <a class="vc-btn-gold" href="#catalogo">Explorar o catálogo <span aria-hidden="true">&rarr;</span></a>
-            <a class="vc-btn-ghost" href="#contato">Publicar conosco</a>
+            <a class="vc-btn-ghost" href="<?php echo esc_url( home_url( '/publicar/' ) ); ?>">Publicar conosco</a>
           </div>
         </div>
 
@@ -196,7 +196,7 @@ $mail_href = 'mailto:contato@editoravoice.com.br?subject=' . rawurlencode( 'Prop
   <!-- OFÍCIO EDITORIAL (SCROLLTELLING) -->
   <section id="oficio" class="vc-story" data-vc-section>
     <div id="publicar" style="position: relative; top: -72px;" aria-hidden="true"></div>
-    <div class="vc-story-track" id="vcStoryTrack" aria-label="Como nasce um livro na Editora Voice">
+    <div class="vc-story-track" id="vcStoryTrack" aria-label="Como nasce um livro na Voice Editora">
       <div class="vc-story-sticky">
         <div class="vc-wrap vc-story-shell">
           <div class="vc-story-steps">
@@ -233,8 +233,8 @@ $mail_href = 'mailto:contato@editoravoice.com.br?subject=' . rawurlencode( 'Prop
                 <span>Registro formal em cada obra</span>
               </div>
               <div class="vc-pillar">
-                <strong>Acesso Aberto</strong>
-                <span>Leitura livre, sem barreiras</span>
+                <strong>Aberto ou à Venda</strong>
+                <span>Do acesso livre às lojas</span>
               </div>
               <div class="vc-pillar">
                 <strong>Texto &amp; Áudio</strong>
@@ -437,13 +437,17 @@ $mail_href = 'mailto:contato@editoravoice.com.br?subject=' . rawurlencode( 'Prop
       </div>
 
       <div id="contato" class="vc-desk-card">
-        <span class="vc-eyebrow">Campo Mourão, PR · Editora Voice</span>
+        <span class="vc-eyebrow">Campo Mourão, PR · Voice Editora</span>
         <h2>Toda obra começa com uma <em>conversa.</em></h2>
         <p>Se você organiza uma coletânea, coordena um encontro acadêmico ou guarda um manuscrito pronto para ganhar forma, nossa mesa está aberta.</p>
 
         <div class="vc-desk-actions">
           <a class="vc-desk-primary" href="<?php echo esc_url( $mail_href ); ?>">
             <span>Enviar proposta por e-mail</span>
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+          <a class="vc-desk-sec" href="<?php echo esc_url( home_url( '/publicar/' ) ); ?>">
+            <span>Como funciona e orçamento</span>
             <span aria-hidden="true">&rarr;</span>
           </a>
           <a class="vc-desk-sec" href="<?php echo esc_url( home_url( '/revista/#submissao' ) ); ?>">

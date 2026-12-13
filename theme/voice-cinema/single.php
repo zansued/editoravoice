@@ -1,6 +1,6 @@
 <?php
 /**
- * Artigo individual do Blog da Editora Voice.
+ * Artigo individual do Blog da Voice Editora.
  * Abertura escura cinematográfica -> Player de áudio nativo -> Leitura em papel editorial -> Estante e relacionados.
  */
 defined( 'ABSPATH' ) || exit;
@@ -72,7 +72,7 @@ while ( have_posts() ) :
     </div>
   </article>
 
-  <aside class="vc-after-stage" aria-label="Continue explorando a Editora Voice">
+  <aside class="vc-after-stage" aria-label="Continue explorando a Voice Editora">
     <div class="vc-wrap">
       <?php $has_book_flip = ! empty( $book['pdf'] ) && shortcode_exists( 'dflip' ); ?>
       <div class="vc-after-grid">

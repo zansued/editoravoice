@@ -1,6 +1,6 @@
 <?php
 /**
- * Listagem do Blog e arquivos de categoria/busca da Editora Voice.
+ * Listagem do Blog e arquivos de categoria/busca da Voice Editora.
  */
 defined( 'ABSPATH' ) || exit;
 get_header();

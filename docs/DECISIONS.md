@@ -86,3 +86,12 @@ O Guilherme comparou 9 direções no Magic Patterns (projeto "Voice Editora — 
 - **Categorias:** o tema não fixa nomes. Ele mostra as que existirem no painel. A escolha das categorias é do Guilherme.
 - **/blog/ estava em branco:** a página "Blog Voice" existe, mas Configurações > Leitura > Página de posts está vazia. O tema passa a usar a página de slug `blog` como página de posts enquanto a opção estiver vazia (filtro `option_page_for_posts`). Nada é gravado no banco; se a opção for preenchida no painel, ela vale.
 - Posts automáticos (automação do blog) aparecem sem ajuste nenhum, desde que tenham imagem de destaque e categoria. Sem categoria, o cartão fica sem etiqueta.
+
+## D14. Página `/publicar/`, sede em Campo Mourão e padronização no `voice-cinema` (2026-12-13)
+- **Sede oficial:** Guilherme confirmou **Campo Mourão, PR** para exibição no tema e nos metadados JSON-LD.
+- **Marca:** Todo o tema `voice-cinema` passa a exibir **Voice Editora** (conforme D5), substituindo ocorrências residuais de "Editora Voice". O título do site no WordPress deve perder o ponto inicial de `.Voice Editora`.
+- **Página `/publicar/` (`page-publicar.php` + `assets/css/publicar.css`):**
+  - Serviços executados exclusivamente por **equipe própria** (sem terceirizados de revisão/capa/diagramação), cobrindo análise gratuita, revisão, ABNT, projeto gráfico, capa, ISBN/ficha/depósito legal, ePub/lojas, impressão (sob demanda ou gráfica, com custo gráfico à parte), áudio, acompanhamento de escrita (revisão capítulo a capítulo e escrita conjunta/copidesque) e coletâneas/anais institucionais.
+  - **Análise e preços:** análise gratuita sem prometer prazo fixo em dias na tela; página explica a composição transparente (*fixos + variáveis + terceiros*) e entrega orçamento, prazos e condições de pagamento após a leitura.
+  - **Amazon KDP (Modelo A):** conta própria do autor, sem compartilhamento de senha; pagamentos em conta bancária (sem Pix) ~60 dias após o fim do mês da venda; KDP Select tem exclusividade digital de 90 dias (incompatível com PDF aberto simultâneo do e-book).
+  - **Política de IA e acesso:** mesma política transparente de `/revista/` (apoio técnico sem treinar modelos com originais, decisão sempre humana) e sem exigência de titulação acadêmica para livros ou artigos.
