@@ -160,11 +160,12 @@ add_action( 'wp_head', function () {
 /** Menu principal limpo caso não haja menu customizado no painel. */
 function voice_menu_fallback(): void {
 	$items = [
-		home_url( '/#catalogo' )  => 'Catálogo',
-		home_url( '/revista/' )   => 'Revista',
-		home_url( '/blog/' )      => 'Blog',
-		home_url( '/publicar/' )  => 'Publicar',
-		home_url( '/#contato' )   => 'Contato',
+		home_url( '/#catalogo' )                => 'Catálogo',
+		'https://autores.editoravoice.com.br/'  => 'Clube de Autores',
+		home_url( '/revista/' )                 => 'Revista',
+		home_url( '/blog/' )                    => 'Blog',
+		home_url( '/publicar/' )                => 'Publicar',
+		home_url( '/#contato' )                 => 'Contato',
 	];
 	echo '<ul>';
 	foreach ( $items as $url => $label ) {

@@ -13,6 +13,7 @@ defined( 'ABSPATH' ) || exit;
         <span class="vc-footer-col-title">Explorar</span>
         <ul class="vc-footer__links">
           <li><a href="<?php echo esc_url( home_url( '/#catalogo' ) ); ?>">Catálogo</a></li>
+          <li><a href="https://autores.editoravoice.com.br/">Clube de Autores</a></li>
           <li><a href="<?php echo esc_url( home_url( '/revista/' ) ); ?>">Revista Voice &amp; Science</a></li>
           <li><a href="<?php echo esc_url( home_url( '/blog/' ) ); ?>">Blog</a></li>
           <li><a href="<?php echo esc_url( home_url( '/publicar/' ) ); ?>">Publicar com a Voice</a></li>
