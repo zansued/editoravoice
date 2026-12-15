@@ -30,6 +30,7 @@ $services = [
 	'Criação de capa',
 	'ISBN, ficha catalográfica e depósito legal na Biblioteca Nacional',
 	'Edição em ePub e preparação para Amazon e outras lojas',
+	'Página oficial permanente no Clube de Autores (autores.editoravoice.com.br)',
 	'Edição impressa (sob demanda ou gráfica, com custo gráfico à parte)',
 	'Versão em áudio',
 	'Acompanhamento de escrita capítulo a capítulo e copidesque',
@@ -58,8 +59,8 @@ $steps = [
 		'A obra ganha o destino combinado: PDF em acesso aberto, e-book (ePub), lojas digitais ou edição impressa sob demanda ou em gráfica.',
 	],
 	[
-		'Pós-lançamento',
-		'Seguimos disponíveis depois da publicação para orientar ajustes de vitrine e apoiar futuras correções ou atualizações da obra.',
+		'Pós-lançamento e Clube de Autores',
+		'Sua obra entra no Clube de Autores da Voice Editora (autores.editoravoice.com.br) com página oficial permanente, e seguimos disponíveis para ajustes de vitrine e futuras atualizações.',
 	],
 ];
 

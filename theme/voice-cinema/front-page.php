@@ -46,9 +46,9 @@ $portals = [
 	],
 	[
 		'num'  => '04',
-		'name' => 'Escrita & Autoria',
-		'sub'  => 'Ofício, ritmo e clareza',
-		'href' => home_url( '/category/escrita-e-autoria/' ),
+		'name' => 'Clube de Autores',
+		'sub'  => 'Páginas oficiais e obras',
+		'href' => 'https://autores.editoravoice.com.br/',
 		'img'  => $img_dir . 'portal-escrita.webp',
 	],
 	[
@@ -355,6 +355,23 @@ $mail_href = 'mailto:contato@editoravoice.com.br?subject=' . rawurlencode( 'Prop
           <span>OAB Subseção Maringá</span>
           <span>Faculdade Maringá</span>
           <span>Uningá</span>
+        </div>
+      </div>
+
+      <div class="vc-rev-banner" style="margin-top: 48px; background-image: url('<?php echo esc_url( $img_dir . 'portal-escrita.webp' ); ?>');">
+        <div>
+          <span class="vc-eyebrow">Vitrine Oficial · Selo Voice Editora</span>
+          <h3>Clube de <em>Autores</em></h3>
+          <p>Todo autor que publica com a Voice Editora ganha sua página oficial permanente, com biografia, capas, sinopses e links diretos de leitura e compra.</p>
+          <div class="vc-rev-tags">
+            <span class="vc-rev-tag">Página exclusiva</span>
+            <span class="vc-rev-tag">Catálogo autoral</span>
+            <span class="vc-rev-tag">Amazon KDP</span>
+          </div>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start;">
+          <a class="vc-btn-gold" href="https://autores.editoravoice.com.br/">Conhecer o Clube de Autores <span aria-hidden="true">&rarr;</span></a>
+          <a class="vc-btn-ghost" href="<?php echo esc_url( home_url( '/publicar/' ) ); ?>">Quero publicar meu livro</a>
         </div>
       </div>
     </div>
